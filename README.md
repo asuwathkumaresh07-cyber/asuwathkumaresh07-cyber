@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/whatever-maximal.png">
-  <img src="assets/whatever-maximal.gif" width="1200" alt="Whatever07 — Asuwath Kumaresh. Neon typography, an eye-rolling terminal mascot, and a scrolling Family Guard and EASATA ticker.">
+  <img src="assets/whatever-maximal.gif" width="1200" alt="Whatever07 — Asuwath Kumaresh. Neon typography, an eye-rolling terminal mascot, and a playful It works, don't touch it sticker.">
 </picture>
 
 <h2 align="center">Asuwath Kumaresh / Whatever07</h2>

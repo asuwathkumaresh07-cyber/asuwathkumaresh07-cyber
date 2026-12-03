@@ -44,7 +44,7 @@ def hero():
     frames = []
     for frame in range(64):
         p = frame/64*math.tau
-        image = scene(600)
+        image = scene(520)
         d = ImageDraw.Draw(image)
         label(d, (40, 29, 331, 67), 'THE WHATEVER DEPARTMENT', LIME, 17)
         d.text((865, 39), 'EST. IN MY OWN LANE', font=font(15, mono=True), fill=CREAM)
@@ -72,16 +72,6 @@ def hero():
             d.line((x-23, 372+bob, x+23, 379+bob), fill=PINK, width=5)
         d.line((973, 443+bob, 1010, 443+bob), fill=LIME, width=4)
         sticker(image, 'IT WORKS.\nDON\'T TOUCH IT.', PINK, (679, 365), 10+2*math.sin(p), 18)
-        # Continuous ticker: the text wraps by exactly one measured phrase width.
-        band = Image.new('RGB', (1200, 54), LIME)
-        bd = ImageDraw.Draw(band)
-        phrase = ' FAMILY GUARD. EASATA. BUILD THINGS. QUESTION EVERYTHING. / '
-        f = font(25, bold=True)
-        length = bd.textlength(phrase, font=f)
-        offset = frame/64*length
-        for i in range(-1, 4):
-            bd.text((i*length-offset, 10), phrase, font=f, fill=INK)
-        image.paste(band, (0, 529))
         frames.append(image)
     save_loop(frames, 'whatever-maximal')
 
