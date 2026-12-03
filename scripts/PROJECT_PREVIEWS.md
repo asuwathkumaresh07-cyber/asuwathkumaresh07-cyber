@@ -24,4 +24,6 @@ The recorder sets the existing auto-email preference to off. It captures the das
 
 Run `python scripts/render_project_previews.py` with Pillow installed. It arranges the captured UI frames into profile-sized layouts and exports looping GIFs plus static PNG posters. It preserves the captured UI rather than drawing replacement app screens. Raw frame folders and capture dependencies are ignored by Git.
 
+The desktop showcases use a highlighted step guide and brief fades between recorded scenes. For EASATA's mobile recording, run the same capture script with `PROFILE_CAPTURE_MOBILE=1`; it uses the application's responsive layout at a 430-pixel viewport. The renderer also exports portrait GIFs and posters for both projects. The README's picture sources choose these versions on narrow screens, with static alternatives for reduced-motion preferences.
+
 The profile's EASATA button points to the existing hosted demo. Its availability is separate from this locally recorded preview. Family Guard's button opens its recorded UI preview; it is not labelled as a hosted Android app.

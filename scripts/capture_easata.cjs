@@ -4,10 +4,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 (async () => {
-  const out = path.resolve(__dirname, '../captures/easata-v2');
+  const mobile = process.env.PROFILE_CAPTURE_MOBILE === '1';
+  const out = path.resolve(__dirname, mobile ? '../captures/easata-mobile' : '../captures/easata-v2');
   fs.mkdirSync(out, { recursive: true });
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
-  const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, deviceScaleFactor: 1 });
+  const context = await browser.newContext({ viewport: mobile ? { width: 430, height: 980 } : { width: 1440, height: 1000 }, deviceScaleFactor: 1 });
   // Use the app's own email preference: recordings never send notifications.
   await context.addInitScript(() => localStorage.setItem('easata-auto-email', '0'));
   const page = await context.newPage();

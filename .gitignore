@@ -4,3 +4,4 @@ __pycache__/
 .capture-venv/
 captures/
 project-references/
+.preview/
