@@ -75,7 +75,7 @@ def hero():
         # Continuous ticker: the text wraps by exactly one measured phrase width.
         band = Image.new('RGB', (1200, 54), LIME)
         bd = ImageDraw.Draw(band)
-        phrase = ' BUILD THINGS. QUESTION EVERYTHING. WHATEVER07. / '
+        phrase = ' FAMILY GUARD. EASATA. BUILD THINGS. QUESTION EVERYTHING. / '
         f = font(25, bold=True)
         length = bd.textlength(phrase, font=f)
         offset = frame/64*length
@@ -114,8 +114,76 @@ def terminal():
     frames[18].save(OUT / 'sarcasm-terminal.png')
 
 
+def project_characters():
+    """Small animated character icons, matching the existing native drawing style."""
+    for kind in ['family-guardian', 'easata-detective']:
+        frames = []
+        accent = CYAN if kind == 'family-guardian' else PINK
+        for frame in range(48):
+            p = frame / 48 * math.tau
+            image = Image.new('RGB', (600, 300), INK)
+            d = ImageDraw.Draw(image)
+            for x in range(0, 600, 30):
+                d.line((x, 0, x, 300), fill='#20162e')
+            for y in range(0, 300, 30):
+                d.line((0, y, 600, y), fill='#20162e')
+            d.rounded_rectangle((2, 2, 597, 297), radius=22, outline=accent, width=3)
+            d.text((26, 20), 'MAIN PROJECT / 01' if kind == 'family-guardian' else 'MAIN PROJECT / 02',
+                   font=font(14, mono=True), fill=accent)
+            bob = int(5 * math.sin(p))
+            d.ellipse((50, 251, 201, 270), fill='#2c1e3b')
+            if kind == 'family-guardian':
+                # Shield silhouette with waving arms, a smile, and tiny orbiting stars.
+                d.line((61, 170+bob, 35, 155+bob, 31, 132+bob), fill=PINK, width=9)
+                d.line((187, 167+bob, 209, 142+bob, 212+7*math.sin(p), 114+bob), fill=PINK, width=9)
+                d.line((102, 221+bob, 92, 243+bob), fill=VIOLET, width=12)
+                d.line((147, 221+bob, 159, 243+bob), fill=VIOLET, width=12)
+                points = [(55, 98+bob), (124, 70+bob), (194, 98+bob),
+                          (184, 174+bob), (158, 211+bob), (124, 235+bob),
+                          (88, 211+bob), (65, 174+bob)]
+                d.polygon(points, fill=CYAN, outline=CREAM, width=3)
+                d.polygon([(124, 80+bob), (184, 104+bob), (175, 174+bob), (151, 205+bob), (124, 224+bob)], fill='#43c8e5')
+                for x in (99, 149):
+                    d.ellipse((x-12, 130+bob, x+12, 160+bob), fill=CREAM)
+                    px = x + int(3*math.sin(p))
+                    d.ellipse((px-5, 139+bob, px+5, 153+bob), fill=INK)
+                d.arc((101, 162+bob, 148, 192+bob), 0, 180, fill=INK, width=4)
+                d.ellipse((77, 162+bob, 93, 169+bob), fill=PINK)
+                d.ellipse((155, 162+bob, 171, 169+bob), fill=PINK)
+                d.text((248, 74), 'FAMILY', font=font(43, bold=True), fill=CREAM)
+                d.text((248, 121), 'GUARD', font=font(43, bold=True), fill=CYAN)
+                d.text((250, 192), 'SMALL SCREENS.\nBIG RESPONSIBILITY.', font=font(15, mono=True), fill='#cfbddc', spacing=7)
+            else:
+                # Card mascot inspecting a suspicious payment through a moving lens.
+                d.line((82, 214+bob, 73, 240+bob), fill=CYAN, width=10)
+                d.line((141, 214+bob, 153, 240+bob), fill=CYAN, width=10)
+                d.rounded_rectangle((43, 94+bob, 191, 219+bob), radius=23, fill=LIME, outline=CREAM, width=3)
+                d.rounded_rectangle((61, 111+bob, 91, 132+bob), radius=5, fill='#8eaf24')
+                for x in (88, 138):
+                    d.ellipse((x-12, 146+bob, x+12, 173+bob), fill=CREAM)
+                    d.ellipse((x-4, 154+bob, x+5, 168+bob), fill=INK)
+                d.line((73, 143+bob, 99, 138+bob), fill=INK, width=4)
+                d.line((124, 138+bob, 150, 145+bob), fill=INK, width=4)
+                d.arc((96, 178+bob, 133, 198+bob), 190, 340, fill=INK, width=3)
+                lx, ly = 174+int(4*math.cos(p)), 173+bob+int(4*math.sin(p))
+                d.line((lx+23, ly+23, lx+47, ly+48), fill=VIOLET, width=13)
+                d.ellipse((lx-32, ly-32, lx+32, ly+32), outline=PINK, width=9)
+                d.arc((lx-23, ly-23, lx+23, ly+23), 195, 280, fill=CREAM, width=3)
+                d.text((248, 96), 'EASATA', font=font(47, bold=True), fill=PINK)
+                d.text((250, 172), 'PAYMENTS HAVE SOME\nEXPLAINING TO DO.', font=font(15, mono=True), fill='#cfbddc', spacing=7)
+                d.text((250, 237), 'EXPLAINABLE RISK / DEMO', font=font(12, mono=True), fill=LIME)
+            # Tiny confetti icons gently orbit rather than flashing.
+            for i, color in enumerate([LIME, PINK, VIOLET, CYAN]):
+                x = 120+108*math.cos(p*.0+i*math.pi/2+.4)
+                y = 155+91*math.sin(p*.0+i*math.pi/2+.4)+3*math.sin(p+i)
+                d.polygon([(x,y-5),(x+5,y),(x,y+5),(x-5,y)],fill=color)
+            frames.append(image)
+        save_loop(frames, kind)
+
+
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     hero()
     terminal()
-    print('Rendered Whatever07 maximalist banner and sarcasm terminal.')
+    project_characters()
+    print('Rendered Whatever07 banner, sarcasm terminal, and animated project characters.')

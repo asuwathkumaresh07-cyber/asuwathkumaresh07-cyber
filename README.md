@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><strong>TRY RECALLMIND ↗</strong></a>
+  <a href="#main-projects"><strong>FAMILY GUARD + EASATA ↓</strong></a>
   &nbsp; ✦ &nbsp;
   <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>ENTER THE REPO RABBIT HOLE ↗</strong></a>
   &nbsp; ✦ &nbsp;
@@ -26,7 +26,7 @@
 
 I'm **Asuwath Kumaresh**, also known as **Whatever07**. I build apps, explore security, experiment with AI, and occasionally discover that the bug was me all along.
 
-My projects span **Flutter apps, AI-assisted learning, phishing intelligence, productivity tools, and family digital safety**. I like software that does something useful and interfaces that have a little personality.
+My main projects are **Family Guard**, for family digital safety, and **EASATA**, an explainable transaction-risk demo. I also build Flutter apps, AI-assisted learning tools, phishing intelligence workspaces, and productivity tools. I like software that does something useful and interfaces that have a little personality.
 
 > **The attitude says “whatever.” The commit history says I cared.**
 
@@ -56,68 +56,79 @@ My projects span **Flutter apps, AI-assisted learning, phishing intelligence, pr
 
 <sub>Actual GitHub data at the timestamp shown. The highlight loops; the numbers are a snapshot. Language shares measure code bytes across public, non-fork, non-archived repositories—not skill ratings.</sub>
 
-## 🚀 03 / THINGS THAT ESCAPED MY IDE
+<a name="main-projects"></a>
+
+## 🚀 03 / THE MAIN CHARACTERS
+
+**Family Guard + EASATA.** Two projects. Plenty of personality. An unreasonable number of tabs.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [RecallMind](https://github.com/asuwathkumaresh07-cyber/recallmind)
+<a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/family-guardian.png">
+    <img src="assets/family-guardian.gif" width="600" alt="Family Guard: a cheerful cyan shield character waves and floats beside the project title.">
+  </picture>
+</a>
 
-**Because rereading the same paragraph isn't a study strategy.**
-
-Turn your notes into study plans, quizzes, flashcards, and summaries. Includes AI generation and a source-extraction mode.
-
-`Flutter` `Dart` `SQLite` `OpenAI / Gemini`
-
-**[Try the live app ↗](https://asuwathkumaresh07-cyber.github.io/recallmind/)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [CyberSentinel](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
-
-**That suspicious domain is not getting the benefit of the doubt.**
-
-Discover lookalike domains, collect phishing signals, assess the evidence, and prepare investigation reports.
-
-`Python` `Streamlit` `FastAPI`
-
-**[Inspect the project ↗](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 [Daywell](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
-
-**An app for focus. Built by someone with too many project ideas.**
-
-Task planning, focus sessions, on-device AI, rewards, and an animated companion. A little structure for the chaos.
-
-`Flutter` `Dart` `On-device AI`
-
-**[Meet the companion ↗](https://github.com/asuwathkumaresh07-cyber/FocusFlow)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🌱 [Family Guard](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)
+### 🛡️ Family Guard
 
 **Screen time has entered the family group chat.**
 
-Connected family apps with screen-time controls, DNS filtering, tasks, rewards, and opt-in location sharing.
+Connected parent and child apps for family digital safety: screen-time controls, DNS filtering, tasks, rewards, and opt-in location sharing. With animated companions, because a dashboard is allowed to have a personality.
 
-`Flutter` `Android` `Supabase`
+`Flutter` `Dart` `Android` `Supabase`
 
-**[Explore the apps ↗](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)**
+**[Explore Family Guard ↗](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)**
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/asuwathkumaresh07-cyber/EASATA">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/easata-detective.png">
+    <img src="assets/easata-detective.gif" width="600" alt="EASATA: a lime payment-card detective investigates with a moving pink magnifying glass.">
+  </picture>
+</a>
+
+### 🔎 EASATA
+
+**That payment has some explaining to do.**
+
+An explainable transaction-risk demo with risk scores, verified explanations, analyst views, and a customer response workflow—from “Was this you?” to simulated account actions and case management.
+
+`React` `TypeScript` `FastAPI` `CatBoost` `SHAP`
+
+**[Try the live demo ↗](https://easata.onrender.com/) · [Explore EASATA ↗](https://github.com/asuwathkumaresh07-cyber/EASATA)**
 
 </td>
 </tr>
 </table>
 
-### 🎬 MOVING PICTURES. ACTUAL PROJECTS.
+<sub>The animated characters are original profile illustrations. EASATA uses synthetic data and simulated outcomes; it does not process or freeze real payments.</sub>
+
+### 🌍 EASATA / EVERY ALERT HAS A STORY
+
+**A globe, payment routes, and a healthy suspicion of unusual transactions.**
+
+<a href="https://easata.onrender.com/">
+  <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif" width="1000" alt="EASATA's looping globe and payment-route animation. Open the live transaction-risk demo.">
+</a>
+
+<p align="center"><a href="https://easata.onrender.com/"><strong>OPEN EASATA ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>EXPLORE FAMILY GUARD ↗</strong></a></p>
+
+### 🪩 ALSO ESCAPED MY IDE
+
+| Project | Why it exists | Built with |
+| :--- | :--- | :--- |
+| **🧠 [RecallMind](https://github.com/asuwathkumaresh07-cyber/recallmind)** | Notes into study plans, quizzes, flashcards, and summaries. Rereading the same paragraph needed competition. | Flutter · Dart · SQLite · AI APIs |
+| **🛡️ [CyberSentinel](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)** | Lookalike-domain discovery, phishing signals, evidence, and investigation reports. Trust, but inspect. | Python · Streamlit · FastAPI |
+| **🎯 [Daywell](https://github.com/asuwathkumaresh07-cyber/FocusFlow)** | Task planning, focus sessions, on-device AI, rewards, and an animated companion. A little structure for the chaos. | Flutter · Dart · On-device AI |
+
+<details>
+<summary><strong>Watch the other projects in action ↓</strong></summary>
 
 **RecallMind / notes → study set → quiz**
 
@@ -139,6 +150,8 @@ Connected family apps with screen-time controls, DNS filtering, tasks, rewards, 
 <a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel">
   <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/CyberSentinel/main/docs/assets/cybersentinel-hero.gif" width="1000" alt="Illustrative CyberSentinel rotating threat globe and signal cards; decorative motion rather than live monitoring data.">
 </a>
+
+</details>
 
 </details>
 
@@ -170,7 +183,7 @@ Connected family apps with screen-time controls, DNS filtering, tasks, rewards, 
 <details>
 <summary>THE BORING TECHNICAL BIT (someone has to read it)</summary>
 
-The custom banner, sarcasm terminal, and activity panel are self-hosted looping GIFs. Their static PNG alternatives support reduced-motion settings. The terminal jokes are illustrative text, not actual commands or system status.
+The custom banner, sarcasm terminal, project character icons, and activity panel are self-hosted looping GIFs. Their static PNG alternatives support reduced-motion settings. The terminal jokes are illustrative text, not actual commands or system status.
 
 The activity panel shows a dated GitHub snapshot. Daily refresh automation is prepared in [`automation/refresh-profile.yml`](automation/refresh-profile.yml); it still needs to be placed at `.github/workflows/refresh-profile.yml` on the main branch to enable the **02:23 UTC / 07:53 IST** schedule. Scheduled runs can be delayed by GitHub.
 
