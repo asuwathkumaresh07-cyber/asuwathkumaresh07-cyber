@@ -1,64 +1,45 @@
-# 👋 Hi, I'm Ak
+<h1 align="center">Hi 👋, I'm Ak</h1>
 
-### 💻 Software Developer | Cybersecurity Enthusiast | AI/ML Developer
+<p align="center"><strong>Software Developer · Cybersecurity Enthusiast · AI Builder</strong></p>
+<p align="center">Building practical apps for learning, productivity, and digital safety.</p>
+<p align="center"><a href="https://asuwathkumaresh07-cyber.github.io/recallmind/">Try RecallMind</a> &nbsp; • &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">Explore my projects</a></p>
 
-I'm a software developer passionate about building practical projects across
-**Cybersecurity, Artificial Intelligence, Machine Learning, Cloud Computing,
-IoT, and Web Development.**
+---
 
-## 🚀 About Me
+## About me
 
-- 💻 Software Developer
-- 🔐 Interested in Cybersecurity & Ethical Hacking
-- 🤖 Building AI/ML-based detection systems
-- ☁️ Exploring AWS and Cloud Security
-- 🌐 Interested in Full-Stack Web Development
-- 🧠 Practicing CTFs and Reverse Engineering
-- 🛠️ Love building real-world technical projects
+I'm a software developer who enjoys turning real-world problems into useful applications. My work spans Flutter apps, AI-assisted learning, cybersecurity tools, and interactive dashboards.
 
-## 🔥 Featured Interests
+I'm interested in ethical hacking, CTFs, reverse engineering, computer vision, and cloud security. I explore these areas through hands-on projects, with a focus on clear interfaces and practical workflows.
 
-### 🤖 AI & Machine Learning
-- YOLO-based object detection
-- Violence detection
-- Fire detection
-- Accident detection
-- Weapon detection
-- Video analysis using deep learning
+## Technologies in my projects
 
-### 🔐 Cybersecurity
-- CTF challenges
-- Reverse Engineering
-- Web Security
-- Network Security
-- Digital Forensics
-- Linux / Kali Linux
-- Security monitoring with Wazuh
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
 
-### ☁️ Cloud & Security
-- AWS
-- Cloud Security
-- IAM
-- S3
-- Security monitoring
-- Attack-path analysis
+## Featured projects
 
-### 🌐 Development
-- Python
-- JavaScript
-- HTML / CSS
-- FastAPI
-- Next.js
-- Streamlit
-- REST APIs
-- WebSockets
+| Project | What it does | Technologies |
+| :--- | :--- | :--- |
+| **[RecallMind](https://github.com/asuwathkumaresh07-cyber/recallmind)** | Turns personal notes into study plans, quizzes, flashcards, and summaries, with AI generation and a source-extraction mode. | Flutter, Dart, SQLite, OpenAI / Gemini |
+| **[CyberSentinel](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)** | Helps investigate lookalike domains and potential phishing through discovery, evidence collection, risk scoring, and reports. | Python, Streamlit, FastAPI |
+| **[Daywell](https://github.com/asuwathkumaresh07-cyber/FocusFlow)** | Combines task planning, focus sessions, on-device AI, and an animated companion to support consistent habits. | Flutter, Dart, on-device AI |
+| **[Family Guard](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)** | Connected parent and child apps for screen-time management, DNS filtering, tasks, rewards, and opt-in location sharing. | Flutter, Android, Supabase |
 
-## 🧰 Technologies
+## Areas I'm exploring
 
-```text
-Python       ████████████████████
-JavaScript   ████████████████
-Cybersecurity██████████████████
-AI / ML      ██████████████████
-Cloud        ███████████████
-Web Dev      █████████████████
+- **Cybersecurity:** web and network security, digital forensics, CTFs, reverse engineering, and Wazuh monitoring.
+- **AI and computer vision:** YOLO-based object detection, video analysis, and useful AI integrations.
+- **Cloud security:** AWS, IAM, S3, security monitoring, and attack-path analysis.
+- **Application development:** mobile and web interfaces, REST APIs, real-time features, and offline experiences.
+
+---
+
+<p align="center"><strong>Explore my repositories for source code, demos, and development progress.</strong></p>
