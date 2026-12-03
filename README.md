@@ -17,6 +17,8 @@
 <p align="center">
   <a href="#main-projects"><strong>FAMILY GUARD + EASATA ↓</strong></a>
   &nbsp; ✦ &nbsp;
+  <a href="https://easata.onrender.com/"><strong>EASATA LIVE DEMO ↗</strong></a>
+  &nbsp; ✦ &nbsp;
   <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>ENTER THE REPO RABBIT HOLE ↗</strong></a>
   &nbsp; ✦ &nbsp;
   <a href="#receipts"><strong>SHOW ME THE COMMITS ↓</strong></a>
@@ -66,8 +68,11 @@ My main projects are **Family Guard**, for family digital safety, and **EASATA**
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-">
-  <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/assets/branding/logo-family-preview.png" width="600" alt="Original Family Guard project branding: the company shield, parent logo, and child logo.">
+<a href="#family-guard-demo">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/family-guard-ui-demo.png">
+    <img src="assets/family-guard-ui-demo.gif" width="600" alt="Family Guard UI demo rendered from the actual Flutter widgets: animated companion, learning quest, focus timer, and daily and hourly activity views with sample data.">
+  </picture>
 </a>
 
 ### 🛡️ Family Guard
@@ -78,13 +83,20 @@ Connected parent and child apps for family digital safety: screen-time controls,
 
 `Flutter` `Dart` `Android` `Supabase`
 
-**[Explore Family Guard ↗](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)**
+<a href="#family-guard-demo"><img src="https://img.shields.io/badge/UI_DEMO-WATCH_FAMILY_GUARD-d7ff3f?style=for-the-badge&amp;labelColor=21172d" alt="Watch the Family Guard animated UI demo"></a>
+
+**[View source code ↗](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)**
+
+<sub>Actual Flutter widgets rendered with sample data. This preview does not run Android VPN or device services.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/asuwathkumaresh07-cyber/EASATA">
-  <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif" width="600" alt="Original EASATA project animation: a glowing blue globe from its landing experience.">
+<a href="https://easata.onrender.com/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/easata-ui-demo.png">
+    <img src="assets/easata-ui-demo.gif" width="600" alt="Recording of the running EASATA frontend: dashboard, high-risk payment simulation, results, and explanations using synthetic data.">
+  </picture>
 </a>
 
 ### 🔎 EASATA
@@ -95,25 +107,43 @@ An explainable transaction-risk demo with risk scores, verified explanations, an
 
 `React` `TypeScript` `FastAPI` `CatBoost` `SHAP`
 
-**[Try the live demo ↗](https://easata.onrender.com/) · [Explore EASATA ↗](https://github.com/asuwathkumaresh07-cyber/EASATA)**
+<a href="https://easata.onrender.com/"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_EASATA-ff69c7?style=for-the-badge&amp;labelColor=21172d&amp;logo=render&amp;logoColor=white" alt="Open the EASATA live web demo"></a>
+
+**[View source code ↗](https://github.com/asuwathkumaresh07-cyber/EASATA)**
+
+<sub>Interactive web demo · synthetic transactions · simulated outcomes. Click the preview or the button to open the app.</sub>
 
 </td>
 </tr>
 </table>
 
-<sub>Images come directly from the original project repositories. EASATA uses synthetic data and simulated outcomes; it does not process or freeze real payments.</sub>
+<sub>Fresh previews made from the projects' actual interfaces. EASATA's recorded frontend simulation uses rules-based scores and synthetic payments; it does not process or freeze real payments.</sub>
 
-### 📱 FAMILY GUARD / INSIDE THE APP
+<a name="family-guard-demo"></a>
 
-**The actual child experience and parent activity view.**
+### 📱 FAMILY GUARD / WATCH THE UI DEMO
 
-<p align="center">
-  <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/child-buddy-preview.png" width="300" alt="Original Family Guard child-app screenshot: Sunny companion, tasks, protection, check-in, learning quest, and a tiny break."></a>
-  &nbsp;
-  <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/activity-preview.png" width="300" alt="Original Family Guard activity screenshot: VPN status, daily and hourly controls, and a sample weekly screen-time chart."></a>
-</p>
+**Companion → learning quest → focus timer → screen-time views.**
 
-<sub>Development screenshots from Family Guard's repository, showing sample app state.</sub>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/family-guard-ui-demo.png">
+  <img src="assets/family-guard-ui-demo.gif" width="1200" alt="Looping Family Guard demo: the original Flutter companion, learning, focus, and activity widgets rendered with sample data.">
+</picture>
+
+<sub>Rendered in Flutter from the original app widgets, with sample tasks and activity. The preview demonstrates the interface, not live Android protection or cloud synchronization.</sub>
+
+### 🌐 EASATA / WATCH THE APP IN ACTION
+
+**Dashboard → simulate a high-risk payment → inspect the result → understand the explanation.**
+
+<a href="https://easata.onrender.com/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/easata-ui-demo.png">
+    <img src="assets/easata-ui-demo.gif" width="1200" alt="Actual local EASATA frontend recording showing its dashboard, simulated payments, flagged results, and evidence explanations.">
+  </picture>
+</a>
+
+<sub>Recorded from the running local frontend simulation with synthetic payments and automatic email delivery turned off. This recording does not demonstrate backend model inference.</sub>
 
 <details>
 <summary><strong>Meet the companions from Family Guard ↓</strong></summary>
@@ -190,7 +220,9 @@ Companion artwork and creator credits are documented in the [Family Guard reposi
 <details>
 <summary>THE BORING TECHNICAL BIT (someone has to read it)</summary>
 
-The custom banner, sarcasm terminal, and activity panel are self-hosted looping GIFs. Their static PNG alternatives support reduced-motion settings. The terminal jokes are illustrative text, not actual commands or system status. Featured-project visuals are original branding, screenshots, and animation linked directly from Family Guard and EASATA.
+The custom banner, sarcasm terminal, activity panel, and captured project previews are self-hosted looping GIFs. Their static PNG alternatives support reduced-motion settings. The terminal jokes are illustrative text, not actual commands or system status.
+
+Family Guard's demo is captured from its real Flutter widgets using sample data in a test harness. EASATA's demo is recorded in an isolated browser from its running frontend simulation. No project interfaces were redrawn or replaced with generated mockups. Capture and export scripts are in [`scripts/`](scripts/).
 
 The activity panel shows a dated GitHub snapshot. Daily refresh automation is prepared in [`automation/refresh-profile.yml`](automation/refresh-profile.yml); it still needs to be placed at `.github/workflows/refresh-profile.yml` on the main branch to enable the **02:23 UTC / 07:53 IST** schedule. Scheduled runs can be delayed by GitHub.
 
