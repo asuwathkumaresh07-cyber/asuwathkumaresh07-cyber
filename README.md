@@ -67,10 +67,7 @@ My main projects are **Family Guard**, for family digital safety, and **EASATA**
 <td width="50%" valign="top">
 
 <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/family-guardian.png">
-    <img src="assets/family-guardian.gif" width="600" alt="Family Guard: a cheerful cyan shield character waves and floats beside the project title.">
-  </picture>
+  <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/assets/branding/logo-family-preview.png" width="600" alt="Original Family Guard project branding: the company shield, parent logo, and child logo.">
 </a>
 
 ### 🛡️ Family Guard
@@ -87,10 +84,7 @@ Connected parent and child apps for family digital safety: screen-time controls,
 <td width="50%" valign="top">
 
 <a href="https://github.com/asuwathkumaresh07-cyber/EASATA">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/easata-detective.png">
-    <img src="assets/easata-detective.gif" width="600" alt="EASATA: a lime payment-card detective investigates with a moving pink magnifying glass.">
-  </picture>
+  <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif" width="600" alt="Original EASATA project animation: a glowing blue globe from its landing experience.">
 </a>
 
 ### 🔎 EASATA
@@ -107,15 +101,28 @@ An explainable transaction-risk demo with risk scores, verified explanations, an
 </tr>
 </table>
 
-<sub>The animated characters are original profile illustrations. EASATA uses synthetic data and simulated outcomes; it does not process or freeze real payments.</sub>
+<sub>Images come directly from the original project repositories. EASATA uses synthetic data and simulated outcomes; it does not process or freeze real payments.</sub>
 
-### 🌍 EASATA / EVERY ALERT HAS A STORY
+### 📱 FAMILY GUARD / INSIDE THE APP
 
-**A globe, payment routes, and a healthy suspicion of unusual transactions.**
+**The actual child experience and parent activity view.**
 
-<a href="https://easata.onrender.com/">
-  <img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif" width="1000" alt="EASATA's looping globe and payment-route animation. Open the live transaction-risk demo.">
-</a>
+<p align="center">
+  <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/child-buddy-preview.png" width="300" alt="Original Family Guard child-app screenshot: Sunny companion, tasks, protection, check-in, learning quest, and a tiny break."></a>
+  &nbsp;
+  <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/activity-preview.png" width="300" alt="Original Family Guard activity screenshot: VPN status, daily and hourly controls, and a sample weekly screen-time chart."></a>
+</p>
+
+<sub>Development screenshots from Family Guard's repository, showing sample app state.</sub>
+
+<details>
+<summary><strong>Meet the companions from Family Guard ↓</strong></summary>
+
+<img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/live-pets-preview.png" width="1000" alt="Original Family Guard companion preview: cat outfits, hamster, and robot, as included in the project.">
+
+Companion artwork and creator credits are documented in the [Family Guard repository](https://github.com/asuwathkumaresh07-cyber/childguard-ak-).
+
+</details>
 
 <p align="center"><a href="https://easata.onrender.com/"><strong>OPEN EASATA ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>EXPLORE FAMILY GUARD ↗</strong></a></p>
 
@@ -183,7 +190,7 @@ An explainable transaction-risk demo with risk scores, verified explanations, an
 <details>
 <summary>THE BORING TECHNICAL BIT (someone has to read it)</summary>
 
-The custom banner, sarcasm terminal, project character icons, and activity panel are self-hosted looping GIFs. Their static PNG alternatives support reduced-motion settings. The terminal jokes are illustrative text, not actual commands or system status.
+The custom banner, sarcasm terminal, and activity panel are self-hosted looping GIFs. Their static PNG alternatives support reduced-motion settings. The terminal jokes are illustrative text, not actual commands or system status. Featured-project visuals are original branding, screenshots, and animation linked directly from Family Guard and EASATA.
 
 The activity panel shows a dated GitHub snapshot. Daily refresh automation is prepared in [`automation/refresh-profile.yml`](automation/refresh-profile.yml); it still needs to be placed at `.github/workflows/refresh-profile.yml` on the main branch to enable the **02:23 UTC / 07:53 IST** schedule. Scheduled runs can be delayed by GitHub.
 
