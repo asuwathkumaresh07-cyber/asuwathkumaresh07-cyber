@@ -13,11 +13,11 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets"
 USER = "asuwathkumaresh07-cyber"
-BG = "#090f1d"
-WHITE = "#edf4ff"
-MUTED = "#91a3bf"
-MINT = "#5ee9bd"
-PURPLE = "#a394ff"
+BG = "#0b0813"
+WHITE = "#fff6df"
+MUTED = "#bba4cd"
+MINT = "#d7ff3f"
+PURPLE = "#9d78ff"
 
 
 def api(endpoint, payload=None):
@@ -76,9 +76,9 @@ def base(height):
     image = Image.new("RGB", (1200, height), BG)
     draw = ImageDraw.Draw(image)
     for x in range(0, 1200, 40):
-        draw.line((x, 0, x, height), fill="#101a2a")
+        draw.line((x, 0, x, height), fill="#20162e")
     for y in range(0, height, 40):
-        draw.line((0, y, 1200, y), fill="#101a2a")
+        draw.line((0, y, 1200, y), fill="#20162e")
     draw.rounded_rectangle((1, 1, 1198, height - 2), radius=24, outline="#263249", width=2)
     return image
 
@@ -138,7 +138,7 @@ def activity(data):
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
     recent = sum(day["contributionCount"] for day in days[-30:])
     active = sum(day["contributionCount"] > 0 for day in days)
-    colors = ["#152334", "#174b43", "#22785f", "#36b78c", MINT]
+    colors = ["#21172d", "#49305e", "#745095", "#aa7ac8", MINT]
     maximum = max((day["contributionCount"] for day in days), default=1) or 1
     language_items = list(data["languages"].items())
     total_bytes = sum(data["languages"].values()) or 1
@@ -146,8 +146,8 @@ def activity(data):
     for frame in range(40):
         image = base(535)
         d = ImageDraw.Draw(image)
-        d.text((40, 24), "THE WORK BEHIND THE PROFILE", font=font(15, mono=True), fill=MINT)
-        d.text((40, 54), "GitHub activity", font=font(34, bold=True), fill=WHITE)
+        d.text((40, 24), "THE RECEIPTS / BECAUSE VIBES ARE NOT A METRIC", font=font(15, mono=True), fill=MINT)
+        d.text((40, 54), "Less talk. More commits.", font=font(34, bold=True), fill=WHITE)
         d.text((820, 31), data["updated"], font=font(14, mono=True), fill=MUTED)
         stats = [(calendar["totalContributions"], "CONTRIBUTIONS / PAST YEAR"),
                  (recent, "CONTRIBUTIONS / LAST 30 DAYS"),
