@@ -13,7 +13,7 @@
   &nbsp; / &nbsp;
   <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">Explore my repositories ↗</a>
   &nbsp; / &nbsp;
-  <a href="https://github.com/asuwathkumaresh07-cyber/asuwathkumaresh07-cyber/actions/workflows/refresh-profile.yml">Activity updates ↗</a>
+  <a href="automation/refresh-profile.yml">Activity refresh setup ↗</a>
 </p>
 
 ## A little about me
@@ -27,11 +27,11 @@ My interests include ethical hacking, CTFs, reverse engineering, computer vision
 <a href="https://github.com/asuwathkumaresh07-cyber?tab=overview">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity.png">
-    <img src="assets/activity.gif" width="1200" alt="Automatically refreshed GitHub contribution calendar, contribution counts, active days, public original repository count, and language distribution.">
+    <img src="assets/activity.gif" width="1200" alt="GitHub contribution calendar, contribution counts, active days, public original repository count, and language distribution, with a looping highlight.">
   </picture>
 </a>
 
-<sub>Real GitHub data, refreshed daily. The moving highlight is decorative; counts and language shares are snapshots. Language shares measure code bytes across public, non-fork, non-archived repositories.</sub>
+<sub>Real GitHub data, captured at the timestamp shown. The moving highlight is decorative; counts and language shares are snapshots. Language shares measure code bytes across public, non-fork, non-archived repositories.</sub>
 
 ## Things I've been building
 
@@ -86,10 +86,10 @@ My interests include ethical hacking, CTFs, reverse engineering, computer vision
 <details>
 <summary>How this profile stays fresh</summary>
 
-The banner and activity panel are looping GIFs stored in this repository. GitHub Actions refreshes the activity snapshot every day at **02:23 UTC / 07:53 IST**, and the workflow can also be run manually. Scheduled runs may be delayed by GitHub. This is automatically updated activity, rather than a real-time data stream.
+The banner and activity panel are looping GIFs stored in this repository. The daily update workflow is prepared in [`automation/refresh-profile.yml`](automation/refresh-profile.yml). To enable it, place that file at `.github/workflows/refresh-profile.yml` on the main branch. Once enabled, it refreshes the activity snapshot every day at **02:23 UTC / 07:53 IST** and can also be run manually. Scheduled runs may be delayed by GitHub.
 
 The renderer reads GitHub's contribution calendar and aggregates language bytes from public original repositories. It publishes aggregate metrics, not private repository names. Static PNG alternatives are included for reduced-motion settings.
 
-Renderer: [`scripts/render_profile.py`](scripts/render_profile.py) · Workflow: [Refresh profile activity](.github/workflows/refresh-profile.yml)
+Renderer: [`scripts/render_profile.py`](scripts/render_profile.py) · Prepared workflow: [Refresh profile activity](automation/refresh-profile.yml)
 
 </details>

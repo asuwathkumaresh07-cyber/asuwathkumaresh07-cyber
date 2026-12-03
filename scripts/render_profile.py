@@ -182,7 +182,7 @@ def activity(data):
             lx = 50 + i * 225
             d.ellipse((lx, 451, lx + 8, 459), fill=swatches[i])
             d.text((lx + 16, 443), f"{name} {size / total_bytes:.1%}", font=font(16), fill=WHITE)
-        d.text((50, 495), "Language share = GitHub language bytes, not skill ratings. Data refreshes daily.",
+        d.text((50, 495), "Language share = GitHub language bytes, not skill ratings. Snapshot timestamp shown above.",
                font=font(13), fill=MUTED)
         frames.append(image)
     save_loop(frames, "activity")
