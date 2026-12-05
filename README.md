@@ -1,9 +1,11 @@
-<!-- Saffron #FF9300 / ivory #FFF3D6 / forest #073B2A. All section headings have GIF motion and PNG alternatives. -->
+<!-- Classic Naruto identity: orange #FF8A1F / ink #14151A / parchment #F4E2B4. Character-background GIFs with static alternatives. -->
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile-v2.png">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-v2.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-motion-v2.png">
-  <img src="assets/hero-motion-v2.gif" width="1200" alt="Whatever07 — Asuwath Kumaresh. Naruto attacks with Rasengan inside a rotating chakra ring. Main character energy. Side-quest attention span. A terminal types: 99 clones. Same stack trace.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/hero-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/hero-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/hero-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/hero.png">
+  <source type="image/webp" srcset="assets/classic/hero.webp">
+  <img src="assets/classic/hero.webp" width="1200" alt="Whatever07 — Asuwath Kumaresh. Classic Naruto and Sasuke move across an ink-black background, with orange ninja lettering and a parchment debugging scroll. Believe it. The build failed again.">
 </picture>
 
 <p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>My ninja way is shipping useful things. My compiler has filed a restraining order.</em></p>
@@ -18,10 +20,10 @@
 <a name="about"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/about-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/about-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/about.png">
-  <img src="assets/headings/about.gif" width="1200" alt="THE DEVELOPER. ALLEGEDLY. — Writes software. Negotiates with error messages. Loses occasionally.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/about-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/about-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/about.png">
+  <img src="assets/classic/headings/about.gif" width="1200" alt="HIDDEN LEAF DEVELOPER FILE — Rank: Genin. Confidence: Hokage. Build status: do not ask.">
 </picture>
 </h2>
 
@@ -34,20 +36,22 @@ Outside that sentence, my development process involves ambitious ideas, an unrea
 <a name="main-quests"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/main-quests-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/main-quests-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/main-quests.png">
-  <img src="assets/headings/main-quests.gif" width="1200" alt="THE PORTFOLIO HAS ENTERED THE CHAT. — Actual projects. Actual workflows. The occasional dramatic loading screen.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/main-quests-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/main-quests-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/main-quests-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/main-quests.png">
+  <source type="image/webp" srcset="assets/classic/headings/main-quests.webp">
+  <img src="assets/classic/headings/main-quests.webp" width="1200" alt="MISSION SCROLLS: ACTUAL PROJECTS — Less filler than the anime. Slightly more npm install.">
 </picture>
 </h2>
 
 <a name="family-guard"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/family-guard-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/family-guard-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/family-guard.png">
-  <img src="assets/headings/family-guard.gif" width="1200" alt="FAMILY GUARD — Connected family digital wellbeing and child-specific device controls.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/family-guard-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/family-guard-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/family-guard.png">
+  <img src="assets/classic/headings/family-guard.gif" width="1200" alt="FAMILY GUARD — Connected family digital wellbeing and child-specific device controls.">
 </picture>
 </h3>
 
@@ -76,10 +80,12 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <a name="easata"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/easata-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/easata-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/easata.png">
-  <img src="assets/headings/easata.gif" width="1200" alt="EASATA — Explainable transaction-risk analysis and customer-response workflows.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/easata-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/easata-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/easata-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/easata.png">
+  <source type="image/webp" srcset="assets/classic/headings/easata.webp">
+  <img src="assets/classic/headings/easata.webp" width="1200" alt="EASATA — Explainable transaction-risk analysis and customer-response workflows.">
 </picture>
 </h3>
 
@@ -108,10 +114,12 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <a name="sidequests"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/sidequests-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/sidequests-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/sidequests.png">
-  <img src="assets/headings/sidequests.gif" width="1200" alt="SIDE QUESTS GOT OUT OF HAND. — I said one more project. The repository list has requested legal counsel.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/sidequests-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/sidequests-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/sidequests-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/sidequests.png">
+  <source type="image/webp" srcset="assets/classic/headings/sidequests.webp">
+  <img src="assets/classic/headings/sidequests.webp" width="1200" alt="SIDE QUESTS. THE FILLER ARC. — One weekend project became a whole season. Nobody approved the budget.">
 </picture>
 </h2>
 
@@ -120,10 +128,10 @@ The original plan was to finish one project. The original plan is no longer avai
 <a name="recallmind"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/recallmind-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/recallmind-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/recallmind.png">
-  <img src="assets/headings/recallmind.gif" width="1200" alt="RECALLMIND — Source-linked study planning, quizzes, flashcards, and spaced repetition.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/recallmind-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/recallmind-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/recallmind.png">
+  <img src="assets/classic/headings/recallmind.gif" width="1200" alt="RECALLMIND — Source-linked study planning, quizzes, flashcards, and spaced repetition.">
 </picture>
 </h3>
 
@@ -144,10 +152,12 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 <a name="cybersentinel"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/cybersentinel-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/cybersentinel-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/cybersentinel.png">
-  <img src="assets/headings/cybersentinel.gif" width="1200" alt="CYBERSENTINEL — Brand-impersonation discovery, phishing investigation, and evidence reporting.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/cybersentinel-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/cybersentinel-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/cybersentinel-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/cybersentinel.png">
+  <source type="image/webp" srcset="assets/classic/headings/cybersentinel.webp">
+  <img src="assets/classic/headings/cybersentinel.webp" width="1200" alt="CYBERSENTINEL — Brand-impersonation discovery, phishing investigation, and evidence reporting.">
 </picture>
 </h3>
 
@@ -170,10 +180,10 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 <a name="daywell"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/daywell-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/daywell-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/daywell.png">
-  <img src="assets/headings/daywell.gif" width="1200" alt="DAYWELL — Personal planning and focus sessions with private, on-device AI assistance.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/daywell-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/daywell-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/daywell.png">
+  <img src="assets/classic/headings/daywell.gif" width="1200" alt="DAYWELL — Personal planning and focus sessions with private, on-device AI assistance.">
 </picture>
 </h3>
 
@@ -194,34 +204,36 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 <a name="loadout"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/loadout-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/loadout-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/loadout.png">
-  <img src="assets/headings/loadout.gif" width="1200" alt="FORBIDDEN JUTSU. LEGAL DEPENDENCIES. — A carefully chosen stack. And several packages I am emotionally dependent on.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/loadout-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/loadout-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/loadout.png">
+  <img src="assets/classic/headings/loadout.gif" width="1200" alt="THE FORBIDDEN JUTSU LOADOUT — Ninjutsu. Genjutsu. npm install. One of these is still terrifying.">
 </picture>
 </h2>
 
 Every tool below has helped me build something. Some have also helped me develop a deeply personal relationship with their issue tracker.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-FF9300?style=for-the-badge&amp;logo=flutter&amp;logoColor=073B2A" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-073B2A?style=for-the-badge&amp;logo=dart&amp;logoColor=FFF3D6" alt="Dart">
-  <img src="https://img.shields.io/badge/Python-FF9300?style=for-the-badge&amp;logo=python&amp;logoColor=073B2A" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-073B2A?style=for-the-badge&amp;logo=typescript&amp;logoColor=FFF3D6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-FF9300?style=for-the-badge&amp;logo=javascript&amp;logoColor=073B2A" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-073B2A?style=for-the-badge&amp;logo=react&amp;logoColor=FFF3D6" alt="React">
-  <img src="https://img.shields.io/badge/FastAPI-FF9300?style=for-the-badge&amp;logo=fastapi&amp;logoColor=073B2A" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Supabase-073B2A?style=for-the-badge&amp;logo=supabase&amp;logoColor=FFF3D6" alt="Supabase">
-  <img src="https://img.shields.io/badge/SQLite-FF9300?style=for-the-badge&amp;logo=sqlite&amp;logoColor=073B2A" alt="SQLite">
+  <img src="https://img.shields.io/badge/Flutter-FF8A1F?style=for-the-badge&amp;logo=flutter&amp;logoColor=14151A" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-14151A?style=for-the-badge&amp;logo=dart&amp;logoColor=F4E2B4" alt="Dart">
+  <img src="https://img.shields.io/badge/Python-FF8A1F?style=for-the-badge&amp;logo=python&amp;logoColor=14151A" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-14151A?style=for-the-badge&amp;logo=typescript&amp;logoColor=F4E2B4" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-FF8A1F?style=for-the-badge&amp;logo=javascript&amp;logoColor=14151A" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-14151A?style=for-the-badge&amp;logo=react&amp;logoColor=F4E2B4" alt="React">
+  <img src="https://img.shields.io/badge/FastAPI-FF8A1F?style=for-the-badge&amp;logo=fastapi&amp;logoColor=14151A" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Supabase-14151A?style=for-the-badge&amp;logo=supabase&amp;logoColor=F4E2B4" alt="Supabase">
+  <img src="https://img.shields.io/badge/SQLite-FF8A1F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=14151A" alt="SQLite">
 </p>
 
 <a name="training"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/training-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/training-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/training.png">
-  <img src="assets/headings/training.gif" width="1200" alt="THE TRAINING ARC NEVER ENDS. — Neither does the documentation. An unfortunate coincidence.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/training-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/training-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/training-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/training.png">
+  <source type="image/webp" srcset="assets/classic/headings/training.webp">
+  <img src="assets/classic/headings/training.webp" width="1200" alt="TRAINING ARC: READ THE SCROLL. — Kakashi said read the docs. I chose character development instead.">
 </picture>
 </h2>
 
@@ -234,10 +246,10 @@ Also practicing the forbidden technique of reading the error message **before** 
 <a name="debug"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/debug-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/debug-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/debug.png">
-  <img src="assets/headings/debug.gif" width="1200" alt="THE COMPILER&#x27;S COMPLAINT DESK. — Open 24/7. Accepts valid syntax. Rejects my entire personality.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/debug-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/debug-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/debug.png">
+  <img src="assets/classic/headings/debug.gif" width="1200" alt="TALK-NO-JUTSU VS THE COMPILER — I gave a heartfelt speech. It returned 47 type errors.">
 </picture>
 </h2>
 
@@ -261,10 +273,12 @@ Also practicing the forbidden technique of reading the error message **before** 
 <a name="activity"></a>
 <h2>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/activity-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/activity-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/activity.png">
-  <img src="assets/headings/activity.gif" width="1200" alt="THE COMMIT HISTORY HAS RECEIPTS. — A training montage, but the camera never leaves the keyboard.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/activity-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/activity-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/activity-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/activity.png">
+  <source type="image/webp" srcset="assets/classic/headings/activity.webp">
+  <img src="assets/classic/headings/activity.webp" width="1200" alt="THE VILLAGE DEMANDS RECEIPTS — My contribution graph has more continuity than my sleep schedule.">
 </picture>
 </h2>
 
@@ -272,8 +286,8 @@ Because “trust me, I code” apparently isn't an accepted portfolio format.
 
 <a href="https://github.com/asuwathkumaresh07-cyber?tab=overview">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity.png">
-  <img src="assets/activity.gif" width="1200" alt="GitHub contribution calendar and public-repository language shares with an animated scan highlight.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/activity.png">
+  <img src="assets/classic/activity.gif" width="1200" alt="Classic Naruto mission archive: a dated GitHub activity snapshot with orange contribution cells, public language shares, and a moving scan highlight.">
 </picture>
 </a>
 
@@ -285,10 +299,12 @@ Because “trust me, I code” apparently isn't an accepted portfolio format.
 <a name="previews"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/previews-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/previews-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/previews.png">
-  <img src="assets/headings/previews.gif" width="1200" alt="BONUS FOOTAGE. NO FILLER ARC. — The projects move too. Finally, someone else is doing the work.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/previews-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/previews-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/previews-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/previews.png">
+  <source type="image/webp" srcset="assets/classic/headings/previews.webp">
+  <img src="assets/classic/headings/previews.webp" width="1200" alt="BONUS EPISODES. SKIP NOTHING. — The demo is moving. So is the deadline. Fascinating.">
 </picture>
 </h3>
 
@@ -299,17 +315,17 @@ Because “trust me, I code” apparently isn't an accepted portfolio format.
 <a name="motion"></a>
 <h3>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/motion-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/motion-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/motion.png">
-  <img src="assets/headings/motion.gif" width="1200" alt="YES, THE HEADINGS ARE MOVING. — The bugs requested equal screen time. Their application was denied.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/motion-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/motion-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/motion.png">
+  <img src="assets/classic/headings/motion.gif" width="1200" alt="ANIMATION-NO-JUTSU: ACTIVE. — The background has more energy than me before a code review.">
 </picture>
 </h3>
 
-Every section heading and project heading uses its own looping GIF, with a static PNG alternative for reduced-motion settings. The compact banners use rotating rings, a travelling underline, and a section-specific icon animation. Project banners and explanations use factual, professional language; the personal sections contain the sarcasm.
+Every section heading and project heading uses its own looping GIF with a moving Naruto, Sasuke, or Kakashi character background. Ninja-scroll frames, rotating leaf seals, and typed shinobi status messages carry the classic Naruto theme. Project banners and explanations use factual, professional language; the personal sections contain the sarcasm.
 
-The Naruto hero, portrait mobile hero, and reaction GIF remain active. Authored graphics use saffron, ivory, and forest green; anime footage and genuine app screenshots retain their source colours. Animation is decorative, not live project telemetry.
+The hero uses full-background Naruto and Sasuke footage with an animated parchment debugging scroll. Authored graphics use orange, ink-black, and parchment; anime footage and genuine app screenshots retain their source colours. Desktop and phone layouts have static alternatives for reduced-motion settings. Animation is decorative, not live project telemetry.
 
-[Heading animation source and rebuild instructions](scripts/HEADING_MOTION.md) · [Naruto GIF credits and hero rendering instructions](scripts/MOTION_V2.md)
+[Classic theme, character GIF credits, and rebuild instructions](scripts/CLASSIC_THEME.md)
 
 </details>

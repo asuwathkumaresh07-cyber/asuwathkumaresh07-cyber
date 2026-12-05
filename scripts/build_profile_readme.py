@@ -2,9 +2,10 @@
 from pathlib import Path
 import html
 import json
+import re
 
 ROOT=Path(__file__).resolve().parent.parent
-CONFIG=json.loads((ROOT/'scripts/heading_motion.json').read_text(encoding='utf-8'))
+CONFIG=json.loads((ROOT/'scripts/classic_theme.json').read_text(encoding='utf-8'))
 HEADINGS={h['id']:h for h in CONFIG}
 
 def heading(key,level=2):
@@ -13,10 +14,12 @@ def heading(key,level=2):
     return f'''<a name="{key}"></a>
 <h{level}>
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/headings/{key}-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/headings/{key}-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/headings/{key}.png">
-  <img src="assets/headings/{key}.gif" width="1200" alt="{alt}">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/headings/{key}-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/headings/{key}-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/headings/{key}-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/headings/{key}.png">
+  <source type="image/webp" srcset="assets/classic/headings/{key}.webp">
+  <img src="assets/classic/headings/{key}.gif" width="1200" alt="{alt}">
 </picture>
 </h{level}>'''
 
@@ -32,12 +35,14 @@ def demo(name,alt,url=None):
 </picture>
 </a>'''
 
-parts=['''<!-- Saffron #FF9300 / ivory #FFF3D6 / forest #073B2A. All section headings have GIF motion and PNG alternatives. -->
+parts=['''<!-- Classic Naruto identity: orange #FF8A1F / ink #14151A / parchment #F4E2B4. Character-background GIFs with static alternatives. -->
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile-v2.png">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-v2.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-motion-v2.png">
-  <img src="assets/hero-motion-v2.gif" width="1200" alt="Whatever07 — Asuwath Kumaresh. Naruto attacks with Rasengan inside a rotating chakra ring. Main character energy. Side-quest attention span. A terminal types: 99 clones. Same stack trace.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/classic/hero-mobile.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/classic/hero-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/classic/hero-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/hero.png">
+  <source type="image/webp" srcset="assets/classic/hero.webp">
+  <img src="assets/classic/hero.gif" width="1200" alt="Whatever07 — Asuwath Kumaresh. Classic Naruto and Sasuke move across an ink-black background, with orange ninja lettering and a parchment debugging scroll. Believe it. The build failed again.">
 </picture>
 
 <p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>My ninja way is shipping useful things. My compiler has filed a restraining order.</em></p>
@@ -167,8 +172,9 @@ Because “trust me, I code” apparently isn't an accepted portfolio format.
 
 <a href="https://github.com/asuwathkumaresh07-cyber?tab=overview">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity.png">
-  <img src="assets/activity.gif" width="1200" alt="GitHub contribution calendar and public-repository language shares with an animated scan highlight.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/classic/activity.png">
+  <source type="image/webp" srcset="assets/classic/activity.webp">
+  <img src="assets/classic/activity.gif" width="1200" alt="Classic Naruto mission archive: a dated GitHub activity snapshot with orange contribution cells, public language shares, and a moving scan highlight.">
 </picture>
 </a>
 
@@ -179,14 +185,24 @@ Because “trust me, I code” apparently isn't an accepted portfolio format.
 - [EASATA globe animation](https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif)
 - [How the actual project previews were captured](scripts/PROJECT_PREVIEWS.md)
 ''',heading('motion',3),'''
-Every section heading and project heading uses its own looping GIF, with a static PNG alternative for reduced-motion settings. The compact banners use rotating rings, a travelling underline, and a section-specific icon animation. Project banners and explanations use factual, professional language; the personal sections contain the sarcasm.
+Every section heading and project heading uses its own looping GIF with a moving Naruto, Sasuke, or Kakashi character background. Ninja-scroll frames, rotating leaf seals, and typed shinobi status messages carry the classic Naruto theme. Project banners and explanations use factual, professional language; the personal sections contain the sarcasm.
 
-The Naruto hero, portrait mobile hero, and reaction GIF remain active. Authored graphics use saffron, ivory, and forest green; anime footage and genuine app screenshots retain their source colours. Animation is decorative, not live project telemetry.
+The hero uses full-background Naruto and Sasuke footage with an animated parchment debugging scroll. Authored graphics use orange, ink-black, and parchment; anime footage and genuine app screenshots retain their source colours. Desktop and phone layouts have static alternatives for reduced-motion settings. Animation is decorative, not live project telemetry.
 
-[Heading animation source and rebuild instructions](scripts/HEADING_MOTION.md) · [Naruto GIF credits and hero rendering instructions](scripts/MOTION_V2.md)
+[Classic theme, character GIF credits, and rebuild instructions](scripts/CLASSIC_THEME.md)
 
 </details>
 ''']
 
-(ROOT/'README.md').write_text('\n\n'.join(p.strip() for p in parts)+'\n',encoding='utf-8')
+text='\n\n'.join(p.strip() for p in parts).replace('FF9300','FF8A1F').replace('073B2A','14151A').replace('FFF3D6','F4E2B4')+'\n'
+def prefer_smaller(match):
+    webp=ROOT/match.group(1)
+    return match.group(0) if webp.is_file() and webp.stat().st_size<webp.with_suffix('.gif').stat().st_size else ''
+text=re.sub(r'^ *<source[^>]*type="image/webp"[^>]*srcset="([^"]+)"[^>]*>\n',prefer_smaller,text,flags=re.MULTILINE)
+def best_animation(match):
+    gif=ROOT/match.group(1)
+    webp=gif.with_suffix('.webp')
+    return match.group(0).replace(match.group(1),webp.relative_to(ROOT).as_posix()) if webp.is_file() and webp.stat().st_size<gif.stat().st_size else match.group(0)
+text=re.sub(r'(?:src|srcset)="(assets/classic/[^\"]+\.gif)"',best_animation,text)
+(ROOT/'README.md').write_text(text,encoding='utf-8')
 print(f'Built README with {len(CONFIG)} animated headings and five professional project descriptions.')

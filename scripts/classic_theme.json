@@ -1,0 +1,128 @@
+[
+  {
+    "id": "about",
+    "title": "HIDDEN LEAF DEVELOPER FILE",
+    "subtitle": "Rank: Genin. Confidence: Hokage. Build status: do not ask.",
+    "icon": "code",
+    "professional": false,
+    "character": "kakashi",
+    "paper": true
+  },
+  {
+    "id": "main-quests",
+    "title": "MISSION SCROLLS: ACTUAL PROJECTS",
+    "subtitle": "Less filler than the anime. Slightly more npm install.",
+    "icon": "shuriken",
+    "professional": false,
+    "character": "naruto",
+    "paper": false
+  },
+  {
+    "id": "family-guard",
+    "title": "FAMILY GUARD",
+    "subtitle": "Connected family digital wellbeing and child-specific device controls.",
+    "icon": "shield",
+    "professional": true,
+    "character": "naruto-smile",
+    "paper": true
+  },
+  {
+    "id": "easata",
+    "title": "EASATA",
+    "subtitle": "Explainable transaction-risk analysis and customer-response workflows.",
+    "icon": "radar",
+    "professional": true,
+    "character": "sasuke",
+    "paper": true
+  },
+  {
+    "id": "sidequests",
+    "title": "SIDE QUESTS. THE FILLER ARC.",
+    "subtitle": "One weekend project became a whole season. Nobody approved the budget.",
+    "icon": "scroll",
+    "professional": false,
+    "character": "naruto",
+    "paper": true
+  },
+  {
+    "id": "recallmind",
+    "title": "RECALLMIND",
+    "subtitle": "Source-linked study planning, quizzes, flashcards, and spaced repetition.",
+    "icon": "book",
+    "professional": true,
+    "character": "kakashi",
+    "paper": true
+  },
+  {
+    "id": "cybersentinel",
+    "title": "CYBERSENTINEL",
+    "subtitle": "Brand-impersonation discovery, phishing investigation, and evidence reporting.",
+    "icon": "radar",
+    "professional": true,
+    "character": "sasuke",
+    "paper": true
+  },
+  {
+    "id": "daywell",
+    "title": "DAYWELL",
+    "subtitle": "Personal planning and focus sessions with private, on-device AI assistance.",
+    "icon": "timer",
+    "professional": true,
+    "character": "naruto-smile",
+    "paper": true
+  },
+  {
+    "id": "loadout",
+    "title": "THE FORBIDDEN JUTSU LOADOUT",
+    "subtitle": "Ninjutsu. Genjutsu. npm install. One of these is still terrifying.",
+    "icon": "gear",
+    "professional": false,
+    "character": "kakashi",
+    "paper": true
+  },
+  {
+    "id": "training",
+    "title": "TRAINING ARC: READ THE SCROLL.",
+    "subtitle": "Kakashi said read the docs. I chose character development instead.",
+    "icon": "bars",
+    "professional": false,
+    "character": "naruto",
+    "paper": false
+  },
+  {
+    "id": "debug",
+    "title": "TALK-NO-JUTSU VS THE COMPILER",
+    "subtitle": "I gave a heartfelt speech. It returned 47 type errors.",
+    "icon": "code",
+    "professional": false,
+    "character": "naruto-smile",
+    "paper": true
+  },
+  {
+    "id": "activity",
+    "title": "THE VILLAGE DEMANDS RECEIPTS",
+    "subtitle": "My contribution graph has more continuity than my sleep schedule.",
+    "icon": "chart",
+    "professional": false,
+    "character": "sasuke",
+    "paper": false
+  },
+  {
+    "id": "previews",
+    "title": "BONUS EPISODES. SKIP NOTHING.",
+    "subtitle": "The demo is moving. So is the deadline. Fascinating.",
+    "icon": "play",
+    "professional": false,
+    "character": "naruto",
+    "paper": true
+  },
+  {
+    "id": "motion",
+    "title": "ANIMATION-NO-JUTSU: ACTIVE.",
+    "subtitle": "The background has more energy than me before a code review.",
+    "icon": "orbit",
+    "professional": false,
+    "character": "kakashi",
+    "paper": false
+  }
+]
