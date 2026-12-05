@@ -1,0 +1,16 @@
+[
+  {"id":"about","title":"THE DEVELOPER. ALLEGEDLY.","subtitle":"Writes software. Negotiates with error messages. Loses occasionally.","icon":"code","professional":false},
+  {"id":"main-quests","title":"THE PORTFOLIO HAS ENTERED THE CHAT.","subtitle":"Actual projects. Actual workflows. The occasional dramatic loading screen.","icon":"shuriken","professional":false},
+  {"id":"family-guard","title":"FAMILY GUARD","subtitle":"Connected family digital wellbeing and child-specific device controls.","icon":"shield","professional":true},
+  {"id":"easata","title":"EASATA","subtitle":"Explainable transaction-risk analysis and customer-response workflows.","icon":"radar","professional":true},
+  {"id":"sidequests","title":"SIDE QUESTS GOT OUT OF HAND.","subtitle":"I said one more project. The repository list has requested legal counsel.","icon":"scroll","professional":false},
+  {"id":"recallmind","title":"RECALLMIND","subtitle":"Source-linked study planning, quizzes, flashcards, and spaced repetition.","icon":"book","professional":true},
+  {"id":"cybersentinel","title":"CYBERSENTINEL","subtitle":"Brand-impersonation discovery, phishing investigation, and evidence reporting.","icon":"radar","professional":true},
+  {"id":"daywell","title":"DAYWELL","subtitle":"Personal planning and focus sessions with private, on-device AI assistance.","icon":"timer","professional":true},
+  {"id":"loadout","title":"FORBIDDEN JUTSU. LEGAL DEPENDENCIES.","subtitle":"A carefully chosen stack. And several packages I am emotionally dependent on.","icon":"gear","professional":false},
+  {"id":"training","title":"THE TRAINING ARC NEVER ENDS.","subtitle":"Neither does the documentation. An unfortunate coincidence.","icon":"bars","professional":false},
+  {"id":"debug","title":"THE COMPILER'S COMPLAINT DESK.","subtitle":"Open 24/7. Accepts valid syntax. Rejects my entire personality.","icon":"code","professional":false},
+  {"id":"activity","title":"THE COMMIT HISTORY HAS RECEIPTS.","subtitle":"A training montage, but the camera never leaves the keyboard.","icon":"chart","professional":false},
+  {"id":"previews","title":"BONUS FOOTAGE. NO FILLER ARC.","subtitle":"The projects move too. Finally, someone else is doing the work.","icon":"play","professional":false},
+  {"id":"motion","title":"YES, THE HEADINGS ARE MOVING.","subtitle":"The bugs requested equal screen time. Their application was denied.","icon":"orbit","professional":false}
+]
