@@ -1,177 +1,134 @@
-<!-- Three-colour identity: saffron #FF9300, ivory #FFF3D6, forest #073B2A. -->
-<img src="assets/naruto-banner.png" width="1200" alt="Naruto Uzumaki and overwhelmed shadow clones at a laptop. Whatever07 / Asuwath Kumaresh. Believe it. The build failed again. Must be the compiler.">
-
+<!-- Motion identity: saffron #FF9300 / ivory #FFF3D6 / forest #073B2A. -->
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/naruto-debug-jutsu.png">
-  <img src="assets/naruto-debug-jutsu.gif" width="1200" alt="Animated chibi Naruto blinks and floats in swirling orange chakra beside a sarcastic terminal. Ninja way: blame the cache. 99 clones, all asking Stack Overflow.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile-v2.png">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-v2.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-motion-v2.png">
+  <img src="assets/hero-motion-v2.gif" width="1200" alt="Whatever07 — Asuwath Kumaresh. Naruto attacks with Rasengan inside an animated chakra ring. Main character energy. Side-quest attention span. A terminal types: 99 clones. Same stack trace.">
 </picture>
 
-<h2 align="center">Asuwath Kumaresh / Whatever07</h2>
-<p align="center"><strong>SOFTWARE DEVELOPMENT &nbsp; ✦ &nbsp; CYBERSECURITY &nbsp; ✦ &nbsp; APPLIED AI</strong><br><em>Future Hokage of “it worked five minutes ago.”</em></p>
+<p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>My ninja way is shipping useful things. My compiler has filed a restraining order.</em></p>
 
 <p align="center">
-  <a href="#family-guard"><strong>🛡️ FAMILY GUARD</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#easata"><strong>🌐 EASATA</strong></a>
-  &nbsp; / &nbsp;
-  <a href="https://easata.onrender.com/"><strong>LIVE DEMO ↗</strong></a>
-  &nbsp; / &nbsp;
-  <a href="#receipts"><strong>THE RECEIPTS ↓</strong></a>
+  <a href="#main-quests"><strong>THE PROJECTS</strong></a> &nbsp; / &nbsp;
+  <a href="https://easata.onrender.com/"><strong>LIVE EASATA ↗</strong></a> &nbsp; / &nbsp;
+  <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>ALL REPOS ↗</strong></a>
 </p>
 
-I build apps for **safer digital lives, clearer decisions, and everyday problems**. Software development, cybersecurity, and applied AI are my training arc. Family Guard and EASATA are the results. The compiler is my recurring villain.
+I build apps for **safer digital lives, clearer decisions, and everyday problems**. Family Guard and EASATA are my main projects. The other repositories are what happens when I say, “This should only take a weekend.”
 
-**Special moves:** shipping useful apps, investigating suspicious things, and summoning 99 shadow clones to stare at the same stack trace.
+> **Talk-no-jutsu does not work on TypeScript. Apparently it wants actual types. Unreasonable.**
 
-> **Talk-no-jutsu does not work on TypeScript. I have filed a complaint with the Hidden Leaf.**
+<a name="main-quests"></a>
 
+## 01 / THE MAIN QUESTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
 <a name="family-guard"></a>
-
-## 🛡️ 01 / FAMILY GUARD
-
-### Because “five more minutes” apparently needs a backend.
-
-Connected parent and child apps for screen-time controls, DNS filtering, tasks, rewards, and opt-in location sharing. An animated companion brings a friendlier face to the child's experience.
-
+<h3>🛡️ Family Guard</h3>
+<p><strong>Because “five more minutes” needs a backend.</strong></p>
+<p>Connected parent and child apps for screen-time controls, DNS filtering, tasks, rewards, and opt-in location sharing. Includes animated companions and learning quests.</p>
 <a href="assets/family-guard-ui-demo.gif">
   <picture>
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/family-guard-ui-mobile.png">
     <source media="(max-width: 600px)" srcset="assets/family-guard-ui-mobile.gif">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/family-guard-ui-demo.png">
-    <img src="assets/family-guard-ui-demo.gif" width="1200" alt="Family Guard's original Flutter UI: animated hamster companion, learning quest, focus timer, and daily and hourly screen-time charts, with a highlighted step guide.">
+    <img src="assets/family-guard-ui-demo.gif" width="580" alt="Family Guard's real Flutter UI with an animated hamster, learning quest, focus timer, and screen-time charts.">
   </picture>
 </a>
-
-| 🐹 A buddy with a purpose | 🎯 A little structure | 📊 A clearer picture |
-| :--- | :--- | :--- |
-| Animated companions and learning quests | Tasks, rewards, and focus sessions | Screen-time activity and family controls |
-
-<p>
-  <a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><img src="https://img.shields.io/badge/EXPLORE-FAMILY_GUARD-FF9300?style=for-the-badge&amp;labelColor=073B2A&amp;logo=github&amp;logoColor=FFF3D6" alt="Explore Family Guard source code"></a>
-  <a href="assets/family-guard-ui-demo.gif"><img src="https://img.shields.io/badge/VIEW-FULL_UI_PREVIEW-FF9300?style=for-the-badge&amp;labelColor=073B2A" alt="Open the full Family Guard UI animation"></a>
-</p>
-
-**Flutter · Dart · Android · Supabase**<br>
-<sub>Preview: actual Flutter widgets rendered with sample data. Android device services and cloud sync are outside this UI recording.</sub>
-
+<p><strong>Flutter · Dart · Android · Supabase</strong></p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>EXPLORE THE SOURCE ↗</strong></a> &nbsp; · &nbsp; <a href="assets/family-guard-ui-demo.gif">Full preview ↗</a></p>
+</td>
+<td width="50%" valign="top">
 <a name="easata"></a>
-
-## 🌐 02 / EASATA
-
-### Suspicious transaction? My trust issues brought a dashboard.
-
-An explainable transaction-risk demo that connects suspicious payments, supporting explanations, analyst views, and a customer response workflow—from **“Was this you?”** to simulated account actions and case management.
-
+<h3>🌐 EASATA</h3>
+<p><strong>My trust issues brought a dashboard.</strong></p>
+<p>An explainable transaction-risk demo: suspicious payment scenarios, supporting explanations, analyst views, and a customer-response workflow with simulated actions.</p>
 <a href="https://easata.onrender.com/">
   <picture>
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/easata-ui-mobile.png">
     <source media="(max-width: 600px)" srcset="assets/easata-ui-mobile.gif">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/easata-ui-demo.png">
-    <img src="assets/easata-ui-demo.gif" width="1200" alt="The running EASATA frontend moves through dashboard, high-risk payment scenario, flagged results, and explanations, with a progress strip showing each step.">
+    <img src="assets/easata-ui-demo.gif" width="580" alt="EASATA's running frontend simulation: dashboard, suspicious payment, flagged results, and risk explanations.">
   </picture>
 </a>
+<p><strong>React · TypeScript · FastAPI · CatBoost · SHAP</strong></p>
+<p><a href="https://easata.onrender.com/"><strong>TRY THE LIVE DEMO ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/EASATA">Source ↗</a></p>
+</td>
+</tr>
+</table>
 
-| 💳 Simulate a payment | 🔎 Understand the alert | 🧾 Follow the response |
+<sub>Family Guard preview: real Flutter widgets with sample data; device services and cloud sync are outside the recording. EASATA preview: frontend simulation with synthetic payments, rules-based scores, and simulated outcomes; not backend model inference or real payment processing.</sub>
+
+## 02 / SIDE QUESTS GOT OUT OF HAND
+
+| Project | The useful part | The honest part |
 | :--- | :--- | :--- |
-| Explore normal and suspicious scenarios | Inspect the contributing risk signals | Review explanations and simulated next steps |
+| **🧠 [RecallMind](https://github.com/asuwathkumaresh07-cyber/recallmind)** | Notes → study plans, quizzes, flashcards, summaries | My brain kept treating revision like optional filler. |
+| **🛡️ [CyberSentinel](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)** | Lookalike domains, phishing evidence, investigation reports | That suspicious domain is definitely your bank. Sure, buddy. |
+| **🎯 [Daywell](https://github.com/asuwathkumaresh07-cyber/FocusFlow)** | Planning, focus sessions, on-device AI, animated companion | Built a focus app. Immediately started another project. |
 
-<p>
-  <a href="https://easata.onrender.com/"><img src="https://img.shields.io/badge/OPEN-LIVE_EASATA_DEMO-FF9300?style=for-the-badge&amp;labelColor=073B2A&amp;logo=render&amp;logoColor=FFF3D6" alt="Open EASATA's live web demo"></a>
-  <a href="https://github.com/asuwathkumaresh07-cyber/EASATA"><img src="https://img.shields.io/badge/VIEW-SOURCE_CODE-FF9300?style=for-the-badge&amp;labelColor=073B2A&amp;logo=github&amp;logoColor=FFF3D6" alt="Explore EASATA source code"></a>
+## 03 / THE LOADOUT
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-FF9300?style=for-the-badge&amp;logo=flutter&amp;logoColor=073B2A" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-073B2A?style=for-the-badge&amp;logo=dart&amp;logoColor=FFF3D6" alt="Dart">
+  <img src="https://img.shields.io/badge/Python-FF9300?style=for-the-badge&amp;logo=python&amp;logoColor=073B2A" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-073B2A?style=for-the-badge&amp;logo=typescript&amp;logoColor=FFF3D6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-FF9300?style=for-the-badge&amp;logo=javascript&amp;logoColor=073B2A" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-073B2A?style=for-the-badge&amp;logo=react&amp;logoColor=FFF3D6" alt="React">
+  <img src="https://img.shields.io/badge/FastAPI-FF9300?style=for-the-badge&amp;logo=fastapi&amp;logoColor=073B2A" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Supabase-073B2A?style=for-the-badge&amp;logo=supabase&amp;logoColor=FFF3D6" alt="Supabase">
+  <img src="https://img.shields.io/badge/SQLite-FF9300?style=for-the-badge&amp;logo=sqlite&amp;logoColor=073B2A" alt="SQLite">
 </p>
 
-**React · TypeScript · FastAPI · CatBoost · SHAP**<br>
-<sub>Preview: locally recorded frontend simulation, with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub>
+**Currently training:** CTFs, reverse engineering, web and network security, computer vision, useful AI, and AWS cloud security. Also learning to stop naming commits `final_final_actual_final`.
 
-## 🪩 03 / ALSO ESCAPED MY IDE
+<table>
+<tr>
+<td width="72%" valign="middle">
+<h3>“It works on my machine.”</h3>
+<p>Great. We'll deploy your machine.</p>
+<p><strong>Rasengan: powerful.<br>Resolving merge conflicts: still a forbidden jutsu.</strong></p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>INSPECT THE DAMAGE. I MEAN, THE REPOS. ↗</strong></a></p>
+</td>
+<td width="28%" align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/naruto-reaction-v2.png">
+  <img src="assets/naruto-reaction-v2.gif" width="230" alt="Naruto's smug grin — the exact face of someone whose code only works locally.">
+</picture>
+</td>
+</tr>
+</table>
 
-Side quests. Because the main quest was apparently too peaceful.
+<details>
+<summary><strong>Training log, extra demos, and animation sources ↓</strong></summary>
 
-| Project | What it does | The unfiltered mission briefing |
-| :--- | :--- | :--- |
-| **🧠 [RecallMind](https://github.com/asuwathkumaresh07-cyber/recallmind)** | Notes into study plans, quizzes, flashcards, and summaries | For when your brain treats revision like optional filler. |
-| **🛡️ [CyberSentinel](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)** | Lookalike-domain discovery, phishing evidence, and investigation reports | That suspicious domain is definitely your bank. Sure, buddy. |
-| **🎯 [Daywell](https://github.com/asuwathkumaresh07-cyber/FocusFlow)** | Planning, focus sessions, on-device AI, and an animated companion | Built a focus app. Immediately started another project. Growth. |
-
-<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>ENTER THE REPOSITORY RABBIT HOLE ↗</strong></a></p>
-
-<a name="receipts"></a>
-
-## 📊 04 / LESS TALK. MORE COMMITS.
-
-My contribution history. A less dramatic training montage, with more keyboard noise.
+### GitHub activity
 
 <a href="https://github.com/asuwathkumaresh07-cyber?tab=overview">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity.png">
-    <img src="assets/activity.gif" width="1200" alt="GitHub contribution calendar, active days, contribution totals, public original repositories, and language shares, with a looping scan highlight.">
+    <img src="assets/activity.gif" width="1200" alt="GitHub contribution calendar, contribution totals, public original repositories, and language shares, with an animated scan highlight.">
   </picture>
 </a>
 
-<sub>GitHub snapshot at the timestamp shown. The highlight animates; the numbers are a dated snapshot. Language share measures public repository code bytes.</sub>
+The numbers are a dated snapshot at the timestamp shown; the highlight animates. Language share measures public-repository code bytes. The optional refresh workflow remains prepared in [`automation/refresh-profile.yml`](automation/refresh-profile.yml).
 
-## 🧰 05 / FORBIDDEN JUTSU, LEGAL DEPENDENCIES
+### More project previews
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-FF9300?style=for-the-badge&amp;logo=flutter&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-FF9300?style=for-the-badge&amp;logo=dart&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="Dart">
-  <img src="https://img.shields.io/badge/Python-FF9300?style=for-the-badge&amp;logo=python&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-FF9300?style=for-the-badge&amp;logo=typescript&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-FF9300?style=for-the-badge&amp;logo=javascript&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-FF9300?style=for-the-badge&amp;logo=react&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="React">
-  <img src="https://img.shields.io/badge/FastAPI-FF9300?style=for-the-badge&amp;logo=fastapi&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Supabase-FF9300?style=for-the-badge&amp;logo=supabase&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="Supabase">
-  <img src="https://img.shields.io/badge/SQLite-FF9300?style=for-the-badge&amp;logo=sqlite&amp;logoColor=FFF3D6&amp;labelColor=073B2A" alt="SQLite">
-</p>
+- [Family Guard companion artwork](https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/live-pets-preview.png)
+- [EASATA globe animation](https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif)
+- [RecallMind demo GIF](https://raw.githubusercontent.com/asuwathkumaresh07-cyber/recallmind/main/docs/images/recallmind-demo.gif)
+- [How the actual app previews were captured](scripts/PROJECT_PREVIEWS.md)
 
-**Currently curious about:** CTFs, reverse engineering, web and network security, computer vision, useful AI, AWS cloud security, and why deleting one comment somehow broke the build.
+### Motion design
 
-<details>
-<summary><strong>Open the forbidden debugging scroll ↓</strong></summary>
+The hero is a six-second, 20-fps GIF with actual Naruto anime footage, rotating chakra rings, moving particles, speed trails, a travelling highlight, and typed developer jokes. Mobile uses a separate portrait composition. Static PNGs are provided for reduced-motion settings.
 
-```text
-Sensei: Have you tried turning it off and on again?
-Me:     I have tried turning my career off and on again.
+The authored graphics use saffron, ivory, and forest green. Anime clips and actual app screenshots retain their original colours. Terminal messages are jokes, not live project metrics.
 
-Rasengan:       high damage, terrible merge conflict resolution.
-Shadow clones: excellent teamwork, identical bad assumptions.
-Talk-no-jutsu:  still waiting for compiler support.
-```
-
-All ninja status messages are jokes. The project demos above are the actual work.
-
-</details>
-
-<h2 align="center">SHIP THE JUTSU. READ THE ERROR.</h2>
-<p align="center"><strong>Whatever07</strong> / Asuwath Kumaresh<br><em>Believe it. Or inspect the source. Honestly, inspect the source.</em></p>
-
-<details>
-<summary><strong>Extra demos, companions, and the technical bit ↓</strong></summary>
-
-### Family Guard's original companions
-
-<img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/childguard-ak-/main/artifacts/live-pets-preview.png" width="1000" alt="Companion artwork included in the original Family Guard project: cat outfits, hamster, and robot.">
-
-Artwork credits and licenses are documented in the [Family Guard repository](https://github.com/asuwathkumaresh07-cyber/childguard-ak-).
-
-### EASATA's landing animation
-
-<a href="https://easata.onrender.com/"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/EASATA/main/docs/easata-globe.gif" width="900" alt="EASATA's original animated blue globe."></a>
-
-### RecallMind in action
-
-<a href="https://github.com/asuwathkumaresh07-cyber/recallmind"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/recallmind/main/docs/images/recallmind-demo.gif" width="900" alt="RecallMind: import notes, generate a study set, and take a quiz."></a>
-
-### How the previews are made
-
-The self-hosted GIFs loop automatically, with static PNG alternatives for reduced-motion settings. Family Guard is captured from its real Flutter widgets with sample data in a test harness. EASATA is recorded from its running local frontend simulation. No app screens were redrawn or replaced with generated mockups. See [capture sources and instructions](scripts/PROJECT_PREVIEWS.md).
-
-The GitHub activity image is a dated snapshot. The daily-refresh workflow is prepared in [`automation/refresh-profile.yml`](automation/refresh-profile.yml) and still needs to be placed at `.github/workflows/refresh-profile.yml` to enable its scheduled updates. It publishes aggregate contributions and public-repository language data, not private repository names.
-
-### Naruto theme and motion
-
-The hero features generated fan artwork of Naruto Uzumaki. Naruto belongs to its respective creators and rights holders; this personal fan-themed profile is not affiliated with them.
-
-The second panel is a self-hosted GIF rendered from an SVG illustration with a blinking, floating chibi Naruto, orbiting chakra, a blinking cursor, and three rotating developer jokes. It uses saffron, ivory, and forest green. Reduced-motion settings select a static PNG. Actual project screenshots retain their original colours. Ninja dialogue and clone/test counts are decorative jokes, not measured project statistics. See [animation source and rendering instructions](scripts/NARUTO_THEME.md).
+See [source GIF credits and reproducible rendering instructions](scripts/MOTION_V2.md).
 
 </details>
