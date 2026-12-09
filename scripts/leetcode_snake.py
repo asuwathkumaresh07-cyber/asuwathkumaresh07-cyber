@@ -59,7 +59,7 @@ def stats(counts, today):
     return current, longest, sum(v > 0 for v in window.values()), sum(window.values())
 
 
-def render(username, counts, today, animated=True, fetched_at=None):
+def render(username, counts, today, animated=True, fetched_at=None, mobile=False):
     start = today - timedelta(days=364)
     grid_start = start - timedelta(days=(start.weekday() + 1) % 7)
     columns = ((today - grid_start).days + 7) // 7
@@ -69,46 +69,53 @@ def render(username, counts, today, animated=True, fetched_at=None):
     steps = len(route)
     current, longest, active, total = stats(counts, today)
     title = 'LEETCODE // EXPEDITION LOG'
-    s = ['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="358" viewBox="0 0 1200 358" role="img" aria-labelledby="title desc">',
+    width, height = (700, 430) if mobile else (1200, 358)
+    ox, oy, pitch, size = (28, 290, 12, 9) if mobile else (42, 182, 21, 16)
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
          f'<title id="title">{title} — {escape(username)}</title>',
          f'<desc id="desc">Snake animation of real LeetCode daily submissions. {current} day current streak, {longest} day longest streak in the last 365 days. Submission counts include repeat attempts. UTC dates.</desc>',
-         '<rect width="1200" height="358" rx="12" fill="#101916"/>',
-         '<path d="M0 0H1200V5H0Z" fill="#91b78c"/>',
-         f'<text x="36" y="42" fill="#c6d8ae" font-family="monospace" font-size="15" letter-spacing="3">{title}</text>',
+         f'<rect width="{width}" height="{height}" rx="8" fill="#101113"/>',
+         f'<path d="M0 0H{width}V3H0Z" fill="#ad3a31"/>',
+         f'<text x="36" y="42" fill="#cb8171" font-family="monospace" font-size="15" letter-spacing="3">{title}</text>',
          f'<text x="36" y="74" fill="#ede8d6" font-family="sans-serif" font-size="25" font-weight="700">{escape(username)} / Beyond the next problem.</text>']
     for i, (value, label) in enumerate([(current, 'CURRENT STREAK'), (longest, 'LONGEST / 365D'), (active, 'ACTIVE DAYS / 365D'), (total, 'SUBMISSIONS / 365D')]):
-        x = 36 + i * 285
-        s += [f'<text x="{x}" y="122" fill="#e1c48a" font-family="monospace" font-size="29">{value}</text>',
-              f'<text x="{x}" y="145" fill="#a2b4a3" font-family="monospace" font-size="12">{label}</text>']
-    ox, oy, pitch = 42, 182, 21
+        x = 36 + (i % 2) * 340 if mobile else 36 + i * 285
+        y = 128 + (i // 2) * 85 if mobile else 122
+        s += [f'<text x="{x}" y="{y}" fill="#e4c99c" font-family="monospace" font-size="{38 if mobile else 29}">{value}</text>',
+              f'<text x="{x}" y="{y+24}" fill="#b7a69b" font-family="monospace" font-size="{15 if mobile else 12}">{label}</text>']
     s.append('<g>')
     for x in range(columns):
         for y in range(7):
             day = grid_start + timedelta(days=x * 7 + y)
             count = counts.get(day.isoformat(), 0) if start <= day <= today else 0
-            color = '#22332a' if start <= day <= today else '#17231d'
-            s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="16" height="16" rx="3" fill="{color}"/>')
+            color = '#282327' if start <= day <= today else '#1b191c'
+            s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="{size}" height="{size}" rx="2" fill="{color}"/>')
             if count:
-                color = ['#46674b', '#65885c', '#91b578', '#c5dba2'][min(3, (count - 1) // 3)]
+                color = ['#603633', '#93433b', '#c25945', '#f1986c'][min(3, (count - 1) // 3)]
                 arrival = route.index((x, y)) / (steps - 1)
-                s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="16" height="16" rx="3" fill="{color}"><title>{day}: {count} submissions</title>')
+                s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="{size}" height="{size}" rx="2" fill="{color}"><title>{day}: {count} submissions</title>')
                 if animated:
                     s.append(f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;{arrival:.6f};{min(1, arrival+0.00001):.6f};1" dur="30s" repeatCount="indefinite"/>')
                 s.append('</rect>')
     s.append('</g>')
     if animated:
-        s.append(f'<svg x="{ox-23}" y="{oy-3}" width="{columns*pitch+46}" height="153" viewBox="-23 -3 {columns*pitch+46} 153" overflow="hidden">')
+        s.append(f'<svg x="{ox-pitch}" y="{oy-3}" width="{columns*pitch+pitch*2}" height="{pitch*7+6}" viewBox="{-pitch} -3 {columns*pitch+pitch*2} {pitch*7+6}" overflow="hidden">')
         for segment in range(9, -1, -1):
             points = [route[max(0, i-segment)] for i in range(steps)]
             values = ';'.join(f'{x*pitch} {y*pitch}' for x,y in points)
-            color = '#e6ca90' if segment == 0 else '#b6cba1'
-            s.append(f'<g><animateTransform attributeName="transform" type="translate" values="{values}" dur="30s" calcMode="discrete" repeatCount="indefinite"/><rect width="16" height="16" rx="5" fill="{color}" opacity="{1-segment*0.055:.2f}"/>')
+            color = '#f0dfba' if segment == 0 else '#ce7060'
+            key_times = ';'.join(f'{i/(steps-1):.6f}' for i in range(steps))
+            s.append(f'<g><animateTransform attributeName="transform" type="translate" values="{values}" keyTimes="{key_times}" dur="30s" calcMode="discrete" repeatCount="indefinite"/><rect width="{size}" height="{size}" rx="3" fill="{color}" opacity="{1-segment*0.055:.2f}"/>')
             if segment == 0:
-                s.append('<circle cx="5" cy="5" r="1.5" fill="#101916"/><circle cx="11" cy="5" r="1.5" fill="#101916"/>')
+                s.append(f'<circle cx="{size*.3}" cy="{size*.3}" r="{size*.09}" fill="#101113"/><circle cx="{size*.7}" cy="{size*.3}" r="{size*.09}" fill="#101113"/>')
             s.append('</g>')
         s.append('</svg>')
     stamp = escape(fetched_at or today.isoformat())
-    s += [f'<text x="36" y="344" fill="#a2b4a3" font-family="monospace" font-size="11">{start} — {today} · UTC · daily submissions, including repeat attempts · fetched {stamp}</text>', '</svg>']
+    if mobile:
+        s += [f'<text x="28" y="397" fill="#b7a69b" font-family="monospace" font-size="13">{start} — {today} / UTC / submissions</text>', f'<text x="28" y="418" fill="#b7a69b" font-family="monospace" font-size="12">LAST FETCH: {stamp}</text>']
+    else:
+        s.append(f'<text x="36" y="344" fill="#b7a69b" font-family="monospace" font-size="11">{start} — {today} · UTC · daily submissions, including repeat attempts · fetched {stamp}</text>')
+    s.append('</svg>')
     return ''.join(s)
 
 
@@ -140,9 +147,11 @@ def main():
                     'submissions': counts}
     # Do not replace any last successful asset until every network request has succeeded.
     args.output.mkdir(parents=True, exist_ok=True)
-    for animated, name in [(True, 'leetcode-snake.svg'), (False, 'leetcode-calendar.svg')]:
-        output = render(args.username, counts, today, animated, snapshot.get('fetched_at'))
-        (args.output / name).write_text(output, encoding='utf-8')
+    for mobile in [False, True]:
+        suffix = '-mobile' if mobile else ''
+        for animated, stem in [(True, 'leetcode-snake'), (False, 'leetcode-calendar')]:
+            output = render(args.username, counts, today, animated, snapshot.get('fetched_at'), mobile)
+            (args.output / (stem + suffix + '.svg')).write_text(output, encoding='utf-8')
     (args.output / 'leetcode.json').write_text(json.dumps(snapshot, indent=2) + '\n', encoding='utf-8')
     print('Rendered real LeetCode calendar:', args.username, stats(counts, today))
 

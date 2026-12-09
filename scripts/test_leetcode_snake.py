@@ -32,6 +32,14 @@ class CalendarTests(unittest.TestCase):
                 self.assertFalse(still.findall('.//s:animate', ns))
                 self.assertFalse(still.findall('.//s:animateTransform', ns))
 
+    def test_phone_calendar_has_separate_layout_and_synchronized_animation(self):
+        ns = {'s': 'http://www.w3.org/2000/svg'}
+        root = ET.fromstring(render('Whatever077', {'2026-12-09': 3}, date(2026, 12, 9), mobile=True))
+        self.assertEqual(root.attrib['viewBox'], '0 0 700 430')
+        self.assertEqual(len(root.findall('.//s:animateTransform', ns)), 10)
+        for anim in root.findall('.//s:animateTransform', ns):
+            self.assertEqual(len(anim.attrib['keyTimes'].split(';')), len(anim.attrib['values'].split(';')))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -1,40 +1,59 @@
-<!-- Original AoT-inspired vector artwork. All project descriptions retain their factual scope. -->
+<!-- Cinematic AoT profile. Personal sections contain humour; project descriptions retain their factual scope. -->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/aot/hero-mobile.svg">
-  <img src="assets/aot/hero.svg" width="1200" alt="Asuwath Kumaresh — Build beyond the walls. Attack on Titan inspired illustration of the walls, a titan, and a scout insignia.">
+  <source media="(max-width: 600px)" srcset="assets/aot/hero-cinematic-mobile.png">
+  <img src="assets/aot/hero-cinematic.png" width="1200" alt="Asuwath Kumaresh. Levi and the Colossal Titan above the walls. I ship code. The bugs ship themselves.">
+</picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/aot/status-mobile-v2.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/status-still-v2.svg">
+  <img src="assets/aot/status-v2.svg" width="1200" alt="Current threat level: one small feature.">
 </picture>
 
-<p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>Dedicate your heart. Then check the build logs.</em></p>
-
 <p align="center">
-  <a href="#main-quests"><strong>MISSIONS</strong></a> &nbsp; / &nbsp;
-  <a href="https://easata.onrender.com/"><strong>LIVE EASATA ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><strong>RECALLMIND ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE ↗</strong></a>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/salute-still.svg">
-  <img src="assets/aot/scouts.gif" width="700" alt="Attack on Titan: a scout dedicates their heart with the Survey Corps salute.">
-</picture>
+<a href="#main-quests"><strong>PROJECTS</strong></a> &nbsp; / &nbsp;
+<a href="https://easata.onrender.com/"><strong>EASATA LIVE ↗</strong></a> &nbsp; / &nbsp;
+<a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><strong>RECALLMIND LIVE ↗</strong></a> &nbsp; / &nbsp;
+<a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE ↗</strong></a>
 </p>
 
 
 <a name="about"></a>
 
-<p><img src="assets/aot/about.svg" width="1200" alt="SCOUT PERSONNEL FILE"></p>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/aot/about-mobile-v2.svg">
+<img src="assets/aot/about-v2.svg" width="1200" alt="HUMANITY HAS TITANS. I HAVE TYPE ERRORS.">
+</picture>
 
-I build software around **digital wellbeing, security investigations, explainable AI, and practical learning tools**. I like turning a complicated workflow into something a person can actually use.
+I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like taking a complicated workflow and turning it into something a person can actually use.
 
-Outside the walls: ambitious ideas, too many browser tabs, and a stack trace that thinks it is the final boss.
+The Survey Corps goes beyond the walls. I go beyond the documentation. We both return with casualties.
 
-> **The Titans are outside. The production bug is already inside.**
+| Field report | Current situation |
+| :--- | :--- |
+| **Special ability** | Turning “a quick idea” into a repository with its own problems. |
+| **Combat strategy** | Read the stack trace. Disagree with it. Read it again. |
+| **Relationship with Git** | Committed. Occasionally detached. |
+| **Levi’s code review** | “I said clean code. Why is there a `final_final_v3`?” |
+
+> **I don't fear the Colossal Titan. I fear a green CI pipeline with no tests.**
 
 
 <a name="main-quests"></a>
 
-<p><img src="assets/aot/main-quests.svg" width="1200" alt="MISSIONS BEYOND THE WALLS"></p>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/aot/main-quests-mobile-v2.svg">
+<img src="assets/aot/main-quests-v2.svg" width="1200" alt="SELECTED PROJECTS">
+</picture>
+
+A selection of applications and investigation tools, with source code, demonstrations, and implementation details.
+
+| Project | Focus | Explore |
+| :--- | :--- | :--- |
+| **Family Guard** | Connected family digital wellbeing and device controls | [Source](https://github.com/asuwathkumaresh07-cyber/childguard-ak-) |
+| **EASATA** | Explainable transaction-risk analysis and review workflows | [Live demo](https://easata.onrender.com/) · [Source](https://github.com/asuwathkumaresh07-cyber/EASATA) |
+| **RecallMind** | Source-linked study planning and practice | [Live app](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [Source](https://github.com/asuwathkumaresh07-cyber/recallmind) |
+| **CyberSentinel** | Brand impersonation and phishing investigations | [Source](https://github.com/asuwathkumaresh07-cyber/CyberSentinel) |
+| **Daywell** | Personal planning and optional on-device AI | [Source](https://github.com/asuwathkumaresh07-cyber/FocusFlow) |
 
 ### Family Guard
 
@@ -84,12 +103,8 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <p><a href="https://easata.onrender.com/"><strong>OPEN LIVE DEMO ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/EASATA">View source ↗</a></p>
 <sub>The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub>
 
-
-<a name="sidequests"></a>
-
-<p><img src="assets/aot/sidequests.svg" width="1200" alt="FIELD EXPEDITIONS"></p>
-
-### RecallMind
+<details>
+<summary><strong>RecallMind</strong> — Study planning, quizzes, and spaced repetition</summary>
 
 **A study workflow built around the learner's own material.**
 
@@ -105,7 +120,10 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 
 [**Open live app ↗**](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [View source ↗](https://github.com/asuwathkumaresh07-cyber/recallmind)
 
-### CyberSentinel
+</details>
+
+<details>
+<summary><strong>CyberSentinel</strong> — Evidence-focused phishing investigations</summary>
 
 **An evidence-focused workspace for brand impersonation and phishing investigations.**
 
@@ -123,7 +141,10 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 
 [**Explore the investigation workflow ↗**](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
 
-### Daywell
+</details>
+
+<details>
+<summary><strong>Daywell</strong> — Personal planning with optional local AI</summary>
 
 **Personal planning and focus support with optional on-device AI.**
 
@@ -139,61 +160,73 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 
 [**View Daywell source ↗**](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
 
+</details>
+
 
 <a name="loadout"></a>
 
-<p><img src="assets/aot/loadout.svg" width="1200" alt="ODM GEAR / ENGINEERING KIT"></p>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/aot/loadout-mobile-v2.svg">
+<img src="assets/aot/loadout-v2.svg" width="1200" alt="ODM GEAR, BUT THE DEPENDENCIES ARE WORSE.">
+</picture>
+
+Levi gets two blades and a gas canister. I get nine tools, fourteen version conflicts, and a package manager that needs emotional support.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-718866?style=for-the-badge&amp;logo=flutter&amp;logoColor=F1EAD8" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-17231C?style=for-the-badge&amp;logo=dart&amp;logoColor=BDCCAA" alt="Dart">
-  <img src="https://img.shields.io/badge/Python-718866?style=for-the-badge&amp;logo=python&amp;logoColor=F1EAD8" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-17231C?style=for-the-badge&amp;logo=typescript&amp;logoColor=BDCCAA" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-718866?style=for-the-badge&amp;logo=javascript&amp;logoColor=F1EAD8" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-17231C?style=for-the-badge&amp;logo=react&amp;logoColor=BDCCAA" alt="React">
-  <img src="https://img.shields.io/badge/FastAPI-718866?style=for-the-badge&amp;logo=fastapi&amp;logoColor=F1EAD8" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Supabase-17231C?style=for-the-badge&amp;logo=supabase&amp;logoColor=BDCCAA" alt="Supabase">
-  <img src="https://img.shields.io/badge/SQLite-718866?style=for-the-badge&amp;logo=sqlite&amp;logoColor=F1EAD8" alt="SQLite">
+<img src="https://img.shields.io/badge/Flutter-A8342D?style=for-the-badge&amp;logo=flutter&amp;logoColor=F0E5D3" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-19191D?style=for-the-badge&amp;logo=dart&amp;logoColor=D5BBA2" alt="Dart">
+<img src="https://img.shields.io/badge/Python-A8342D?style=for-the-badge&amp;logo=python&amp;logoColor=F0E5D3" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-19191D?style=for-the-badge&amp;logo=typescript&amp;logoColor=D5BBA2" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-A8342D?style=for-the-badge&amp;logo=javascript&amp;logoColor=F0E5D3" alt="JavaScript">
+<img src="https://img.shields.io/badge/React-19191D?style=for-the-badge&amp;logo=react&amp;logoColor=D5BBA2" alt="React">
+<img src="https://img.shields.io/badge/FastAPI-A8342D?style=for-the-badge&amp;logo=fastapi&amp;logoColor=F0E5D3" alt="FastAPI">
+<img src="https://img.shields.io/badge/Supabase-19191D?style=for-the-badge&amp;logo=supabase&amp;logoColor=D5BBA2" alt="Supabase">
+<img src="https://img.shields.io/badge/SQLite-A8342D?style=for-the-badge&amp;logo=sqlite&amp;logoColor=F0E5D3" alt="SQLite">
 </p>
 
+**Currently training:** CTFs, reverse engineering, web and network security, computer vision, applied AI, and AWS cloud security.
 
-<a name="training"></a>
-
-<p><img src="assets/aot/training.svg" width="1200" alt="TRAINING REGIMENT"></p>
-
-**Currently exploring:** CTFs, reverse engineering, web and network security, computer vision, useful AI, and AWS cloud security.
-
-Also training in the advanced technique of reading the error message before launching a full expedition through the codebase.
-
-> **Levi would clean the codebase. I opened another branch.**
+**Also training:** reading the error before rewriting the architecture. Results remain classified.
 
 
 <a name="activity"></a>
 
-<p><img src="assets/aot/activity.svg" width="1200" alt="THE CONSISTENCY CAMPAIGN"></p>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/aot/activity-mobile-v2.svg">
+<img src="assets/aot/activity-v2.svg" width="1200" alt="DEDICATE YOUR HEART. THE SNAKE IS HUNGRY.">
+</picture>
 
-<p align="center"><strong>One day. One more attempt. Keep moving forward.</strong></p>
+The snake eats my LeetCode activity. Finally, someone benefits from my questionable sleep schedule.
 
 <a href="https://leetcode.com/u/Whatever077/">
 <picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/leetcode-calendar-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/aot/leetcode-snake-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/leetcode-calendar.svg">
-  <img src="assets/aot/leetcode-snake.svg" width="1200" alt="Whatever077's real LeetCode submission calendar: an animated snake eats the active days. Current streak and longest streak in the last 365 days appear above the grid.">
+  <img src="assets/aot/leetcode-snake.svg" width="1200" alt="Whatever077's LeetCode submission calendar and streaks, animated as a snake consuming active days.">
 </picture>
 </a>
 
-<sub>Real public LeetCode submission activity, including repeat attempts; dates and streaks use UTC. Current streak allows today to remain incomplete. Longest streak covers the displayed 365 days. The timestamp on the card shows the last successful refresh. <a href="assets/aot/leetcode-calendar.svg">Open the still calendar ↗</a></sub>
+<sub>Public LeetCode submissions, including repeat attempts. UTC dates; longest streak covers the displayed 365 days. The card shows its last successful fetch time. [Still calendar](assets/aot/leetcode-calendar.svg).</sub>
 
----
+<br>
 
-<p align="center"><strong>THE NEXT WALL IS JUST ANOTHER PROBLEM.</strong><br><a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">Explore all repositories ↗</a> · <a href="https://leetcode.com/u/Whatever077/">Follow the training arc ↗</a></p>
+<a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/aot/outro-mobile-v2.svg">
+<img src="assets/aot/outro-v2.svg" width="1200" alt="Humanity survived the Titans. This repository will survive my next refactor. Probably. Explore all repositories.">
+</picture>
+</a>
+
+<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>INSPECT THE REPOSITORIES ↗</strong></a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/Whatever077/">Check the training arc ↗</a></p>
 
 <details>
-<summary><strong>Field notes / artwork, data, and automation</strong></summary>
+<summary>Artwork, data, and rebuild notes</summary>
 
-The AoT-inspired hero and section artwork are original SVG illustrations built by `scripts/build_aot.py`. This fan-made profile is inspired by Attack on Titan; it is not affiliated with its creators. App screenshots and recordings retain their original colours and factual explanations.
+The cinematic desktop and mobile banners were generated with imagegen for this fan-made Attack on Titan profile. This profile is not affiliated with the series. Project screenshots and recordings retain their source colours and original scope notes.
 
-The snake is an animated image, generated from LeetCode's public submission calendar by `scripts/leetcode_snake.py`. It travels through the calendar and consumes active cells; GitHub READMEs display the animation without keyboard controls. A static version is available for reduced motion.
+The snake uses real public LeetCode calendar data. It is an animated image; a still version is available for reduced motion. Automatic refresh remains pending activation of the prepared [workflow](automation/leetcode-snake.yml). The timestamp indicates the data's age.
 
-See [setup, sources, and rebuild instructions](scripts/AOT_THEME.md).
+[Theme, artwork prompts, and rebuild notes](scripts/AOT_V2_ART.md) · [LeetCode data and setup](scripts/AOT_THEME.md)
 
 </details>

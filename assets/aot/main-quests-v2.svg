@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img"><title>SELECTED PROJECTS</title>
+    <defs><linearGradient id="fade"><stop stop-color="#a82e29"/><stop offset="1" stop-color="#18181a"/></linearGradient></defs>
+    <rect width="1200" height="112" fill="#101113"/>
+    <path d="M0 0H1200" stroke="#383034"/><rect x="0" y="0" width="4" height="112" fill="#bd3b32"/>
+    <text x="27" y="77" fill="#402d2e" font-family="Impact,Arial Black,sans-serif" font-size="72" font-weight="900">02</text>
+    <text x="132" y="51" fill="#eee5d4" font-family="Arial,sans-serif" font-size="32" font-weight="900" letter-spacing="1">SELECTED PROJECTS</text>
+    <text x="135" y="80" fill="#c77c70" font-family="monospace" font-size="13" letter-spacing="3">SOFTWARE DEVELOPMENT / SECURITY / APPLIED AI</text>
+    <rect x="132" y="110" width="1036" height="2" fill="url(#fade)"/></svg>
