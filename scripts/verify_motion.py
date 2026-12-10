@@ -8,7 +8,7 @@ import imageio_ffmpeg
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets/aot/eren-motion'
-scenes=['hero','scout-id']+[s['id'] for s in json.loads((ROOT/'scripts/motion_scenes.json').read_text(encoding='utf-8'))]
+scenes=['hero-transformation','scout-id-video']+[s['id'] for s in json.loads((ROOT/'scripts/motion_scenes.json').read_text(encoding='utf-8'))]
 ffmpeg=imageio_ffmpeg.get_ffmpeg_exe()
 manifest=[]
 for scene in scenes:

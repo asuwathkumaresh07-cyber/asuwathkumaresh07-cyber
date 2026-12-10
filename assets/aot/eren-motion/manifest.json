@@ -1,81 +1,81 @@
 [
   {
-    "id": "hero",
+    "id": "hero-transformation",
     "files": {
       "gif": {
-        "bytes": 6643033,
-        "frames": 48,
-        "width": 800,
-        "height": 268
+        "bytes": 1847475,
+        "frames": 60,
+        "width": 960,
+        "height": 320
       },
       "webp": {
-        "bytes": 6076856,
+        "bytes": 400454,
         "frames": 90,
         "width": 1200,
         "height": 400
       },
       "mp4": {
-        "bytes": 3837364
+        "bytes": 415617
       }
     }
   },
   {
-    "id": "hero-mobile",
+    "id": "hero-transformation-mobile",
     "files": {
       "gif": {
-        "bytes": 7822934,
+        "bytes": 2041466,
         "frames": 60,
-        "width": 440,
-        "height": 550
+        "width": 520,
+        "height": 650
       },
       "webp": {
-        "bytes": 6076572,
+        "bytes": 379484,
         "frames": 90,
         "width": 600,
         "height": 750
       },
       "mp4": {
-        "bytes": 3342396
+        "bytes": 329677
       }
     }
   },
   {
-    "id": "scout-id",
+    "id": "scout-id-video",
     "files": {
       "gif": {
-        "bytes": 8640258,
+        "bytes": 7854076,
         "frames": 72,
         "width": 1000,
         "height": 516
       },
       "webp": {
-        "bytes": 4792478,
+        "bytes": 4056622,
         "frames": 120,
         "width": 1200,
         "height": 620
       },
       "mp4": {
-        "bytes": 1016106
+        "bytes": 951225
       }
     }
   },
   {
-    "id": "scout-id-mobile",
+    "id": "scout-id-video-mobile",
     "files": {
       "gif": {
-        "bytes": 3930566,
+        "bytes": 4061660,
         "frames": 120,
         "width": 700,
         "height": 870
       },
       "webp": {
-        "bytes": 96152,
+        "bytes": 96338,
         "frames": 120,
         "width": 700,
         "height": 870
       },
       "mp4": {
-        "bytes": 176714
+        "bytes": 153681
       }
     }
   },

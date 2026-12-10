@@ -3,8 +3,8 @@ const fs=require('node:fs'),path=require('node:path'),{spawn,spawnSync}=require(
 const root=path.resolve(__dirname,'..'),preview=path.join(root,'.preview'),out=path.join(root,'assets/aot/eren-motion');
 const ffmpeg=spawnSync('python',['-c','import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())'],{encoding:'utf8',windowsHide:true}).stdout.trim();
 const configs=JSON.parse(fs.readFileSync(path.join(__dirname,'motion_scenes.json'),'utf8'));
-const jobs=[{id:'hero'},{id:'scout-id'},...configs].flatMap(scene=>[false,true].map(mobile=>({scene,mobile,id:scene.id+(mobile?'-mobile':'')})));
-const only=process.argv.find(a=>a.startsWith('--only='))?.slice(7);const selected=only?jobs.filter(j=>j.id===only):jobs;
+const jobs=[{id:'hero',asset:'hero-transformation'},{id:'scout-id',asset:'scout-id-video'},...configs].flatMap(scene=>[false,true].map(mobile=>({scene,mobile,id:(scene.asset||scene.id)+(mobile?'-mobile':'')})));
+const only=process.argv.find(a=>a.startsWith('--only='))?.slice(7);const selected=only?jobs.filter(j=>j.id===only):process.argv.includes('--features')?jobs.filter(j=>['hero','scout-id'].includes(j.scene.id)):jobs;
 const check=process.argv.includes('--preview');
 fs.mkdirSync(out,{recursive:true});
 const chrome=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless','--disable-gpu','--hide-scrollbars','--no-first-run','--remote-debugging-port=9227','--user-data-dir='+path.join(preview,'motion-chrome')],{stdio:'ignore',windowsHide:true});

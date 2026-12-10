@@ -1,12 +1,12 @@
-# Eren edition / artwork and prompts
+# Archived Eren illustration attempt / prompts
 
-The current profile uses Eren Yeager and the Attack Titan throughout. All three raster assets were generated with the built-in imagegen tool, saved into this repository, and used by the Canvas motion renderer. They follow charcoal `#101113`, ivory `#EEE5D4`, and crimson `#BA3A32`.
+The current profile uses actual Eren reaction and transformation clips, including the banner and ID portrait. The three generated illustrations below are retired. Their provenance and prompts are preserved here, and their files remain available in Git history at commit `474f387`. The current video design and source links are documented in [AOT_MOTION.md](AOT_MOTION.md).
 
 - `assets/aot/hero-eren.png`: landscape developer banner.
 - `assets/aot/hero-eren-mobile.png`: separately composed 4:5 phone banner.
 - `assets/aot/eren-id-portrait.png`: Eren character artwork for the fan-made Scout ID, carrying Asuwath's developer identity. It is not a photograph of the developer.
 
-Animated derivatives, GIF fallbacks, stills, and MP4s are stored under `assets/aot/eren-motion`. The personal copy is Eren-themed; all project descriptions retain their original factual scope. The existing Windows task continues to update the separate public GitHub and LeetCode cards under `assets/aot/live`.
+The current footage-based GIFs, WebP animations, still alternatives, and MP4s are stored under `assets/aot/eren-motion`. The personal copy remains Eren-themed; all project descriptions retain their original factual scope. The existing Windows task continues to update the separate public GitHub and LeetCode cards under `assets/aot/live`.
 
 ## Desktop generation prompt
 

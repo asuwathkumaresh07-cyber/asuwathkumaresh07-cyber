@@ -1,13 +1,13 @@
 <!-- Cinematic AoT profile. Personal sections contain humour; project descriptions retain their factual scope. -->
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/hero-mobile-still.png" width="700" height="875">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/hero-mobile.webp" width="700" height="875">
-  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/hero-mobile.gif" width="700" height="875">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/hero-still.png">
-  <source type="image/webp" srcset="assets/aot/eren-motion/hero.webp">
-  <img src="assets/aot/eren-motion/hero.gif" width="1200" height="400" alt="Asuwath Kumaresh — Eren Yeager edition. I keep moving forward. The bugs follow.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/hero-transformation-mobile-still.png" width="700" height="875">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/hero-transformation-mobile.webp" width="700" height="875">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/hero-transformation-mobile.gif" width="700" height="875">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/hero-transformation-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/hero-transformation.webp">
+  <img src="assets/aot/eren-motion/hero-transformation.gif" width="1200" height="400" alt="Asuwath Kumaresh — One bug. Full Titan mode. Real Eren transformation and reaction clips.">
 </picture>
-<sub><a href="assets/aot/eren-motion/hero.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/hero.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/hero-transformation.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/hero-transformation.gif">GIF ↗</a></sub>
 
 
 <picture>
@@ -37,14 +37,14 @@
 <sub><a href="assets/aot/eren-motion/about.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/about.gif">GIF ↗</a></sub>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/scout-id-mobile-still.png" width="700" height="870">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/scout-id-mobile.webp" width="700" height="870">
-  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/scout-id-mobile.gif" width="700" height="870">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/scout-id-still.png">
-  <source type="image/webp" srcset="assets/aot/eren-motion/scout-id.webp">
-  <img src="assets/aot/eren-motion/scout-id.gif" width="1200" height="620" alt="Asuwath Kumaresh — Eren-themed Survey Corps developer credential with an Eren fan-art portrait." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/scout-id-video-mobile-still.png" width="700" height="870">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/scout-id-video-mobile.webp" width="700" height="870">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/scout-id-video-mobile.gif" width="700" height="870">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/scout-id-video-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/scout-id-video.webp">
+  <img src="assets/aot/eren-motion/scout-id-video.gif" width="1200" height="620" alt="Asuwath Kumaresh — animated Survey Corps developer credential featuring a real Eren reaction clip." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/eren-motion/scout-id.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/scout-id.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/scout-id-video.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/scout-id-video.gif">GIF ↗</a></sub>
 
 I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like taking a complicated workflow and turning it into something a person can actually use.
 
@@ -369,12 +369,12 @@ The snake eats my LeetCode activity. Finally, someone benefits from my questiona
 <details>
 <summary>Motion sources, real data, and rebuild notes</summary>
 
-The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A32**, with a 60/30/10 balance across the authored graphics. Hero and ID-card animation uses authored motion; the section and project headings include real AoT footage, graded to the same palette. App recordings retain their original colours and factual scope notes. MP4 links accompany every heading and project demonstration. Animated WebP is preferred for image quality and file size, with GIF and reduced-motion still alternatives.
+The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A32**, with a 60/30/10 balance across the authored graphics. The hero combines actual Eren reaction and transformation footage with debugging captions. The ID portrait and all section/project headings also use real AoT clips, graded to the same palette. App recordings retain their original colours and factual scope notes. MP4 links accompany every heading and project demonstration. Animated WebP is preferred for image quality and file size, with GIF and reduced-motion still alternatives.
 
 The GitHub and LeetCode cards use real public calendars. A task on the configured Windows PC refreshes them every six hours while that PC is available. These are periodic snapshots, with visible fetch timestamps; the snake motion is decorative. Current streaks use UTC days and allow today to remain incomplete. Longest streaks are bounded to the displayed 365 days.
 
-The ID card is a fan-made Survey Corps developer credential with an Eren Yeager character portrait; it is a character motif, not a photograph of the developer. This profile is not affiliated with Attack on Titan.
+The ID card is a fan-made Survey Corps developer credential with a moving Eren reaction clip; the footage is a character motif, not a photograph of the developer. This profile is not affiliated with Attack on Titan.
 
-[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Eren artwork and prompts](scripts/EREN_ART.md)
+[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Footage sources](scripts/eren_sources.json)
 
 </details>

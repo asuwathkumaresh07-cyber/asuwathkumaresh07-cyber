@@ -13,7 +13,8 @@ by_id={s['id']:s for s in scenes}
 
 def motion(id,alt=None):
     alt=alt or by_id.get(id,{}).get('title',id)
-    base='assets/aot/eren-motion/'+id
+    asset={'hero':'hero-transformation','scout-id':'scout-id-video'}.get(id,id)
+    base='assets/aot/eren-motion/'+asset
     lazy='' if id=='hero' else ' loading="lazy" decoding="async"'
     height=400 if id=='hero' else 620 if id=='scout-id' else 220
     mobile_height=875 if id=='hero' else 870 if id=='scout-id' else 240
@@ -54,9 +55,9 @@ def card(provider):
 '''
 
 
-readme=re.sub(r'<picture>.*?</picture>',lambda _:motion('hero','Asuwath Kumaresh — Eren Yeager edition. I keep moving forward. The bugs follow.'),readme,count=1,flags=re.S)
+readme=re.sub(r'<picture>.*?</picture>',lambda _:motion('hero','Asuwath Kumaresh — One bug. Full Titan mode. Real Eren transformation and reaction clips.'),readme,count=1,flags=re.S)
 readme=replace_heading(readme,'about','about')
-readme=readme.replace('I build software for **digital wellbeing',motion('scout-id','Asuwath Kumaresh — Eren-themed Survey Corps developer credential with an Eren fan-art portrait.')+'I build software for **digital wellbeing',1)
+readme=readme.replace('I build software for **digital wellbeing',motion('scout-id','Asuwath Kumaresh — animated Survey Corps developer credential featuring a real Eren reaction clip.')+'I build software for **digital wellbeing',1)
 readme=replace_heading(readme,'main-quests','main-quests')
 start=readme.index('### Family Guard')
 end=readme.index('<a name="loadout">')
@@ -93,13 +94,13 @@ start=readme.index('<details>\n<summary>Artwork, data, and rebuild notes')
 readme=readme[:start]+'''<details>
 <summary>Motion sources, real data, and rebuild notes</summary>
 
-The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A32**, with a 60/30/10 balance across the authored graphics. Hero and ID-card animation uses authored motion; the section and project headings include real AoT footage, graded to the same palette. App recordings retain their original colours and factual scope notes. MP4 links accompany every heading and project demonstration. Animated WebP is preferred for image quality and file size, with GIF and reduced-motion still alternatives.
+The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A32**, with a 60/30/10 balance across the authored graphics. The hero combines actual Eren reaction and transformation footage with debugging captions. The ID portrait and all section/project headings also use real AoT clips, graded to the same palette. App recordings retain their original colours and factual scope notes. MP4 links accompany every heading and project demonstration. Animated WebP is preferred for image quality and file size, with GIF and reduced-motion still alternatives.
 
 The GitHub and LeetCode cards use real public calendars. A task on the configured Windows PC refreshes them every six hours while that PC is available. These are periodic snapshots, with visible fetch timestamps; the snake motion is decorative. Current streaks use UTC days and allow today to remain incomplete. Longest streaks are bounded to the displayed 365 days.
 
-The ID card is a fan-made Survey Corps developer credential with an Eren Yeager character portrait; it is a character motif, not a photograph of the developer. This profile is not affiliated with Attack on Titan.
+The ID card is a fan-made Survey Corps developer credential with a moving Eren reaction clip; the footage is a character motif, not a photograph of the developer. This profile is not affiliated with Attack on Titan.
 
-[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Eren artwork and prompts](scripts/EREN_ART.md)
+[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Footage sources](scripts/eren_sources.json)
 
 </details>
 '''
