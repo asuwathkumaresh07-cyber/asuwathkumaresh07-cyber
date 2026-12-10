@@ -1,13 +1,13 @@
 <!-- Cinematic AoT profile. Personal sections contain humour; project descriptions retain their factual scope. -->
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/hero-mobile-still.png" width="700" height="875">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/hero-mobile.webp" width="700" height="875">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/hero-mobile.gif" width="700" height="875">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/hero-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/hero.webp">
-  <img src="assets/aot/motion/hero.gif" width="1200" height="400" alt="Asuwath Kumaresh — I ship code. The bugs ship themselves. Animated cinematic AoT banner.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/hero-mobile-still.png" width="700" height="875">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/hero-mobile.webp" width="700" height="875">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/hero-mobile.gif" width="700" height="875">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/hero-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/hero.webp">
+  <img src="assets/aot/eren-motion/hero.gif" width="1200" height="400" alt="Asuwath Kumaresh — Eren Yeager edition. I keep moving forward. The bugs follow.">
 </picture>
-<sub><a href="assets/aot/motion/hero.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/hero.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/hero.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/hero.gif">GIF ↗</a></sub>
 
 
 <picture>
@@ -27,24 +27,24 @@
 <a name="about"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/about-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/about-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/about-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/about-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/about.webp">
-  <img src="assets/aot/motion/about.gif" width="1200" height="220" alt="THE DEVELOPER. ALLEGEDLY." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/about-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/about-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/about-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/about-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/about.webp">
+  <img src="assets/aot/eren-motion/about.gif" width="1200" height="220" alt="I KEEP MOVING FORWARD. INTO ERRORS." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/about.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/about.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/about.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/about.gif">GIF ↗</a></sub>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/scout-id-mobile-still.png" width="700" height="870">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/scout-id-mobile.webp" width="700" height="870">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/scout-id-mobile.gif" width="700" height="870">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/scout-id-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/scout-id.webp">
-  <img src="assets/aot/motion/scout-id.gif" width="1200" height="620" alt="Asuwath Kumaresh — animated Survey Corps developer credential, featuring his GitHub avatar." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/scout-id-mobile-still.png" width="700" height="870">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/scout-id-mobile.webp" width="700" height="870">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/scout-id-mobile.gif" width="700" height="870">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/scout-id-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/scout-id.webp">
+  <img src="assets/aot/eren-motion/scout-id.gif" width="1200" height="620" alt="Asuwath Kumaresh — Eren-themed Survey Corps developer credential with an Eren fan-art portrait." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/scout-id.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/scout-id.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/scout-id.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/scout-id.gif">GIF ↗</a></sub>
 
 I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like taking a complicated workflow and turning it into something a person can actually use.
 
@@ -55,22 +55,22 @@ The Survey Corps goes beyond the walls. I go beyond the documentation. We both r
 | **Special ability** | Turning “a quick idea” into a repository with its own problems. |
 | **Combat strategy** | Read the stack trace. Disagree with it. Read it again. |
 | **Relationship with Git** | Committed. Occasionally detached. |
-| **Levi’s code review** | “I said clean code. Why is there a `final_final_v3`?” |
+| **Eren’s code review** | “I asked for freedom. Why does this pull request have 87 dependencies?” |
 
-> **I don't fear the Colossal Titan. I fear a green CI pipeline with no tests.**
+> **I wanted freedom. The compiler wanted actual types.**
 
 
 <a name="main-quests"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/main-quests-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/main-quests-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/main-quests-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/main-quests-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/main-quests.webp">
-  <img src="assets/aot/motion/main-quests.gif" width="1200" height="220" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/main-quests-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/main-quests-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/main-quests-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/main-quests-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/main-quests.webp">
+  <img src="assets/aot/eren-motion/main-quests.gif" width="1200" height="220" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/main-quests.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/main-quests.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/main-quests.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/main-quests.gif">GIF ↗</a></sub>
 
 A selection of applications and investigation tools, with source code, demonstrations, and implementation details.
 
@@ -86,14 +86,14 @@ A selection of applications and investigation tools, with source code, demonstra
 <a name="family-guard"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/family-guard-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/family-guard-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/family-guard-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/family-guard-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/family-guard.webp">
-  <img src="assets/aot/motion/family-guard.gif" width="1200" height="220" alt="FAMILY GUARD" loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/family-guard-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/family-guard-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/family-guard-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/family-guard-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/family-guard.webp">
+  <img src="assets/aot/eren-motion/family-guard.gif" width="1200" height="220" alt="FAMILY GUARD" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/family-guard.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/family-guard.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/family-guard.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/family-guard.gif">GIF ↗</a></sub>
 
 **A connected platform for family digital wellbeing.**
 
@@ -123,14 +123,14 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <a name="easata"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/easata-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/easata-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/easata-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/easata-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/easata.webp">
-  <img src="assets/aot/motion/easata.gif" width="1200" height="220" alt="EASATA" loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/easata-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/easata-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/easata-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/easata-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/easata.webp">
+  <img src="assets/aot/eren-motion/easata.gif" width="1200" height="220" alt="EASATA" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/easata.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/easata.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/easata.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/easata.gif">GIF ↗</a></sub>
 
 **From a transaction-risk signal to an explainable review and response.**
 
@@ -160,14 +160,14 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <a name="recallmind"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/recallmind-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/recallmind-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/recallmind-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/recallmind-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/recallmind.webp">
-  <img src="assets/aot/motion/recallmind.gif" width="1200" height="220" alt="RECALLMIND" loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/recallmind-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/recallmind-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/recallmind-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/recallmind-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/recallmind.webp">
+  <img src="assets/aot/eren-motion/recallmind.gif" width="1200" height="220" alt="RECALLMIND" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/recallmind.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/recallmind.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/recallmind.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/recallmind.gif">GIF ↗</a></sub>
 
 **A study workflow built around the learner's own material.**
 
@@ -189,14 +189,14 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 <a name="cybersentinel"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/cybersentinel-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/cybersentinel-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/cybersentinel-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/cybersentinel-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/cybersentinel.webp">
-  <img src="assets/aot/motion/cybersentinel.gif" width="1200" height="220" alt="CYBERSENTINEL" loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/cybersentinel-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/cybersentinel-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/cybersentinel-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/cybersentinel-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/cybersentinel.webp">
+  <img src="assets/aot/eren-motion/cybersentinel.gif" width="1200" height="220" alt="CYBERSENTINEL" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/cybersentinel.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/cybersentinel.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/cybersentinel.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/cybersentinel.gif">GIF ↗</a></sub>
 
 **An evidence-focused workspace for brand impersonation and phishing investigations.**
 
@@ -220,14 +220,14 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 <a name="daywell"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/daywell-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/daywell-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/daywell-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/daywell-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/daywell.webp">
-  <img src="assets/aot/motion/daywell.gif" width="1200" height="220" alt="DAYWELL" loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/daywell-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/daywell-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/daywell-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/daywell-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/daywell.webp">
+  <img src="assets/aot/eren-motion/daywell.gif" width="1200" height="220" alt="DAYWELL" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/daywell.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/daywell.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/daywell.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/daywell.gif">GIF ↗</a></sub>
 
 **Personal planning and focus support with optional on-device AI.**
 
@@ -248,16 +248,16 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 <a name="loadout"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/loadout-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/loadout-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/loadout-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/loadout-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/loadout.webp">
-  <img src="assets/aot/motion/loadout.gif" width="1200" height="220" alt="ODM GEAR. NPM DAMAGE." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/loadout-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/loadout-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/loadout-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/loadout-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/loadout.webp">
+  <img src="assets/aot/eren-motion/loadout.gif" width="1200" height="220" alt="KEEP MOVING. KEEP DEBUGGING." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/loadout.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/loadout.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/loadout.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/loadout.gif">GIF ↗</a></sub>
 
-Levi gets two blades and a gas canister. I get nine tools, fourteen version conflicts, and a package manager that needs emotional support.
+Eren wanted freedom. I wanted a clean install. Apparently both require three seasons and property damage.
 
 <p align="center">
 <img src="https://img.shields.io/badge/Flutter-A8342D?style=for-the-badge&amp;logo=flutter&amp;logoColor=F0E5D3" alt="Flutter">
@@ -275,14 +275,14 @@ Levi gets two blades and a gas canister. I get nine tools, fourteen version conf
 <a name="training"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/training-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/training-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/training-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/training-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/training.webp">
-  <img src="assets/aot/motion/training.gif" width="1200" height="220" alt="CHARACTER DEVELOPMENT. AGAIN." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/training-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/training-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/training-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/training-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/training.webp">
+  <img src="assets/aot/eren-motion/training.gif" width="1200" height="220" alt="CHARACTER DEVELOPMENT. AGAIN." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/training.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/training.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/training.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/training.gif">GIF ↗</a></sub>
 
 **Currently training:** CTFs, reverse engineering, web and network security, computer vision, applied AI, and AWS cloud security.
 
@@ -293,14 +293,14 @@ Levi gets two blades and a gas canister. I get nine tools, fourteen version conf
 <a name="github"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/github-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/github-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/github-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/github-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/github.webp">
-  <img src="assets/aot/motion/github.gif" width="1200" height="220" alt="THE COMMIT HISTORY HAS RECEIPTS." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/github-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/github-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/github-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/github-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/github.webp">
+  <img src="assets/aot/eren-motion/github.gif" width="1200" height="220" alt="THE COMMIT HISTORY HAS RECEIPTS." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/github.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/github.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/github.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/github.gif">GIF ↗</a></sub>
 
 My commit history has gaps. I prefer to call them strategically placed plot twists.
 
@@ -319,14 +319,14 @@ My commit history has gaps. I prefer to call them strategically placed plot twis
 <a name="leetcode"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/leetcode-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/leetcode-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/leetcode-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/leetcode-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/leetcode.webp">
-  <img src="assets/aot/motion/leetcode.gif" width="1200" height="220" alt="DEDICATE YOUR HEART. FEED THE SNAKE." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/leetcode-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/leetcode-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/leetcode-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/leetcode-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/leetcode.webp">
+  <img src="assets/aot/eren-motion/leetcode.gif" width="1200" height="220" alt="I KEEP SOLVING. THE SNAKE KEEPS EATING." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/leetcode.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/leetcode.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/leetcode.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/leetcode.gif">GIF ↗</a></sub>
 
 The snake eats my LeetCode activity. Finally, someone benefits from my questionable sleep schedule.
 
@@ -347,14 +347,14 @@ The snake eats my LeetCode activity. Finally, someone benefits from my questiona
 <a name="debug"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/debug-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/debug-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/aot/motion/debug-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/debug-still.png">
-  <source type="image/webp" srcset="assets/aot/motion/debug.webp">
-  <img src="assets/aot/motion/debug.gif" width="1200" height="220" alt="THE COMPILER REJECTED MY SPEECH." loading="lazy" decoding="async">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/debug-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/eren-motion/debug-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/eren-motion/debug-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/eren-motion/debug-still.png">
+  <source type="image/webp" srcset="assets/aot/eren-motion/debug.webp">
+  <img src="assets/aot/eren-motion/debug.gif" width="1200" height="220" alt="THE RUMBLING WAS A MERGE CONFLICT." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/aot/motion/debug.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/debug.gif">GIF ↗</a></sub>
+<sub><a href="assets/aot/eren-motion/debug.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/eren-motion/debug.gif">GIF ↗</a></sub>
 
 > **“It works on my machine.”** Excellent. We'll deploy your machine.
 >
@@ -373,8 +373,8 @@ The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A
 
 The GitHub and LeetCode cards use real public calendars. A task on the configured Windows PC refreshes them every six hours while that PC is available. These are periodic snapshots, with visible fetch timestamps; the snake motion is decorative. Current streaks use UTC days and allow today to remain incomplete. Longest streaks are bounded to the displayed 365 days.
 
-The ID card is a fan-made Survey Corps developer credential using the existing GitHub avatar. This profile is not affiliated with Attack on Titan.
+The ID card is a fan-made Survey Corps developer credential with an Eren Yeager character portrait; it is a character motif, not a photograph of the developer. This profile is not affiliated with Attack on Titan.
 
-[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Generated artwork and prompts](scripts/AOT_V2_ART.md)
+[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Eren artwork and prompts](scripts/EREN_ART.md)
 
 </details>

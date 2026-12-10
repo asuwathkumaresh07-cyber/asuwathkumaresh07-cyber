@@ -5,6 +5,7 @@ import json
 import subprocess
 import shutil
 import time
+import sys
 import imageio_ffmpeg
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -22,16 +23,13 @@ def download(url,dest):
         except OSError:
             if attempt==2:raise
             time.sleep(2**attempt)
-sources={
-    'levi.mp4':'https://media.tenor.com/6i3FttRy7cQAAAPo/levi-ackerman-aot.mp4',
-    'mikasa.mp4':'https://media.tenor.com/N5syGF4AHhAAAAPo/mikasa-ackerman-attack-on-titan.mp4',
-}
+sources={name:entry['url'] for name,entry in json.loads((ROOT/'scripts/eren_sources.json').read_text(encoding='utf-8')).items()}
 for name,url in sources.items():
     if not (SOURCE/name).exists():
         download(url,SOURCE/name)
 if not (SOURCE/'scouts.mp4').exists():
     subprocess.run([ffmpeg,'-y','-v','error','-i',str(ROOT/'assets/aot/scouts.gif'),'-an','-c:v','libx264','-pix_fmt','yuv420p',str(SOURCE/'scouts.mp4')],check=True)
-for name in ['levi','mikasa','scouts']:
+for name in ['eren','eren-titan','eren-forward']:
     frames=SOURCE/(name+'-frames');frames.mkdir(exist_ok=True)
     if not (frames/'frames.json').exists():
         subprocess.run([ffmpeg,'-y','-v','error','-i',str(SOURCE/(name+'.mp4')),'-t','6','-vf','fps=20',str(frames/'%04d.png')],check=True)
@@ -39,6 +37,7 @@ for name in ['levi','mikasa','scouts']:
         if not files:raise ValueError('No decoded frames for '+name)
         (frames/'frames.json').write_text(json.dumps(files),encoding='utf-8')
     print(name,'decoded source frames ready',flush=True)
+if '--sources-only' in sys.argv:sys.exit(0)
 demos={
     'family-guard':ROOT/'assets/family-guard-ui-demo.gif',
     'easata':ROOT/'assets/easata-ui-demo.gif',

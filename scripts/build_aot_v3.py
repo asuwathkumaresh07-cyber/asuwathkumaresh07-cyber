@@ -13,7 +13,7 @@ by_id={s['id']:s for s in scenes}
 
 def motion(id,alt=None):
     alt=alt or by_id.get(id,{}).get('title',id)
-    base='assets/aot/motion/'+id
+    base='assets/aot/eren-motion/'+id
     lazy='' if id=='hero' else ' loading="lazy" decoding="async"'
     height=400 if id=='hero' else 620 if id=='scout-id' else 220
     mobile_height=875 if id=='hero' else 870 if id=='scout-id' else 240
@@ -54,9 +54,9 @@ def card(provider):
 '''
 
 
-readme=re.sub(r'<picture>.*?</picture>',lambda _:motion('hero','Asuwath Kumaresh — I ship code. The bugs ship themselves. Animated cinematic AoT banner.'),readme,count=1,flags=re.S)
+readme=re.sub(r'<picture>.*?</picture>',lambda _:motion('hero','Asuwath Kumaresh — Eren Yeager edition. I keep moving forward. The bugs follow.'),readme,count=1,flags=re.S)
 readme=replace_heading(readme,'about','about')
-readme=readme.replace('I build software for **digital wellbeing',motion('scout-id','Asuwath Kumaresh — animated Survey Corps developer credential, featuring his GitHub avatar.')+'I build software for **digital wellbeing',1)
+readme=readme.replace('I build software for **digital wellbeing',motion('scout-id','Asuwath Kumaresh — Eren-themed Survey Corps developer credential with an Eren fan-art portrait.')+'I build software for **digital wellbeing',1)
 readme=replace_heading(readme,'main-quests','main-quests')
 start=readme.index('### Family Guard')
 end=readme.index('<a name="loadout">')
@@ -97,11 +97,15 @@ The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A
 
 The GitHub and LeetCode cards use real public calendars. A task on the configured Windows PC refreshes them every six hours while that PC is available. These are periodic snapshots, with visible fetch timestamps; the snake motion is decorative. Current streaks use UTC days and allow today to remain incomplete. Longest streaks are bounded to the displayed 365 days.
 
-The ID card is a fan-made Survey Corps developer credential using the existing GitHub avatar. This profile is not affiliated with Attack on Titan.
+The ID card is a fan-made Survey Corps developer credential with an Eren Yeager character portrait; it is a character motif, not a photograph of the developer. This profile is not affiliated with Attack on Titan.
 
-[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Generated artwork and prompts](scripts/AOT_V2_ART.md)
+[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Eren artwork and prompts](scripts/EREN_ART.md)
 
 </details>
 '''
+readme=readme.replace('Levi’s code review','Eren’s code review')
+readme=readme.replace('“I said clean code. Why is there a `final_final_v3`?”','“I asked for freedom. Why does this pull request have 87 dependencies?”')
+readme=readme.replace("I don't fear the Colossal Titan. I fear a green CI pipeline with no tests.","I wanted freedom. The compiler wanted actual types.")
+readme=readme.replace('Levi gets two blades and a gas canister. I get nine tools, fourteen version conflicts, and a package manager that needs emotional support.','Eren wanted freedom. I wanted a clean install. Apparently both require three seasons and property damage.')
 (ROOT/'README.md').write_text(readme,encoding='utf-8',newline='\n')
 print('Built motion profile: animated ID, 12 animated headings, and two real activity cards.')

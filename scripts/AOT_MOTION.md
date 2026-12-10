@@ -1,22 +1,24 @@
 # AoT motion edition
 
+The current visual identity is **Eren Yeager / Attack Titan**. Its desktop, phone, and fan-ID artwork and exact generation prompts are documented in [EREN_ART.md](EREN_ART.md).
+
 ## Visual system
 
 The authored graphics use charcoal `#101113`, warm ivory `#EEE5D4`, and crimson `#BA3A32`, with an approximate 60/30/10 balance across the page. Source footage is graded into these families. Actual project recordings preserve their original colours for accuracy. Typography remains steady and legible while footage, scan lines, particles, and accents move.
 
 The profile contains a cinematic hero, a fan-made Survey Corps ID card, and twelve distinct section/project motion headings, each with desktop and phone compositions. Every scene has animated WebP, GIF, MP4, and reduced-motion PNG outputs. Animated WebP is preferred because it retains more detail at a smaller size; GIF is the fallback. The MP4 exports retain the full authored dimensions and 20 frames per second. GIF fallbacks are optimized under 10 MiB. Source footage remains at its actual resolution inside the heading layout; it is not represented as newly filmed HD material.
 
-The hero uses authored camera, particle, and lighting effects on the existing generated illustration. The ID card uses the account's existing military-cat avatar, a fictional developer role, a moving credential scan, a subtle card tilt, and a light sweep. Its fictional nature is explicit. Section footage has genuine character motion, rather than only a moving highlight.
+The hero uses authored camera, particle, and lighting effects on the generated Eren illustration. The ID card uses an Eren fan-art portrait, the developer's own name and codename, a fictional developer role, a moving credential scan, a subtle card tilt, and a light sweep. The character portrait is not represented as the developer's photograph. Section footage has genuine Eren character motion, rather than only a moving highlight.
 
 Professional project descriptions and the original demonstration scope notes are retained verbatim. Each project also links to an MP4 export of its existing demonstration GIF; no new functionality or telemetry is simulated in those exports.
 
 ## Motion sources and credits
 
-- Levi action clip: [Tenor source page](https://tenor.com/view/levi-ackerman-aot-attack-on-titan-anime-fight-gif-17311280), [source MP4](https://media.tenor.com/6i3FttRy7cQAAAPo/levi-ackerman-aot.mp4).
-- Mikasa clip: [Tenor source page](https://tenor.com/view/mikasa-ackerman-attack-on-titan-gif-20646857), [source MP4](https://media.tenor.com/N5syGF4AHhAAAAPo/mikasa-ackerman-attack-on-titan.mp4).
-- Scout salute: [source Giphy GIF](https://media.giphy.com/media/4vaCmXkHTr8Z1GKPWk/giphy.gif), referenced by [Parv-01's profile](https://github.com/Parv-01/Parv-01).
-- ID avatar: the existing [GitHub profile avatar](https://avatars.githubusercontent.com/u/225326641?v=4).
-- Hero illustrations: [built-in imagegen outputs and exact prompts](AOT_V2_ART.md).
+- Eren moving forward: [Tenor source page](https://tenor.com/view/attack-on-titan-eren-yeager-titans-war-anime-gif-19920254).
+- Eren transformation: [Tenor source page](https://tenor.com/view/attack-on-titan-eren-yeager-attack-titan-eren-transform-eren-transformation-gif-20936554).
+- Eren close-up: [Tenor source page](https://tenor.com/view/eren-yeager-aot-attack-on-titan-anime-talk-tachi-gif-24701018).
+- Direct footage URLs: [eren_sources.json](eren_sources.json).
+- Hero illustrations and ID portrait: [built-in imagegen outputs and exact prompts](EREN_ART.md).
 
 Attack on Titan imagery belongs to its respective rights holders. This is a fan-made developer profile with no affiliation or endorsement. Full source frames are contained inside the heading panel rather than cropped to hide source credits.
 
@@ -33,7 +35,7 @@ python scripts/optimize_motion.py
 python scripts/build_aot.py
 ```
 
-Scene layouts live in `scripts/motion-stage.html`, heading text and source assignments in `scripts/motion_scenes.json`, and README assembly in `scripts/build_aot_v3.py`. The renderer uses a separate headless Chrome profile, retrieves Canvas frames through its own local DevTools connection, and encodes them with FFmpeg. The generated media is in `assets/aot/motion`; temporary decoded frames and downloaded sources stay in ignored `.preview` folders. Use `--preview` to render only stills, `--only=about` to render one output, or `--encode-only` to encode cached frames.
+Scene layouts live in `scripts/motion-stage.html`, heading text and source assignments in `scripts/motion_scenes.json`, and README assembly in `scripts/build_aot_v3.py`. The renderer uses a separate headless Chrome profile, retrieves Canvas frames through its own local DevTools connection, and encodes them with FFmpeg. The current generated media is in `assets/aot/eren-motion`; genuine project videos remain at `assets/aot/motion/demos`. Temporary decoded frames and downloaded sources stay in ignored `.preview` folders. Use `--preview` to render only stills, `--only=about` to render one output, or `--encode-only` to encode cached frames.
 
 ## Public activity cards
 
