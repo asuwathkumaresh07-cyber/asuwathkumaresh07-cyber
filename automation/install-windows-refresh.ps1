@@ -11,9 +11,9 @@ if (-not (Test-Path -LiteralPath (Join-Path $refreshRepository '.git'))) {
     & $gitExecutable -C $refreshRepository checkout main
     if ($LASTEXITCODE -ne 0) { throw 'Could not initialize the refresh checkout.' }
 }
-& $gitExecutable -C $refreshRepository config user.name 'asuwathkumaresh07-cyber'
-& $gitExecutable -C $refreshRepository config user.email '225326641+asuwathkumaresh07-cyber@users.noreply.github.com'
-& $gitExecutable -C $refreshRepository config core.autocrlf false
+& $gitExecutable -C $refreshRepository config user.name 'Profile Refresh Bot'
+& $gitExecutable -C $refreshRepository config user.email 'profile-refresh@users.noreply.github.com'
+& $gitExecutable -C $refreshRepository config core.autocrlf true
 $runner = Join-Path $refreshDirectory 'refresh-profile.ps1'
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'windows-refresh.ps1') -Destination $runner -Force
 $powershellExecutable = Join-Path $env:WINDIR 'System32\WindowsPowerShell\v1.0\powershell.exe'
