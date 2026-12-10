@@ -1,5 +1,7 @@
 # Attack on Titan profile
 
+The current motion edition, animated ID card, live GitHub and LeetCode cards, and six-hour Windows refresh are documented in [AOT_MOTION.md](AOT_MOTION.md). The material below describes the earlier static/SVG edition and its optional GitHub Actions setup; the Windows task is now the selected refresh method.
+
 The current cinematic profile uses generated anime artwork with Levi and the Colossal Titan, ivory typography, charcoal surfaces, and crimson accents. Desktop and phone use separately composed banners. Chapter headings, status graphics, and the calendar are code-native SVGs. Project descriptions, links, recordings, and their limitations are preserved from the preceding profile. [Artwork prompts and current rebuild notes](AOT_V2_ART.md).
 
 ## Rebuild

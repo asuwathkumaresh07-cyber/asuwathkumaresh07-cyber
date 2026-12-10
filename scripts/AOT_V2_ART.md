@@ -1,5 +1,7 @@
 # Cinematic AoT profile / v2
 
+The current animated presentation and local six-hour refresh are documented in [AOT_MOTION.md](AOT_MOTION.md). This file preserves the v2 artwork provenance and exact generation prompts reused by the motion edition.
+
 This revision replaces the earlier simple vector hero with two high-resolution illustrations, separately composed for desktop and phone. The page uses charcoal, ivory, and crimson; readable chapter graphics; a responsive LeetCode card; short personal jokes; and professional project descriptions. All five full project descriptions and their limitations are retained verbatim. Two featured projects are visible, and three additional project details are expandable under a concise project index.
 
 ## Rebuild

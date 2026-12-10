@@ -1,0 +1,14 @@
+[
+  {"id":"about","number":"01","title":"THE DEVELOPER. ALLEGEDLY.","subtitle":"PERSONNEL FILE / ASUWATH KUMARESH","clip":"levi"},
+  {"id":"main-quests","number":"02","title":"SELECTED PROJECTS","subtitle":"SOFTWARE DEVELOPMENT / SECURITY / APPLIED AI","clip":"scouts","professional":true},
+  {"id":"family-guard","number":"02A","title":"FAMILY GUARD","subtitle":"CONNECTED FAMILY DIGITAL WELLBEING","clip":"mikasa","professional":true},
+  {"id":"easata","number":"02B","title":"EASATA","subtitle":"EXPLAINABLE TRANSACTION-RISK ANALYSIS","clip":"levi","professional":true},
+  {"id":"recallmind","number":"02C","title":"RECALLMIND","subtitle":"SOURCE-LINKED STUDY PLANNING AND PRACTICE","clip":"scouts","professional":true},
+  {"id":"cybersentinel","number":"02D","title":"CYBERSENTINEL","subtitle":"BRAND IMPERSONATION AND PHISHING INVESTIGATIONS","clip":"mikasa","professional":true},
+  {"id":"daywell","number":"02E","title":"DAYWELL","subtitle":"PERSONAL PLANNING / OPTIONAL ON-DEVICE AI","clip":"levi","professional":true},
+  {"id":"loadout","number":"03","title":"ODM GEAR. NPM DAMAGE.","subtitle":"MY DEPENDENCIES HAVE DEPENDENCIES.","clip":"levi"},
+  {"id":"training","number":"04","title":"CHARACTER DEVELOPMENT. AGAIN.","subtitle":"THE DOCUMENTATION HAS MORE SEASONS THAN THE ANIME.","clip":"mikasa"},
+  {"id":"github","number":"05","title":"THE COMMIT HISTORY HAS RECEIPTS.","subtitle":"GITHUB / CONTRIBUTIONS / STREAKS","clip":"scouts"},
+  {"id":"leetcode","number":"06","title":"DEDICATE YOUR HEART. FEED THE SNAKE.","subtitle":"LEETCODE / WHATEVER077 / REAL SUBMISSIONS","clip":"levi"},
+  {"id":"debug","number":"07","title":"THE COMPILER REJECTED MY SPEECH.","subtitle":"SASAGEYO() IS NOT A VALID ERROR HANDLER.","clip":"mikasa"}
+]

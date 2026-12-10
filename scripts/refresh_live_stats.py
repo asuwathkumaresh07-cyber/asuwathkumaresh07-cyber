@@ -1,0 +1,104 @@
+"""Fetch public activity and publish-ready SVGs, without external card services."""
+import argparse
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+from urllib.request import Request, urlopen
+
+from leetcode_snake import fetch_calendar, stats
+from motion_activity import render_activity
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'assets/aot/live'
+
+
+class CalendarParser(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.dates={}; self.tips={}; self.tip=None; self.text=[]
+
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='td' and a.get('data-date'):
+            self.dates[a['id']]=a['data-date']
+        if tag=='tool-tip' and a.get('for'):
+            self.tip=a['for']; self.text=[]
+
+    def handle_data(self,text):
+        if self.tip:
+            self.text.append(text)
+
+    def handle_endtag(self,tag):
+        if tag=='tool-tip' and self.tip:
+            self.tips[self.tip]=''.join(self.text); self.tip=None
+
+    def counts(self):
+        result={}
+        for id,day in self.dates.items():
+            label=self.tips.get(id,'')
+            match=re.search(r'([\d,]+) contributions? on ',label)
+            if match:
+                result[day]=int(match.group(1).replace(',',''))
+            elif 'No contributions on ' in label:
+                result[day]=0
+            else:
+                raise ValueError('Unrecognized GitHub calendar tooltip: '+label)
+        if len(result)<300:
+            raise ValueError('Incomplete GitHub contribution calendar')
+        return result
+
+
+def fetch_github(username,today):
+    result={}
+    for year in [today.year-1,today.year]:
+        url=f'https://github.com/users/{username}/contributions?from={year}-01-01&to={year}-12-31'
+        request=Request(url,headers={'User-Agent':'Mozilla/5.0','Accept-Language':'en-US'})
+        with urlopen(request,timeout=45) as response:
+            html=response.read().decode('utf-8')
+        parser=CalendarParser(); parser.feed(html); result.update(parser.counts())
+    # Do not silently render a graph with missing dates after an upstream markup change.
+    for offset in range(365):
+        day=str(today-timedelta(days=offset))
+        if day not in result:
+            raise ValueError('GitHub response omitted '+day)
+    return result
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--fixture',action='store_true')
+    args=parser.parse_args()
+    today=datetime.now(timezone.utc).date()
+    fetched=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+    snapshots=[]
+    for provider,user in [('LEETCODE','Whatever077'),('GITHUB','asuwathkumaresh07-cyber')]:
+        dest=OUT/(provider.lower()+'.json')
+        if args.fixture:
+            snapshot=json.loads(dest.read_text(encoding='utf-8'))
+        else:
+            if provider=='GITHUB':
+                counts=fetch_github(user,today)
+            else:
+                counts=fetch_calendar(user,today.year-1)
+                counts.update(fetch_calendar(user,today.year))
+            snapshot={'provider':provider,'username':user,'date':str(today),'fetched_at':fetched,'submissions':counts}
+        snapshots.append(snapshot)
+    # Both providers must validate before replacing any of the last successful cards.
+    OUT.mkdir(parents=True,exist_ok=True)
+    for snapshot in snapshots:
+        from datetime import date
+        day=date.fromisoformat(snapshot['date']); counts=snapshot['submissions']
+        provider=snapshot['provider']; user=snapshot['username']
+        metrics=stats(counts,day)
+        for mobile in [False,True]:
+            for animated in [False,True]:
+                name=provider.lower()+('-snake' if animated else '-calendar')+('-mobile' if mobile else '')+'.svg'
+                svg=render_activity(user,counts,day,metrics,animated,snapshot['fetched_at'],mobile,provider)
+                (OUT/name).write_text(svg,encoding='utf-8',newline='\n')
+        (OUT/(provider.lower()+'.json')).write_text(json.dumps(snapshot,indent=2)+'\n',encoding='utf-8',newline='\n')
+        print(provider,user,metrics,flush=True)
+
+
+if __name__=='__main__':
+    main()

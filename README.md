@@ -1,8 +1,15 @@
 <!-- Cinematic AoT profile. Personal sections contain humour; project descriptions retain their factual scope. -->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/aot/hero-cinematic-mobile.png">
-  <img src="assets/aot/hero-cinematic.png" width="1200" alt="Asuwath Kumaresh. Levi and the Colossal Titan above the walls. I ship code. The bugs ship themselves.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/hero-mobile-still.png" width="700" height="875">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/hero-mobile.webp" width="700" height="875">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/hero-mobile.gif" width="700" height="875">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/hero-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/hero.webp">
+  <img src="assets/aot/motion/hero.gif" width="1200" height="400" alt="Asuwath Kumaresh — I ship code. The bugs ship themselves. Animated cinematic AoT banner.">
 </picture>
+<sub><a href="assets/aot/motion/hero.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/hero.gif">GIF ↗</a></sub>
+
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/aot/status-mobile-v2.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/status-still-v2.svg">
@@ -20,9 +27,24 @@
 <a name="about"></a>
 
 <picture>
-<source media="(max-width: 600px)" srcset="assets/aot/about-mobile-v2.svg">
-<img src="assets/aot/about-v2.svg" width="1200" alt="HUMANITY HAS TITANS. I HAVE TYPE ERRORS.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/about-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/about-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/about-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/about-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/about.webp">
+  <img src="assets/aot/motion/about.gif" width="1200" height="220" alt="THE DEVELOPER. ALLEGEDLY." loading="lazy" decoding="async">
 </picture>
+<sub><a href="assets/aot/motion/about.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/about.gif">GIF ↗</a></sub>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/scout-id-mobile-still.png" width="700" height="870">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/scout-id-mobile.webp" width="700" height="870">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/scout-id-mobile.gif" width="700" height="870">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/scout-id-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/scout-id.webp">
+  <img src="assets/aot/motion/scout-id.gif" width="1200" height="620" alt="Asuwath Kumaresh — animated Survey Corps developer credential, featuring his GitHub avatar." loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/scout-id.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/scout-id.gif">GIF ↗</a></sub>
 
 I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like taking a complicated workflow and turning it into something a person can actually use.
 
@@ -41,9 +63,14 @@ The Survey Corps goes beyond the walls. I go beyond the documentation. We both r
 <a name="main-quests"></a>
 
 <picture>
-<source media="(max-width: 600px)" srcset="assets/aot/main-quests-mobile-v2.svg">
-<img src="assets/aot/main-quests-v2.svg" width="1200" alt="SELECTED PROJECTS">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/main-quests-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/main-quests-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/main-quests-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/main-quests-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/main-quests.webp">
+  <img src="assets/aot/motion/main-quests.gif" width="1200" height="220" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
 </picture>
+<sub><a href="assets/aot/motion/main-quests.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/main-quests.gif">GIF ↗</a></sub>
 
 A selection of applications and investigation tools, with source code, demonstrations, and implementation details.
 
@@ -55,7 +82,18 @@ A selection of applications and investigation tools, with source code, demonstra
 | **CyberSentinel** | Brand impersonation and phishing investigations | [Source](https://github.com/asuwathkumaresh07-cyber/CyberSentinel) |
 | **Daywell** | Personal planning and optional on-device AI | [Source](https://github.com/asuwathkumaresh07-cyber/FocusFlow) |
 
-### Family Guard
+
+<a name="family-guard"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/family-guard-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/family-guard-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/family-guard-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/family-guard-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/family-guard.webp">
+  <img src="assets/aot/motion/family-guard.gif" width="1200" height="220" alt="FAMILY GUARD" loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/family-guard.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/family-guard.gif">GIF ↗</a></sub>
 
 **A connected platform for family digital wellbeing.**
 
@@ -79,7 +117,20 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>VIEW SOURCE ↗</strong></a> &nbsp; · &nbsp; <a href="assets/family-guard-ui-demo.gif">Open full UI walkthrough ↗</a></p>
 <sub>The recording uses real Flutter widgets with sample data. Android device services and cloud synchronization are outside this UI recording.</sub>
 
-### EASATA
+<p><a href="assets/aot/motion/demos/family-guard.mp4">Open project demonstration / MP4 ↗</a></p>
+
+
+<a name="easata"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/easata-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/easata-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/easata-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/easata-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/easata.webp">
+  <img src="assets/aot/motion/easata.gif" width="1200" height="220" alt="EASATA" loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/easata.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/easata.gif">GIF ↗</a></sub>
 
 **From a transaction-risk signal to an explainable review and response.**
 
@@ -103,8 +154,20 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <p><a href="https://easata.onrender.com/"><strong>OPEN LIVE DEMO ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/EASATA">View source ↗</a></p>
 <sub>The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub>
 
-<details>
-<summary><strong>RecallMind</strong> — Study planning, quizzes, and spaced repetition</summary>
+<p><a href="assets/aot/motion/demos/easata.mp4">Open project demonstration / MP4 ↗</a></p>
+
+
+<a name="recallmind"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/recallmind-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/recallmind-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/recallmind-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/recallmind-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/recallmind.webp">
+  <img src="assets/aot/motion/recallmind.gif" width="1200" height="220" alt="RECALLMIND" loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/recallmind.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/recallmind.gif">GIF ↗</a></sub>
 
 **A study workflow built around the learner's own material.**
 
@@ -120,10 +183,20 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 
 [**Open live app ↗**](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [View source ↗](https://github.com/asuwathkumaresh07-cyber/recallmind)
 
-</details>
+<p><a href="assets/aot/motion/demos/recallmind.mp4">Open project demonstration / MP4 ↗</a></p>
 
-<details>
-<summary><strong>CyberSentinel</strong> — Evidence-focused phishing investigations</summary>
+
+<a name="cybersentinel"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/cybersentinel-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/cybersentinel-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/cybersentinel-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/cybersentinel-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/cybersentinel.webp">
+  <img src="assets/aot/motion/cybersentinel.gif" width="1200" height="220" alt="CYBERSENTINEL" loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/cybersentinel.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/cybersentinel.gif">GIF ↗</a></sub>
 
 **An evidence-focused workspace for brand impersonation and phishing investigations.**
 
@@ -141,10 +214,20 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 
 [**Explore the investigation workflow ↗**](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
 
-</details>
+<p><a href="assets/aot/motion/demos/cybersentinel.mp4">Open project demonstration / MP4 ↗</a></p>
 
-<details>
-<summary><strong>Daywell</strong> — Personal planning with optional local AI</summary>
+
+<a name="daywell"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/daywell-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/daywell-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/daywell-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/daywell-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/daywell.webp">
+  <img src="assets/aot/motion/daywell.gif" width="1200" height="220" alt="DAYWELL" loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/daywell.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/daywell.gif">GIF ↗</a></sub>
 
 **Personal planning and focus support with optional on-device AI.**
 
@@ -160,15 +243,19 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 
 [**View Daywell source ↗**](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
 
-</details>
-
+<p><a href="assets/aot/motion/demos/daywell.mp4">Open project demonstration / MP4 ↗</a></p>
 
 <a name="loadout"></a>
 
 <picture>
-<source media="(max-width: 600px)" srcset="assets/aot/loadout-mobile-v2.svg">
-<img src="assets/aot/loadout-v2.svg" width="1200" alt="ODM GEAR, BUT THE DEPENDENCIES ARE WORSE.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/loadout-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/loadout-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/loadout-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/loadout-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/loadout.webp">
+  <img src="assets/aot/motion/loadout.gif" width="1200" height="220" alt="ODM GEAR. NPM DAMAGE." loading="lazy" decoding="async">
 </picture>
+<sub><a href="assets/aot/motion/loadout.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/loadout.gif">GIF ↗</a></sub>
 
 Levi gets two blades and a gas canister. I get nine tools, fourteen version conflicts, and a package manager that needs emotional support.
 
@@ -184,49 +271,110 @@ Levi gets two blades and a gas canister. I get nine tools, fourteen version conf
 <img src="https://img.shields.io/badge/SQLite-A8342D?style=for-the-badge&amp;logo=sqlite&amp;logoColor=F0E5D3" alt="SQLite">
 </p>
 
+
+<a name="training"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/training-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/training-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/training-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/training-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/training.webp">
+  <img src="assets/aot/motion/training.gif" width="1200" height="220" alt="CHARACTER DEVELOPMENT. AGAIN." loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/training.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/training.gif">GIF ↗</a></sub>
+
 **Currently training:** CTFs, reverse engineering, web and network security, computer vision, applied AI, and AWS cloud security.
 
 **Also training:** reading the error before rewriting the architecture. Results remain classified.
 
 
-<a name="activity"></a>
+
+<a name="github"></a>
 
 <picture>
-<source media="(max-width: 600px)" srcset="assets/aot/activity-mobile-v2.svg">
-<img src="assets/aot/activity-v2.svg" width="1200" alt="DEDICATE YOUR HEART. THE SNAKE IS HUNGRY.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/github-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/github-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/github-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/github-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/github.webp">
+  <img src="assets/aot/motion/github.gif" width="1200" height="220" alt="THE COMMIT HISTORY HAS RECEIPTS." loading="lazy" decoding="async">
 </picture>
+<sub><a href="assets/aot/motion/github.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/github.gif">GIF ↗</a></sub>
+
+My commit history has gaps. I prefer to call them strategically placed plot twists.
+
+<a href="https://github.com/asuwathkumaresh07-cyber">
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/github-calendar-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/aot/live/github-snake-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/github-calendar.svg">
+  <img src="assets/aot/live/github-snake.svg" width="1200" alt="Real github activity, current and longest streaks, with a smooth shaded snake consuming active days.">
+</picture>
+</a>
+
+<sub>Public GitHub contributions. Current streak allows today to remain incomplete; longest streak covers the displayed 365 days. The card shows its last successful fetch time.</sub>
+
+
+<a name="leetcode"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/leetcode-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/leetcode-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/leetcode-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/leetcode-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/leetcode.webp">
+  <img src="assets/aot/motion/leetcode.gif" width="1200" height="220" alt="DEDICATE YOUR HEART. FEED THE SNAKE." loading="lazy" decoding="async">
+</picture>
+<sub><a href="assets/aot/motion/leetcode.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/leetcode.gif">GIF ↗</a></sub>
 
 The snake eats my LeetCode activity. Finally, someone benefits from my questionable sleep schedule.
 
 <a href="https://leetcode.com/u/Whatever077/">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/leetcode-calendar-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/aot/leetcode-snake-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/leetcode-calendar.svg">
-  <img src="assets/aot/leetcode-snake.svg" width="1200" alt="Whatever077's LeetCode submission calendar and streaks, animated as a snake consuming active days.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/leetcode-calendar-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/aot/live/leetcode-snake-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/leetcode-calendar.svg">
+  <img src="assets/aot/live/leetcode-snake.svg" width="1200" alt="Real leetcode activity, current and longest streaks, with a smooth shaded snake consuming active days.">
 </picture>
 </a>
 
-<sub>Public LeetCode submissions, including repeat attempts. UTC dates; longest streak covers the displayed 365 days. The card shows its last successful fetch time. [Still calendar](assets/aot/leetcode-calendar.svg).</sub>
+<sub>Real public LeetCode submissions, including repeat attempts. UTC dates; longest streak covers the displayed 365 days. Both cards refresh every six hours while the configured Windows PC is available; fetch times remain visible.</sub>
 
 <br>
 
-<a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">
+
+<a name="debug"></a>
+
 <picture>
-<source media="(max-width: 600px)" srcset="assets/aot/outro-mobile-v2.svg">
-<img src="assets/aot/outro-v2.svg" width="1200" alt="Humanity survived the Titans. This repository will survive my next refactor. Probably. Explore all repositories.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/motion/debug-mobile-still.png" width="700" height="240">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/aot/motion/debug-mobile.webp" width="700" height="240">
+  <source media="(max-width: 600px)" srcset="assets/aot/motion/debug-mobile.gif" width="700" height="240">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/motion/debug-still.png">
+  <source type="image/webp" srcset="assets/aot/motion/debug.webp">
+  <img src="assets/aot/motion/debug.gif" width="1200" height="220" alt="THE COMPILER REJECTED MY SPEECH." loading="lazy" decoding="async">
 </picture>
-</a>
+<sub><a href="assets/aot/motion/debug.mp4">Open motion clip / MP4 ↗</a> · <a href="assets/aot/motion/debug.gif">GIF ↗</a></sub>
+
+> **“It works on my machine.”** Excellent. We'll deploy your machine.
+>
+> **“It's only one small change.”** That's how humanity lost Wall Maria.
+>
+> **“Have you tried clearing the cache?”** I cleared my schedule. It did not help.
+
+
 
 <p align="center"><a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>INSPECT THE REPOSITORIES ↗</strong></a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/Whatever077/">Check the training arc ↗</a></p>
 
 <details>
-<summary>Artwork, data, and rebuild notes</summary>
+<summary>Motion sources, real data, and rebuild notes</summary>
 
-The cinematic desktop and mobile banners were generated with imagegen for this fan-made Attack on Titan profile. This profile is not affiliated with the series. Project screenshots and recordings retain their source colours and original scope notes.
+The visual system uses **charcoal #101113, warm ivory #EEE5D4, and crimson #BA3A32**, with a 60/30/10 balance across the authored graphics. Hero and ID-card animation uses authored motion; the section and project headings include real AoT footage, graded to the same palette. App recordings retain their original colours and factual scope notes. MP4 links accompany every heading and project demonstration. Animated WebP is preferred for image quality and file size, with GIF and reduced-motion still alternatives.
 
-The snake uses real public LeetCode calendar data. It is an animated image; a still version is available for reduced motion. Automatic refresh remains pending activation of the prepared [workflow](automation/leetcode-snake.yml). The timestamp indicates the data's age.
+The GitHub and LeetCode cards use real public calendars. A task on the configured Windows PC refreshes them every six hours while that PC is available. These are periodic snapshots, with visible fetch timestamps; the snake motion is decorative. Current streaks use UTC days and allow today to remain incomplete. Longest streaks are bounded to the displayed 365 days.
 
-[Theme, artwork prompts, and rebuild notes](scripts/AOT_V2_ART.md) · [LeetCode data and setup](scripts/AOT_THEME.md)
+The ID card is a fan-made Survey Corps developer credential using the existing GitHub avatar. This profile is not affiliated with Attack on Titan.
+
+[Motion design, footage credits, and rebuild instructions](scripts/AOT_MOTION.md) · [Generated artwork and prompts](scripts/AOT_V2_ART.md)
 
 </details>
