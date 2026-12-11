@@ -1,6 +1,6 @@
 # Dragon Ball Dev Dojo
 
-The profile now uses a multi-character Dragon Ball theme: Goku, Vegeta, Piccolo, Gohan, and Krillin. Genuine reaction clips are combined with comic Bangers display lettering, readable Space Grotesk labels, and a three-colour navy (`#101827`), warm-white (`#FFF1D6`), and orange (`#FF9F1C`) system. Personal copy is sarcastic; all five complete project descriptions and demonstration scope notes are preserved verbatim under expandable details.
+The profile uses one inline reaction GIF: a single Goku and Vegeta clip in the hero, with alternate desktop and phone encodings. Section headings and the multi-character developer card are still images. Project preview images are stills, with recordings available on click. Comic Bangers display lettering, readable Space Grotesk labels, and a three-colour navy (`#101827`), warm-white (`#FFF1D6`), and orange (`#FF9F1C`) system remain. Personal copy is sarcastic; all five complete professional project descriptions and demonstration scope notes are preserved under expandable details.
 
 ## Mouse interaction
 
@@ -12,7 +12,7 @@ The website source is maintained in the sibling `dragon-dev-dojo` Sites project.
 
 `dragon_path.py` builds a Sunday-first calendar of the latest 365 days. Only positive-count dates become food. The dragon finds the nearest reachable food with breadth-first search and checks that the proposed move keeps its tail reachable. If a direct food route would trap it, it follows the vacating tail or another safe step to reopen space. It never crosses its own occupied body. Each active day is consumed once and adds 0.22 tiles to its visible body length, starting at 3 tiles. All targets, growth events, and routes are exported in the public snapshot.
 
-Empty squares can be crossed to reach food. They are not eaten and do not cause growth. This replaces the previous fixed route across every calendar box. Golden scales, a tapered body, horns, mane, whiskers, and claws distinguish the dragon from the previous snake.
+Empty squares can be crossed to reach food. They are not eaten and do not cause growth. A travelling sine wave flows from neck to tail, perpendicular to a smooth interpolated route, with the head anchored to its food path. Its phase follows forward distance, so pause freezes the wave. The canvas uses one tapered ribbon with belly highlights, dorsal fins, scales, horns, mane, whiskers, and articulated claws. The SVG previews use the same smoothing and wave formula. Visual movement never changes the safe route or recorded activity.
 
 The renderer in `dragon_activity.py` makes animated SVG previews, with still alternatives for reduced-motion preferences. `motion_activity.py` remains a compatibility entry point for the scheduled refresh. Snapshots remain at `assets/aot/live` so the existing Windows automation and public URLs continue to work.
 
@@ -28,7 +28,7 @@ All data is public. Current streaks use UTC days and allow today to remain incom
 
 ## Motion assets and footage
 
-`assets/dragonball/motion` contains 28 desktop/phone compositions, each with WebP, GIF, MP4, and PNG alternatives. The hero and fan-made Capsule Corp licence show multiple clips together, rather than a single character portrait. Source assignments are in `db_scenes.json`; exact public source pages and MP4 URLs are in `dragonball_sources.json`.
+`assets/dragonball/motion` retains 28 desktop/phone compositions with WebP, GIF, MP4, and PNG alternatives. The profile now embeds only the hero's animation; the remaining compositions use their PNG stills. The hero plays one Goku and Vegeta reaction, and the fan-made Capsule Corp licence keeps a still cast montage. Source assignments are in `db_scenes.json`; exact public source pages and MP4 URLs are in `dragonball_sources.json`.
 
 - Goku + Vegeta reaction: [Tenor source](https://tenor.com/view/broken-goku-vegeta-the-table-funny-memes-gif-6621589094510262030).
 - Gohan + Krillin + Piccolo reaction: [Tenor source](https://tenor.com/view/gohan-krillin-piccolo-anime-dbz-gif-17826400).

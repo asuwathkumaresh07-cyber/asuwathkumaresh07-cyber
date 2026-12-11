@@ -3,19 +3,19 @@
     "id": "hero",
     "files": {
       "gif": {
-        "bytes": 2831792,
+        "bytes": 2370086,
         "width": 960,
         "height": 330,
         "frames": 60
       },
       "webp": {
-        "bytes": 1525074,
+        "bytes": 952528,
         "width": 1200,
         "height": 412,
         "frames": 90
       },
       "mp4": {
-        "bytes": 803079
+        "bytes": 503328
       }
     },
     "still": {
@@ -27,19 +27,19 @@
     "id": "hero-mobile",
     "files": {
       "gif": {
-        "bytes": 2438201,
+        "bytes": 2083430,
         "width": 520,
         "height": 610,
         "frames": 60
       },
       "webp": {
-        "bytes": 1297926,
+        "bytes": 847720,
         "width": 600,
         "height": 702,
         "frames": 90
       },
       "mp4": {
-        "bytes": 673145
+        "bytes": 412655
       }
     },
     "still": {

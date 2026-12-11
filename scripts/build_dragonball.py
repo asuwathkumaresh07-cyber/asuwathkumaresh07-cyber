@@ -14,6 +14,13 @@ def motion(id,alt=None):
     width=1400 if id=='hero' else 1200
     alt=alt or scenes.get(id,{}).get('title',id)
     lazy='' if id=='hero' else ' loading="lazy" decoding="async"'
+    if id!='hero':
+        return f'''<picture>
+  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png" width="700" height="{mh}">
+  <img src="{base}-still.png" width="{width}" height="{h}" alt="{alt}"{lazy}>
+</picture>
+
+'''
     return f'''<picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png" width="700" height="{mh}">
   <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp" width="700" height="{mh}">
@@ -41,7 +48,7 @@ def dragon(provider):
 
 '''
 
-readme=motion('hero','Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. Goku, Vegeta, Piccolo, Gohan and Krillin react to the code.')
+readme=motion('hero','Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One Goku and Vegeta reaction clip.')
 readme+=f'''<p align="center"><a href="{URL}#dragon"><strong>SUMMON &amp; GUIDE THE DRAGON</strong></a> &nbsp; / &nbsp; <a href="#main-quests"><strong>PROJECTS</strong></a> &nbsp; / &nbsp; <a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE</strong></a></p>
 
 <p align="center"><strong>Mouse guidance. Growing dragon. Real coding activity.</strong><br><a href="{URL}">Enter the interactive Dev Dojo</a> — move the pointer near an active orb, guide the dragon, switch the cast, or replay the training arc.</p>
@@ -78,6 +85,9 @@ original=(ROOT/'README.original.md').read_text(encoding='utf-8')
 for id in ['family-guard','easata','recallmind','cybersentinel','daywell']:
     body=original.split(f'<a name="{id}"></a>',1)[1].split('<a name=',1)[0]
     body=re.sub(r'^\s*<h3>.*?</h3>\s*','',body,flags=re.S).strip()
+    # Keep demonstrations available on click; the hero is the only inline GIF.
+    body=re.sub(r'(src|srcset)="([^"]+)\.gif"',r'\1="\2.png"',body)
+    body=body.replace('src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/recallmind/main/docs/images/recallmind-demo.png"','src="assets/dragonball/project-stills/recallmind.png"')
     readme+=heading(id)+'<details>\n<summary><strong>Overview, implementation details, and demonstration</strong></summary>\n\n'+body+'\n\n'+f'[Open project demonstration video](assets/aot/motion/demos/{id}.mp4)\n\n</details>\n\n'
 readme+=heading('loadout')+'''The stack is carefully chosen. The version conflicts are apparently a surprise bonus.
 
@@ -113,11 +123,11 @@ readme+=heading('debug')+'''> **“It works on my machine.”** Perfect. Your ma
 <details>
 <summary>Footage, dragon behaviour, and public data</summary>
 
-The theme features Goku, Vegeta, Piccolo, Gohan, and Krillin using genuine reaction footage. Bangers display lettering and Space Grotesk labels carry a navy / warm-white / orange visual system. Project descriptions and demonstration scope notes remain factual and professional. MP4, GIF, WebP, and reduced-motion alternatives are available.
+One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy / warm-white / orange visual system. Project descriptions and demonstration scope notes remain factual and professional.
 
 GitHub READMEs display the animated preview. The linked public Dev Dojo provides the mouse/touch controls, character switcher, pause, replay, manual stepping, and speed controls.
 
-The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
+The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its body as it advances. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
 
 The configured Windows PC refreshes the public GitHub and LeetCode data every six hours while its user session is available. The companion page reads those public snapshots and has a dated fallback for network failures. Current streaks use UTC days; longest streaks cover the displayed 365 days. Automatic refresh commits use a separate bot identity.
 

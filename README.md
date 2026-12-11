@@ -4,7 +4,7 @@
   <source media="(max-width: 600px)" srcset="assets/dragonball/motion/hero-mobile.gif" width="700" height="820">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/hero-still.png">
   <source type="image/webp" srcset="assets/dragonball/motion/hero.webp">
-  <img src="assets/dragonball/motion/hero.gif" width="1400" height="480" alt="Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. Goku, Vegeta, Piccolo, Gohan and Krillin react to the code.">
+  <img src="assets/dragonball/motion/hero.gif" width="1400" height="480" alt="Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One Goku and Vegeta reaction clip.">
 </picture>
 <sub><a href="assets/dragonball/motion/hero.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/hero.gif">Open GIF</a></sub>
 
@@ -16,24 +16,14 @@
 <a name="about"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/about-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/about-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/about-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/about-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/about.webp">
-  <img src="assets/dragonball/motion/about.gif" width="1200" height="210" alt="EARTHLING. DEVELOPER. ALLEGEDLY." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/about-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/about-still.png" width="1200" height="210" alt="EARTHLING. DEVELOPER. ALLEGEDLY." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/about.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/about.gif">Open GIF</a></sub>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/developer-card-mobile-still.png" width="700" height="830">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/developer-card-mobile.webp" width="700" height="830">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/developer-card-mobile.gif" width="700" height="830">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/developer-card-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/developer-card.webp">
-  <img src="assets/dragonball/motion/developer-card.gif" width="1200" height="560" alt="Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Earthling, debugging division. Approved by absolutely nobody." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/developer-card-mobile-still.png" width="700" height="830">
+  <img src="assets/dragonball/motion/developer-card-still.png" width="1200" height="560" alt="Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Earthling, debugging division. Approved by absolutely nobody." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/developer-card.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/developer-card.gif">Open GIF</a></sub>
 
 I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like making complicated workflows usable.
 
@@ -52,14 +42,9 @@ Goku trains in a gravity chamber. I train in a repository with no README. Simila
 <a name="main-quests"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/main-quests-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/main-quests-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/main-quests-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/main-quests-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/main-quests.webp">
-  <img src="assets/dragonball/motion/main-quests.gif" width="1200" height="210" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/main-quests-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/main-quests-still.png" width="1200" height="210" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/main-quests.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/main-quests.gif">Open GIF</a></sub>
 
 Applications and investigation tools, with source code, demonstrations, and implementation details.
 
@@ -75,14 +60,9 @@ Applications and investigation tools, with source code, demonstrations, and impl
 <a name="family-guard"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/family-guard-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/family-guard-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/family-guard-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/family-guard-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/family-guard.webp">
-  <img src="assets/dragonball/motion/family-guard.gif" width="1200" height="210" alt="FAMILY GUARD" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/family-guard-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/family-guard-still.png" width="1200" height="210" alt="FAMILY GUARD" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/family-guard.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/family-guard.gif">Open GIF</a></sub>
 
 <details>
 <summary><strong>Overview, implementation details, and demonstration</strong></summary>
@@ -100,9 +80,9 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <a href="assets/family-guard-ui-demo.gif">
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/family-guard-ui-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/family-guard-ui-mobile.gif">
+  <source media="(max-width: 600px)" srcset="assets/family-guard-ui-mobile.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/family-guard-ui-demo.png">
-  <img src="assets/family-guard-ui-demo.gif" width="1200" alt="Family Guard's real Flutter widgets: companion, learning quest, focus timer, and screen-time activity charts.">
+  <img src="assets/family-guard-ui-demo.png" width="1200" alt="Family Guard's real Flutter widgets: companion, learning quest, focus timer, and screen-time activity charts.">
 </picture>
 </a>
 
@@ -117,14 +97,9 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <a name="easata"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/easata-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/easata-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/easata-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/easata-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/easata.webp">
-  <img src="assets/dragonball/motion/easata.gif" width="1200" height="210" alt="EASATA" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/easata-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/easata-still.png" width="1200" height="210" alt="EASATA" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/easata.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/easata.gif">Open GIF</a></sub>
 
 <details>
 <summary><strong>Overview, implementation details, and demonstration</strong></summary>
@@ -142,9 +117,9 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <a href="https://easata.onrender.com/">
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/easata-ui-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/easata-ui-mobile.gif">
+  <source media="(max-width: 600px)" srcset="assets/easata-ui-mobile.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/easata-ui-demo.png">
-  <img src="assets/easata-ui-demo.gif" width="1200" alt="EASATA's frontend simulation moves through dashboard, payment scenarios, flagged results, and supporting risk explanations.">
+  <img src="assets/easata-ui-demo.png" width="1200" alt="EASATA's frontend simulation moves through dashboard, payment scenarios, flagged results, and supporting risk explanations.">
 </picture>
 </a>
 
@@ -159,14 +134,9 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <a name="recallmind"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/recallmind-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/recallmind-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/recallmind-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/recallmind-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/recallmind.webp">
-  <img src="assets/dragonball/motion/recallmind.gif" width="1200" height="210" alt="RECALLMIND" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/recallmind-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/recallmind-still.png" width="1200" height="210" alt="RECALLMIND" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/recallmind.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/recallmind.gif">Open GIF</a></sub>
 
 <details>
 <summary><strong>Overview, implementation details, and demonstration</strong></summary>
@@ -181,7 +151,7 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 
 **Built with:** Flutter · Dart · SQLite
 
-<p align="center"><a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/recallmind/main/docs/images/recallmind-demo.gif" width="850" alt="Actual RecallMind workflow: import notes, request study materials, generate a study set, and take a quiz."></a></p>
+<p align="center"><a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><img src="assets/dragonball/project-stills/recallmind.png" width="850" alt="Actual RecallMind workflow: import notes, request study materials, generate a study set, and take a quiz."></a></p>
 
 [**Open live app ↗**](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [View source ↗](https://github.com/asuwathkumaresh07-cyber/recallmind)
 
@@ -193,14 +163,9 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 <a name="cybersentinel"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/cybersentinel-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/cybersentinel-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/cybersentinel-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/cybersentinel-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/cybersentinel.webp">
-  <img src="assets/dragonball/motion/cybersentinel.gif" width="1200" height="210" alt="CYBERSENTINEL" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/cybersentinel-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/cybersentinel-still.png" width="1200" height="210" alt="CYBERSENTINEL" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/cybersentinel.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/cybersentinel.gif">Open GIF</a></sub>
 
 <details>
 <summary><strong>Overview, implementation details, and demonstration</strong></summary>
@@ -215,7 +180,7 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 
 **Built with:** Python · Streamlit · FastAPI · SQLite
 
-<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/CyberSentinel/main/docs/assets/detection-workflow.gif" width="1000" alt="Illustrated CyberSentinel workflow: discover domains, investigate evidence, assess risk, and prepare a response with analyst review."></a></p>
+<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/CyberSentinel/main/docs/assets/detection-workflow.png" width="1000" alt="Illustrated CyberSentinel workflow: discover domains, investigate evidence, assess risk, and prepare a response with analyst review."></a></p>
 
 <sub>Workflow animation is illustrative, not live monitoring telemetry.</sub>
 
@@ -229,14 +194,9 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 <a name="daywell"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/daywell-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/daywell-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/daywell-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/daywell-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/daywell.webp">
-  <img src="assets/dragonball/motion/daywell.gif" width="1200" height="210" alt="DAYWELL" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/daywell-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/daywell-still.png" width="1200" height="210" alt="DAYWELL" loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/daywell.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/daywell.gif">Open GIF</a></sub>
 
 <details>
 <summary><strong>Overview, implementation details, and demonstration</strong></summary>
@@ -251,7 +211,7 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 
 **Built with:** Flutter · Dart · SQLite · llama.cpp / llamadart
 
-<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/FocusFlow/main/docs/assets/daywell-motion.gif" width="380" alt="Daywell's recorded dashboard with an animated procedural 3D companion and responsive controls."></a></p>
+<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow"><img src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/FocusFlow/main/docs/assets/daywell-motion.png" width="380" alt="Daywell's recorded dashboard with an animated procedural 3D companion and responsive controls."></a></p>
 
 [**View Daywell source ↗**](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
 
@@ -263,14 +223,9 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 <a name="loadout"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/loadout-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/loadout-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/loadout-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/loadout-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/loadout.webp">
-  <img src="assets/dragonball/motion/loadout.gif" width="1200" height="210" alt="THE STACK HAS A FINAL FORM." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/loadout-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/loadout-still.png" width="1200" height="210" alt="THE STACK HAS A FINAL FORM." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/loadout.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/loadout.gif">Open GIF</a></sub>
 
 The stack is carefully chosen. The version conflicts are apparently a surprise bonus.
 
@@ -290,14 +245,9 @@ The stack is carefully chosen. The version conflicts are apparently a surprise b
 <a name="training"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/training-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/training-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/training-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/training-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/training.webp">
-  <img src="assets/dragonball/motion/training.gif" width="1200" height="210" alt="ANOTHER TRAINING ARC. STILL NO SLEEP." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/training-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/training-still.png" width="1200" height="210" alt="ANOTHER TRAINING ARC. STILL NO SLEEP." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/training.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/training.gif">Open GIF</a></sub>
 
 **Currently exploring:** CTFs, reverse engineering, web and network security, computer vision, applied AI, and AWS cloud security.
 
@@ -307,14 +257,9 @@ The stack is carefully chosen. The version conflicts are apparently a surprise b
 <a name="github"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/github-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/github-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/github-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/github-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/github.webp">
-  <img src="assets/dragonball/motion/github.gif" width="1200" height="210" alt="MY COMMIT HISTORY IS MY ALIBI." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/github-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/github-still.png" width="1200" height="210" alt="MY COMMIT HISTORY IS MY ALIBI." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/github.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/github.gif">Open GIF</a></sub>
 
 My commit history has gaps. I prefer to call them strategically placed training montages.
 
@@ -333,14 +278,9 @@ My commit history has gaps. I prefer to call them strategically placed training 
 <a name="leetcode"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/leetcode-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/leetcode-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/leetcode-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/leetcode-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/leetcode.webp">
-  <img src="assets/dragonball/motion/leetcode.gif" width="1200" height="210" alt="FEED THE DRAGON. STARVE THE EXCUSES." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/leetcode-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/leetcode-still.png" width="1200" height="210" alt="FEED THE DRAGON. STARVE THE EXCUSES." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/leetcode.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/leetcode.gif">Open GIF</a></sub>
 
 The dragon only eats active days. Finally, a creature with better boundaries than my project scope.
 
@@ -361,14 +301,9 @@ The dragon only eats active days. Finally, a creature with better boundaries tha
 <a name="debug"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/debug-mobile-still.png" width="700" height="240">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/debug-mobile.webp" width="700" height="240">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/debug-mobile.gif" width="700" height="240">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/debug-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/debug.webp">
-  <img src="assets/dragonball/motion/debug.gif" width="1200" height="210" alt="OVER 9000. MOSTLY WARNINGS." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/debug-mobile-still.png" width="700" height="240">
+  <img src="assets/dragonball/motion/debug-still.png" width="1200" height="210" alt="OVER 9000. MOSTLY WARNINGS." loading="lazy" decoding="async">
 </picture>
-<sub><a href="assets/dragonball/motion/debug.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/debug.gif">Open GIF</a></sub>
 
 > **“It works on my machine.”** Perfect. Your machine is now production.
 >
@@ -381,11 +316,11 @@ The dragon only eats active days. Finally, a creature with better boundaries tha
 <details>
 <summary>Footage, dragon behaviour, and public data</summary>
 
-The theme features Goku, Vegeta, Piccolo, Gohan, and Krillin using genuine reaction footage. Bangers display lettering and Space Grotesk labels carry a navy / warm-white / orange visual system. Project descriptions and demonstration scope notes remain factual and professional. MP4, GIF, WebP, and reduced-motion alternatives are available.
+One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy / warm-white / orange visual system. Project descriptions and demonstration scope notes remain factual and professional.
 
 GitHub READMEs display the animated preview. The linked public Dev Dojo provides the mouse/touch controls, character switcher, pause, replay, manual stepping, and speed controls.
 
-The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
+The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its body as it advances. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
 
 The configured Windows PC refreshes the public GitHub and LeetCode data every six hours while its user session is available. The companion page reads those public snapshots and has a dated fallback for network failures. Current streaks use UTC days; longest streaks cover the displayed 365 days. Automatic refresh commits use a separate bot identity.
 
