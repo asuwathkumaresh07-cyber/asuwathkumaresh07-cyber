@@ -9,6 +9,7 @@ from urllib.request import Request, urlopen
 
 from leetcode_snake import fetch_calendar, stats
 from motion_activity import render_activity
+from dragon_path import plan_dragon,public_plan
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets/aot/live'
@@ -84,10 +85,12 @@ def main():
                 counts.update(fetch_calendar(user,today.year))
             snapshot={'provider':provider,'username':user,'date':str(today),'fetched_at':fetched,'submissions':counts}
         snapshots.append(snapshot)
-    # Both providers must validate before replacing any of the last successful cards.
+    # Validate both routes before replacing any of the last successful cards.
+    from datetime import date
+    for snapshot in snapshots:
+        snapshot['dragon']=public_plan(plan_dragon(snapshot['submissions'],date.fromisoformat(snapshot['date'])))
     OUT.mkdir(parents=True,exist_ok=True)
     for snapshot in snapshots:
-        from datetime import date
         day=date.fromisoformat(snapshot['date']); counts=snapshot['submissions']
         provider=snapshot['provider']; user=snapshot['username']
         metrics=stats(counts,day)

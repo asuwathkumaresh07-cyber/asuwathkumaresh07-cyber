@@ -1,0 +1,14 @@
+[
+  {"id":"about","title":"EARTHLING. DEVELOPER. ALLEGEDLY.","subtitle":"Writes code. Negotiates with the compiler. Loses occasionally.","clip":"duo","tag":"PERSONNEL FILE"},
+  {"id":"main-quests","title":"SELECTED PROJECTS","subtitle":"Software development / security / applied AI","clip":"training","tag":"PROJECT PORTFOLIO","professional":true},
+  {"id":"family-guard","title":"FAMILY GUARD","subtitle":"Connected family digital wellbeing and device controls","clip":"squad","tag":"PROJECT DETAILS","professional":true},
+  {"id":"easata","title":"EASATA","subtitle":"Explainable transaction-risk analysis and review workflows","clip":"duo","tag":"PROJECT DETAILS","professional":true},
+  {"id":"recallmind","title":"RECALLMIND","subtitle":"Source-linked study planning, quizzes and spaced repetition","clip":"training","tag":"PROJECT DETAILS","professional":true},
+  {"id":"cybersentinel","title":"CYBERSENTINEL","subtitle":"Evidence-focused brand impersonation and phishing investigations","clip":"squad","tag":"PROJECT DETAILS","professional":true},
+  {"id":"daywell","title":"DAYWELL","subtitle":"Personal planning with optional on-device AI","clip":"dance","tag":"PROJECT DETAILS","professional":true},
+  {"id":"loadout","title":"THE STACK HAS A FINAL FORM.","subtitle":"Unfortunately, it is a dependency conflict.","clip":"duo","tag":"TOOLS OF THE TRADE"},
+  {"id":"training","title":"ANOTHER TRAINING ARC. STILL NO SLEEP.","subtitle":"Piccolo trained Gohan faster than this build finishes.","clip":"training","tag":"LEARNING IN PROGRESS"},
+  {"id":"github","title":"MY COMMIT HISTORY IS MY ALIBI.","subtitle":"The dragon eats active days. Empty dates are not snacks.","clip":"squad","tag":"GITHUB ACTIVITY"},
+  {"id":"leetcode","title":"FEED THE DRAGON. STARVE THE EXCUSES.","subtitle":"Real submissions. Questionable sleep schedule.","clip":"dance","tag":"LEETCODE TRAINING"},
+  {"id":"debug","title":"OVER 9000. MOSTLY WARNINGS.","subtitle":"Goku powers up. I open another Stack Overflow tab.","clip":"duo","tag":"POST-CREDITS SCENE"}
+]

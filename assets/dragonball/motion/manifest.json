@@ -1,0 +1,674 @@
+[
+  {
+    "id": "hero",
+    "files": {
+      "gif": {
+        "bytes": 2831792,
+        "width": 960,
+        "height": 330,
+        "frames": 60
+      },
+      "webp": {
+        "bytes": 1525074,
+        "width": 1200,
+        "height": 412,
+        "frames": 90
+      },
+      "mp4": {
+        "bytes": 803079
+      }
+    },
+    "still": {
+      "width": 1400,
+      "height": 480
+    }
+  },
+  {
+    "id": "hero-mobile",
+    "files": {
+      "gif": {
+        "bytes": 2438201,
+        "width": 520,
+        "height": 610,
+        "frames": 60
+      },
+      "webp": {
+        "bytes": 1297926,
+        "width": 600,
+        "height": 702,
+        "frames": 90
+      },
+      "mp4": {
+        "bytes": 673145
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 820
+    }
+  },
+  {
+    "id": "developer-card",
+    "files": {
+      "gif": {
+        "bytes": 6129312,
+        "width": 1200,
+        "height": 560,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 3620062,
+        "width": 1200,
+        "height": 560,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 832238
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 560
+    }
+  },
+  {
+    "id": "developer-card-mobile",
+    "files": {
+      "gif": {
+        "bytes": 3338353,
+        "width": 700,
+        "height": 830,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 1668700,
+        "width": 700,
+        "height": 830,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 493237
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 830
+    }
+  },
+  {
+    "id": "about",
+    "files": {
+      "gif": {
+        "bytes": 1668740,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 605824,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 171709
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "about-mobile",
+    "files": {
+      "gif": {
+        "bytes": 1857026,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 671160,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 188560
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "main-quests",
+    "files": {
+      "gif": {
+        "bytes": 5987960,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 859318,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 335027
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "main-quests-mobile",
+    "files": {
+      "gif": {
+        "bytes": 6413253,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 937210,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 351523
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "family-guard",
+    "files": {
+      "gif": {
+        "bytes": 3121730,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 885730,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 164436
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "family-guard-mobile",
+    "files": {
+      "gif": {
+        "bytes": 3537815,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 994690,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 171886
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "easata",
+    "files": {
+      "gif": {
+        "bytes": 1642728,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 570982,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 162287
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "easata-mobile",
+    "files": {
+      "gif": {
+        "bytes": 1941288,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 599308,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 174542
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "recallmind",
+    "files": {
+      "gif": {
+        "bytes": 5995237,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 859504,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 333476
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "recallmind-mobile",
+    "files": {
+      "gif": {
+        "bytes": 6201549,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 1043748,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 362266
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "cybersentinel",
+    "files": {
+      "gif": {
+        "bytes": 3107355,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 891612,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 167677
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "cybersentinel-mobile",
+    "files": {
+      "gif": {
+        "bytes": 3532264,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 997902,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 173318
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "daywell",
+    "files": {
+      "gif": {
+        "bytes": 892845,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 477456,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 185367
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "daywell-mobile",
+    "files": {
+      "gif": {
+        "bytes": 1024683,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 500210,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 233302
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "loadout",
+    "files": {
+      "gif": {
+        "bytes": 1642060,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 591682,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 169836
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "loadout-mobile",
+    "files": {
+      "gif": {
+        "bytes": 1914163,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 626962,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 177818
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "training",
+    "files": {
+      "gif": {
+        "bytes": 6052635,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 909228,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 343698
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "training-mobile",
+    "files": {
+      "gif": {
+        "bytes": 5831200,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 1241762,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 362451
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "github",
+    "files": {
+      "gif": {
+        "bytes": 3112336,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 901590,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 170261
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "github-mobile",
+    "files": {
+      "gif": {
+        "bytes": 3347147,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 1070720,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 181031
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "leetcode",
+    "files": {
+      "gif": {
+        "bytes": 899039,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 537180,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 195063
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "leetcode-mobile",
+    "files": {
+      "gif": {
+        "bytes": 961756,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 576778,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 244130
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  },
+  {
+    "id": "debug",
+    "files": {
+      "gif": {
+        "bytes": 1660694,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 601492,
+        "width": 1200,
+        "height": 210,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 171926
+      }
+    },
+    "still": {
+      "width": 1200,
+      "height": 210
+    }
+  },
+  {
+    "id": "debug-mobile",
+    "files": {
+      "gif": {
+        "bytes": 1879789,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "webp": {
+        "bytes": 652346,
+        "width": 700,
+        "height": 240,
+        "frames": 120
+      },
+      "mp4": {
+        "bytes": 183888
+      }
+    },
+    "still": {
+      "width": 700,
+      "height": 240
+    }
+  }
+]

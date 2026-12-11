@@ -1,0 +1,40 @@
+# Dragon Ball Dev Dojo
+
+The profile now uses a multi-character Dragon Ball theme: Goku, Vegeta, Piccolo, Gohan, and Krillin. Genuine reaction clips are combined with comic Bangers display lettering, readable Space Grotesk labels, and a three-colour navy (`#101827`), warm-white (`#FFF1D6`), and orange (`#FF9F1C`) system. Personal copy is sarcastic; all five complete project descriptions and demonstration scope notes are preserved verbatim under expandable details.
+
+## Mouse interaction
+
+The public companion is recorded in `dragonball_site.json`. GitHub's README renderer cannot run mouse-controlled JavaScript. Its animated preview links to the companion page, which supports mouse/touch guidance, switching the character cast, subtle hover tilt, pause/replay, one-step feeding, speed controls, and switching between GitHub and LeetCode activity.
+
+The website source is maintained in the sibling `dragon-dev-dojo` Sites project. A reviewable source copy is also stored under `companion/dragon-dev-dojo` in this repository. It is buildless HTML, CSS, and JavaScript; no visitor account or credentials are required. The page fetches the public JSON data from this repository and falls back to its dated bundled snapshot on a network failure. Interactive play never updates the recorded contributions or submissions.
+
+## Dragon routing and growth
+
+`dragon_path.py` builds a Sunday-first calendar of the latest 365 days. Only positive-count dates become food. The dragon finds the nearest reachable food with breadth-first search and checks that the proposed move keeps its tail reachable. If a direct food route would trap it, it follows the vacating tail or another safe step to reopen space. It never crosses its own occupied body. Each active day is consumed once and adds 0.22 tiles to its visible body length, starting at 3 tiles. All targets, growth events, and routes are exported in the public snapshot.
+
+Empty squares can be crossed to reach food. They are not eaten and do not cause growth. This replaces the previous fixed route across every calendar box. Golden scales, a tapered body, horns, mane, whiskers, and claws distinguish the dragon from the previous snake.
+
+The renderer in `dragon_activity.py` makes animated SVG previews, with still alternatives for reduced-motion preferences. `motion_activity.py` remains a compatibility entry point for the scheduled refresh. Snapshots remain at `assets/aot/live` so the existing Windows automation and public URLs continue to work.
+
+```powershell
+python scripts/refresh_live_stats.py
+python scripts/build_aot.py
+python -m unittest discover -s scripts -p 'test_*.py'
+python scripts/verify_aot.py
+python scripts/verify_db_motion.py
+```
+
+All data is public. Current streaks use UTC days and allow today to remain incomplete. Longest streaks are for the displayed 365 days. LeetCode counts are submissions including repeat attempts. The SVG and website show fetch times. Six-hour updates use the existing Windows task while that PC/user session is available; automatic refresh commits use a separate bot identity so they do not artificially maintain the user's streak.
+
+## Motion assets and footage
+
+`assets/dragonball/motion` contains 28 desktop/phone compositions, each with WebP, GIF, MP4, and PNG alternatives. The hero and fan-made Capsule Corp licence show multiple clips together, rather than a single character portrait. Source assignments are in `db_scenes.json`; exact public source pages and MP4 URLs are in `dragonball_sources.json`.
+
+- Goku + Vegeta reaction: [Tenor source](https://tenor.com/view/broken-goku-vegeta-the-table-funny-memes-gif-6621589094510262030).
+- Gohan + Krillin + Piccolo reaction: [Tenor source](https://tenor.com/view/gohan-krillin-piccolo-anime-dbz-gif-17826400).
+- Piccolo + Gohan: [Tenor source](https://tenor.com/en-GB/view/gohan-piccolo-clothes-beam-super-hero-dragon-ball-gif-25846968).
+- Goku + Vegeta victory dance: [Tenor source](https://tenor.com/view/dancing-goku-dragon-ball-vegeta-lol-gif-16699723).
+
+The motion stage, renderer, and optimiser are `db_motion_stage.html`, `render_db_motion.cjs`, and `optimize_db_motion.py`. Download and decode sources with `prepare_dragonball.py`, serve the repository on port 8097, then run the renderer. Authoring uses Chrome, Node, Python, Pillow, and imageio-ffmpeg. Scheduled stats refresh uses only Python's standard library.
+
+Both fonts are from Google Fonts and licensed under the SIL Open Font License; license texts are stored alongside them. Dragon Ball imagery belongs to its respective rights holders. This is a fan-made developer profile with no affiliation or endorsement. Actual project recordings retain their original colours and factual limitations.
