@@ -16,20 +16,20 @@ def motion(id,alt=None):
     lazy='' if id=='hero' else ' loading="lazy" decoding="async"'
     if id!='hero':
         return f'''<picture>
-  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png" width="700" height="{mh}">
-  <img src="{base}-still.png" width="{width}" height="{h}" alt="{alt}"{lazy}>
+  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png?v=colour3" width="700" height="{mh}">
+  <img src="{base}-still.png?v=colour3" width="{width}" height="{h}" alt="{alt}"{lazy}>
 </picture>
 
 '''
     return f'''<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png" width="700" height="{mh}">
-  <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp" width="700" height="{mh}">
-  <source media="(max-width: 600px)" srcset="{base}-mobile.gif" width="700" height="{mh}">
-  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-still.png">
-  <source type="image/webp" srcset="{base}.webp">
-  <img src="{base}.gif" width="{width}" height="{h}" alt="{alt}"{lazy}>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png?v=colour3" width="700" height="{mh}">
+  <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp?v=colour3" width="700" height="{mh}">
+  <source media="(max-width: 600px)" srcset="{base}-mobile.gif?v=colour3" width="700" height="{mh}">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-still.png?v=colour3">
+  <source type="image/webp" srcset="{base}.webp?v=colour3">
+  <img src="{base}.gif?v=colour3" width="{width}" height="{h}" alt="{alt}"{lazy}>
 </picture>
-<sub><a href="{base}.mp4">Watch motion clip</a> · <a href="{base}.gif">Open GIF</a></sub>
+<sub><a href="{base}.mp4">Watch motion clip</a> · <a href="{base}.gif?v=colour3">Open GIF</a></sub>
 
 '''
 
@@ -39,10 +39,10 @@ def dragon(provider):
     base='assets/aot/live/'+provider
     return f'''<a href="{URL}#dragon" title="Open the mouse-interactive dragon dojo">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-calendar-mobile.svg">
-  <source media="(max-width: 600px)" srcset="{base}-snake-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-calendar.svg">
-  <img src="{base}-snake.svg" width="1200" alt="Real {provider} activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-calendar-mobile.svg?v=jade3">
+  <source media="(max-width: 600px)" srcset="{base}-snake-mobile.svg?v=jade3">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-calendar.svg?v=jade3">
+  <img src="{base}-snake.svg?v=jade3" width="1200" alt="Real {provider} activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
 </picture>
 </a>
 
@@ -94,7 +94,7 @@ readme+=heading('loadout')+'''The stack is carefully chosen. The version conflic
 <p align="center">
 '''
 for i,(name,logo) in enumerate([('Flutter','flutter'),('Dart','dart'),('Python','python'),('TypeScript','typescript'),('JavaScript','javascript'),('React','react'),('FastAPI','fastapi'),('Supabase','supabase'),('SQLite','sqlite')]):
-    color,fg=('FF9F1C','101827') if i%2==0 else ('101827','FFF1D6')
+    color,fg=[('3983FF','FFFFFF'),('39D99A','0B1428'),('FFAB3B','0B1428')][i%3]
     readme+=f'<img src="https://img.shields.io/badge/{name}-{color}?style=for-the-badge&amp;logo={logo}&amp;logoColor={fg}" alt="{name}">\n'
 readme+='</p>\n\n'+heading('training')+'''**Currently exploring:** CTFs, reverse engineering, web and network security, computer vision, applied AI, and AWS cloud security.
 
@@ -123,11 +123,11 @@ readme+=heading('debug')+'''> **“It works on my machine.”** Perfect. Your ma
 <details>
 <summary>Footage, dragon behaviour, and public data</summary>
 
-One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy / warm-white / orange visual system. Project descriptions and demonstration scope notes remain factual and professional.
+One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy foundation with electric-blue, emerald, and orange accents; footage retains its original full colour. Project descriptions and demonstration scope notes remain factual and professional.
 
 GitHub READMEs display the animated preview. The linked public Dev Dojo provides the mouse/touch controls, character switcher, pause, replay, manual stepping, and speed controls.
 
-The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its body as it advances. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
+The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its shaded emerald body as it advances. Detailed dragon artwork supplies the scaled head, antlers, and four compact clawed limbs. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
 
 The configured Windows PC refreshes the public GitHub and LeetCode data every six hours while its user session is available. The companion page reads those public snapshots and has a dated fallback for network failures. Current streaks use UTC days; longest streaks cover the displayed 365 days. Automatic refresh commits use a separate bot identity.
 

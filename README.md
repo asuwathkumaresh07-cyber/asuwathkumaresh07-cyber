@@ -1,12 +1,12 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/hero-mobile-still.png" width="700" height="820">
-  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/hero-mobile.webp" width="700" height="820">
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/hero-mobile.gif" width="700" height="820">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/hero-still.png">
-  <source type="image/webp" srcset="assets/dragonball/motion/hero.webp">
-  <img src="assets/dragonball/motion/hero.gif" width="1400" height="480" alt="Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One Goku and Vegeta reaction clip.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/hero-mobile-still.png?v=colour3" width="700" height="820">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/dragonball/motion/hero-mobile.webp?v=colour3" width="700" height="820">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/hero-mobile.gif?v=colour3" width="700" height="820">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragonball/motion/hero-still.png?v=colour3">
+  <source type="image/webp" srcset="assets/dragonball/motion/hero.webp?v=colour3">
+  <img src="assets/dragonball/motion/hero.gif?v=colour3" width="1400" height="480" alt="Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One Goku and Vegeta reaction clip.">
 </picture>
-<sub><a href="assets/dragonball/motion/hero.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/hero.gif">Open GIF</a></sub>
+<sub><a href="assets/dragonball/motion/hero.mp4">Watch motion clip</a> · <a href="assets/dragonball/motion/hero.gif?v=colour3">Open GIF</a></sub>
 
 <p align="center"><a href="https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site#dragon"><strong>SUMMON &amp; GUIDE THE DRAGON</strong></a> &nbsp; / &nbsp; <a href="#main-quests"><strong>PROJECTS</strong></a> &nbsp; / &nbsp; <a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE</strong></a></p>
 
@@ -16,13 +16,13 @@
 <a name="about"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/about-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/about-still.png" width="1200" height="210" alt="EARTHLING. DEVELOPER. ALLEGEDLY." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/about-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/about-still.png?v=colour3" width="1200" height="210" alt="EARTHLING. DEVELOPER. ALLEGEDLY." loading="lazy" decoding="async">
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/developer-card-mobile-still.png" width="700" height="830">
-  <img src="assets/dragonball/motion/developer-card-still.png" width="1200" height="560" alt="Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Earthling, debugging division. Approved by absolutely nobody." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/developer-card-mobile-still.png?v=colour3" width="700" height="830">
+  <img src="assets/dragonball/motion/developer-card-still.png?v=colour3" width="1200" height="560" alt="Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Earthling, debugging division. Approved by absolutely nobody." loading="lazy" decoding="async">
 </picture>
 
 I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like making complicated workflows usable.
@@ -42,8 +42,8 @@ Goku trains in a gravity chamber. I train in a repository with no README. Simila
 <a name="main-quests"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/main-quests-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/main-quests-still.png" width="1200" height="210" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/main-quests-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/main-quests-still.png?v=colour3" width="1200" height="210" alt="SELECTED PROJECTS" loading="lazy" decoding="async">
 </picture>
 
 Applications and investigation tools, with source code, demonstrations, and implementation details.
@@ -60,8 +60,8 @@ Applications and investigation tools, with source code, demonstrations, and impl
 <a name="family-guard"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/family-guard-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/family-guard-still.png" width="1200" height="210" alt="FAMILY GUARD" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/family-guard-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/family-guard-still.png?v=colour3" width="1200" height="210" alt="FAMILY GUARD" loading="lazy" decoding="async">
 </picture>
 
 <details>
@@ -97,8 +97,8 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <a name="easata"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/easata-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/easata-still.png" width="1200" height="210" alt="EASATA" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/easata-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/easata-still.png?v=colour3" width="1200" height="210" alt="EASATA" loading="lazy" decoding="async">
 </picture>
 
 <details>
@@ -134,8 +134,8 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <a name="recallmind"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/recallmind-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/recallmind-still.png" width="1200" height="210" alt="RECALLMIND" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/recallmind-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/recallmind-still.png?v=colour3" width="1200" height="210" alt="RECALLMIND" loading="lazy" decoding="async">
 </picture>
 
 <details>
@@ -163,8 +163,8 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 <a name="cybersentinel"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/cybersentinel-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/cybersentinel-still.png" width="1200" height="210" alt="CYBERSENTINEL" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/cybersentinel-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/cybersentinel-still.png?v=colour3" width="1200" height="210" alt="CYBERSENTINEL" loading="lazy" decoding="async">
 </picture>
 
 <details>
@@ -194,8 +194,8 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 <a name="daywell"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/daywell-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/daywell-still.png" width="1200" height="210" alt="DAYWELL" loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/daywell-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/daywell-still.png?v=colour3" width="1200" height="210" alt="DAYWELL" loading="lazy" decoding="async">
 </picture>
 
 <details>
@@ -223,30 +223,30 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 <a name="loadout"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/loadout-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/loadout-still.png" width="1200" height="210" alt="THE STACK HAS A FINAL FORM." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/loadout-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/loadout-still.png?v=colour3" width="1200" height="210" alt="THE STACK HAS A FINAL FORM." loading="lazy" decoding="async">
 </picture>
 
 The stack is carefully chosen. The version conflicts are apparently a surprise bonus.
 
 <p align="center">
-<img src="https://img.shields.io/badge/Flutter-FF9F1C?style=for-the-badge&amp;logo=flutter&amp;logoColor=101827" alt="Flutter">
-<img src="https://img.shields.io/badge/Dart-101827?style=for-the-badge&amp;logo=dart&amp;logoColor=FFF1D6" alt="Dart">
-<img src="https://img.shields.io/badge/Python-FF9F1C?style=for-the-badge&amp;logo=python&amp;logoColor=101827" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-101827?style=for-the-badge&amp;logo=typescript&amp;logoColor=FFF1D6" alt="TypeScript">
-<img src="https://img.shields.io/badge/JavaScript-FF9F1C?style=for-the-badge&amp;logo=javascript&amp;logoColor=101827" alt="JavaScript">
-<img src="https://img.shields.io/badge/React-101827?style=for-the-badge&amp;logo=react&amp;logoColor=FFF1D6" alt="React">
-<img src="https://img.shields.io/badge/FastAPI-FF9F1C?style=for-the-badge&amp;logo=fastapi&amp;logoColor=101827" alt="FastAPI">
-<img src="https://img.shields.io/badge/Supabase-101827?style=for-the-badge&amp;logo=supabase&amp;logoColor=FFF1D6" alt="Supabase">
-<img src="https://img.shields.io/badge/SQLite-FF9F1C?style=for-the-badge&amp;logo=sqlite&amp;logoColor=101827" alt="SQLite">
+<img src="https://img.shields.io/badge/Flutter-3983FF?style=for-the-badge&amp;logo=flutter&amp;logoColor=FFFFFF" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-39D99A?style=for-the-badge&amp;logo=dart&amp;logoColor=0B1428" alt="Dart">
+<img src="https://img.shields.io/badge/Python-FFAB3B?style=for-the-badge&amp;logo=python&amp;logoColor=0B1428" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-3983FF?style=for-the-badge&amp;logo=typescript&amp;logoColor=FFFFFF" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-39D99A?style=for-the-badge&amp;logo=javascript&amp;logoColor=0B1428" alt="JavaScript">
+<img src="https://img.shields.io/badge/React-FFAB3B?style=for-the-badge&amp;logo=react&amp;logoColor=0B1428" alt="React">
+<img src="https://img.shields.io/badge/FastAPI-3983FF?style=for-the-badge&amp;logo=fastapi&amp;logoColor=FFFFFF" alt="FastAPI">
+<img src="https://img.shields.io/badge/Supabase-39D99A?style=for-the-badge&amp;logo=supabase&amp;logoColor=0B1428" alt="Supabase">
+<img src="https://img.shields.io/badge/SQLite-FFAB3B?style=for-the-badge&amp;logo=sqlite&amp;logoColor=0B1428" alt="SQLite">
 </p>
 
 
 <a name="training"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/training-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/training-still.png" width="1200" height="210" alt="ANOTHER TRAINING ARC. STILL NO SLEEP." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/training-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/training-still.png?v=colour3" width="1200" height="210" alt="ANOTHER TRAINING ARC. STILL NO SLEEP." loading="lazy" decoding="async">
 </picture>
 
 **Currently exploring:** CTFs, reverse engineering, web and network security, computer vision, applied AI, and AWS cloud security.
@@ -257,18 +257,18 @@ The stack is carefully chosen. The version conflicts are apparently a surprise b
 <a name="github"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/github-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/github-still.png" width="1200" height="210" alt="MY COMMIT HISTORY IS MY ALIBI." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/github-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/github-still.png?v=colour3" width="1200" height="210" alt="MY COMMIT HISTORY IS MY ALIBI." loading="lazy" decoding="async">
 </picture>
 
 My commit history has gaps. I prefer to call them strategically placed training montages.
 
 <a href="https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site#dragon" title="Open the mouse-interactive dragon dojo">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/github-calendar-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/aot/live/github-snake-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/github-calendar.svg">
-  <img src="assets/aot/live/github-snake.svg" width="1200" alt="Real github activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/github-calendar-mobile.svg?v=jade3">
+  <source media="(max-width: 600px)" srcset="assets/aot/live/github-snake-mobile.svg?v=jade3">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/github-calendar.svg?v=jade3">
+  <img src="assets/aot/live/github-snake.svg?v=jade3" width="1200" alt="Real github activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
 </picture>
 </a>
 
@@ -278,18 +278,18 @@ My commit history has gaps. I prefer to call them strategically placed training 
 <a name="leetcode"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/leetcode-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/leetcode-still.png" width="1200" height="210" alt="FEED THE DRAGON. STARVE THE EXCUSES." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/leetcode-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/leetcode-still.png?v=colour3" width="1200" height="210" alt="FEED THE DRAGON. STARVE THE EXCUSES." loading="lazy" decoding="async">
 </picture>
 
 The dragon only eats active days. Finally, a creature with better boundaries than my project scope.
 
 <a href="https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site#dragon" title="Open the mouse-interactive dragon dojo">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/leetcode-calendar-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/aot/live/leetcode-snake-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/leetcode-calendar.svg">
-  <img src="assets/aot/live/leetcode-snake.svg" width="1200" alt="Real leetcode activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/leetcode-calendar-mobile.svg?v=jade3">
+  <source media="(max-width: 600px)" srcset="assets/aot/live/leetcode-snake-mobile.svg?v=jade3">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/leetcode-calendar.svg?v=jade3">
+  <img src="assets/aot/live/leetcode-snake.svg?v=jade3" width="1200" alt="Real leetcode activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
 </picture>
 </a>
 
@@ -301,8 +301,8 @@ The dragon only eats active days. Finally, a creature with better boundaries tha
 <a name="debug"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/debug-mobile-still.png" width="700" height="240">
-  <img src="assets/dragonball/motion/debug-still.png" width="1200" height="210" alt="OVER 9000. MOSTLY WARNINGS." loading="lazy" decoding="async">
+  <source media="(max-width: 600px)" srcset="assets/dragonball/motion/debug-mobile-still.png?v=colour3" width="700" height="240">
+  <img src="assets/dragonball/motion/debug-still.png?v=colour3" width="1200" height="210" alt="OVER 9000. MOSTLY WARNINGS." loading="lazy" decoding="async">
 </picture>
 
 > **“It works on my machine.”** Perfect. Your machine is now production.
@@ -316,11 +316,11 @@ The dragon only eats active days. Finally, a creature with better boundaries tha
 <details>
 <summary>Footage, dragon behaviour, and public data</summary>
 
-One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy / warm-white / orange visual system. Project descriptions and demonstration scope notes remain factual and professional.
+One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy foundation with electric-blue, emerald, and orange accents; footage retains its original full colour. Project descriptions and demonstration scope notes remain factual and professional.
 
 GitHub READMEs display the animated preview. The linked public Dev Dojo provides the mouse/touch controls, character switcher, pause, replay, manual stepping, and speed controls.
 
-The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its body as it advances. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
+The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its shaded emerald body as it advances. Detailed dragon artwork supplies the scaled head, antlers, and four compact clawed limbs. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
 
 The configured Windows PC refreshes the public GitHub and LeetCode data every six hours while its user session is available. The companion page reads those public snapshots and has a dated fallback for network failures. Current streaks use UTC days; longest streaks cover the displayed 365 days. Automatic refresh commits use a separate bot identity.
 
