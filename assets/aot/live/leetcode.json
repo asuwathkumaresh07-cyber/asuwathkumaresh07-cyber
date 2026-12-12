@@ -680,89 +680,8 @@
     "frames": [
       {
         "head": [
-          -1,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          0,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          1,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          2,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          3,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          4,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          5,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          6,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          7,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
           8,
-          3
+          4
         ],
         "length": 3.0,
         "eaten": 0,
@@ -771,20 +690,11 @@
       {
         "head": [
           9,
-          3
-        ],
-        "length": 3.0,
-        "eaten": 0,
-        "ate": null
-      },
-      {
-        "head": [
-          10,
-          3
+          4
         ],
         "length": 3.22,
         "eaten": 1,
-        "ate": "2026-02-18"
+        "ate": "2026-02-12"
       },
       {
         "head": [
@@ -797,17 +707,53 @@
       },
       {
         "head": [
-          9,
+          10,
+          3
+        ],
+        "length": 3.66,
+        "eaten": 3,
+        "ate": "2026-02-18"
+      },
+      {
+        "head": [
+          11,
+          3
+        ],
+        "length": 3.66,
+        "eaten": 3,
+        "ate": null
+      },
+      {
+        "head": [
+          11,
           4
         ],
         "length": 3.66,
         "eaten": 3,
-        "ate": "2026-02-12"
+        "ate": null
       },
       {
         "head": [
-          9,
+          11,
           5
+        ],
+        "length": 3.66,
+        "eaten": 3,
+        "ate": null
+      },
+      {
+        "head": [
+          11,
+          6
+        ],
+        "length": 3.66,
+        "eaten": 3,
+        "ate": null
+      },
+      {
+        "head": [
+          10,
+          6
         ],
         "length": 3.66,
         "eaten": 3,
@@ -824,8 +770,17 @@
       },
       {
         "head": [
+          9,
+          7
+        ],
+        "length": 3.88,
+        "eaten": 4,
+        "ate": null
+      },
+      {
+        "head": [
           10,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -834,7 +789,7 @@
       {
         "head": [
           11,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -843,7 +798,7 @@
       {
         "head": [
           12,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -852,7 +807,7 @@
       {
         "head": [
           13,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -861,7 +816,7 @@
       {
         "head": [
           14,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -870,7 +825,7 @@
       {
         "head": [
           15,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -879,7 +834,7 @@
       {
         "head": [
           16,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -888,7 +843,7 @@
       {
         "head": [
           17,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -897,7 +852,7 @@
       {
         "head": [
           18,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -906,7 +861,7 @@
       {
         "head": [
           19,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -915,7 +870,7 @@
       {
         "head": [
           20,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -924,7 +879,7 @@
       {
         "head": [
           21,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -933,7 +888,7 @@
       {
         "head": [
           22,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -942,7 +897,7 @@
       {
         "head": [
           23,
-          6
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -951,7 +906,16 @@
       {
         "head": [
           24,
-          6
+          7
+        ],
+        "length": 3.88,
+        "eaten": 4,
+        "ate": null
+      },
+      {
+        "head": [
+          25,
+          7
         ],
         "length": 3.88,
         "eaten": 4,
@@ -2226,6 +2190,10 @@
         "eaten": 95,
         "ate": "2026-11-25"
       }
+    ],
+    "spawn": [
+      8,
+      4
     ],
     "growth_per_food": 0.22,
     "strategy": "nearest reachable active day using breadth-first search; avoid current body"

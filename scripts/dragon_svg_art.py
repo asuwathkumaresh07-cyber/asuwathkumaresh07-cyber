@@ -11,14 +11,15 @@ def sprite(kind):
     return 'data:image/png;base64,'+base64.b64encode(path.read_bytes()).decode('ascii')
 
 
-def render_dragon(frames,ox,oy,pitch,size,duration,wave_point):
-    heads=[f['head'] for f in frames];n=len(frames)
-    times=';'.join(f'{i/(n-1):.6f}' for i in range(n))
+def render_dragon(frames,ox,oy,pitch,size,duration,wave_point,key_times=None):
+    heads=[f['head'] for f in frames if not f.get('hold')];n=len(frames)
+    times=key_times or ';'.join(f'{i/(n-1):.6f}' for i in range(n))
     def animation(attribute,values,mode='linear'):
         return f'<animate attributeName="{attribute}" values="{";".join(values)}" keyTimes="{times}" dur="{duration}s" calcMode="{mode}" repeatCount="indefinite"/>'
     def transform(kind,values):
         return f'<animateTransform attributeName="transform" type="{kind}" values="{";".join(values)}" keyTimes="{times}" dur="{duration}s" repeatCount="indefinite"/>'
     def pose(i,lag):
+        i=frames[i].get('travel',i)
         x,y=wave_point(heads,i,lag)
         a=wave_point(heads,i,max(0,lag-.08));b=wave_point(heads,i,lag+.08)
         dx,dy=a[0]-b[0],a[1]-b[1];m=math.hypot(dx,dy) or 1

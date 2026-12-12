@@ -33,6 +33,14 @@ class DragonPathTests(unittest.TestCase):
             data=json.loads(file.read_text(encoding='utf-8'))
             self.validate(plan_dragon(data['submissions'],date.fromisoformat(data['date'])))
 
+    def test_first_meal_is_immediate_without_food_under_starting_body(self):
+        today=date(2026,12,12)
+        plan=plan_dragon({str(today-timedelta(days=i)):1 for i in [0,3,12]},today)
+        food_positions={(f['x'],f['y']) for f in plan['foods']}
+        self.assertTrue(plan['frames'][1]['ate'])
+        self.assertTrue(all(tuple(p) not in food_positions for p in plan['frames'][0]['body']))
+        self.validate(plan)
+
     def test_random_clusters_and_empty_calendar(self):
         today=date(2026,12,11);rng=random.Random(77)
         for total in [0,1,15,60,120,250]:

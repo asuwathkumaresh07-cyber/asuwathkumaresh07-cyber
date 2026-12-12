@@ -33,6 +33,9 @@ class LiveStatsTests(unittest.TestCase):
                 self.assertIsNotNone(root.find('.//s:radialGradient',ns))
                 for animation in root.findall('.//s:animateTransform',ns):
                     self.assertEqual(len(animation.attrib['values'].split(';')),len(animation.attrib['keyTimes'].split(';')))
+                    self.assertEqual(animation.attrib['values'].split(';')[-1],animation.attrib['values'].split(';')[-2])
+                    hold=(1-float(animation.attrib['keyTimes'].split(';')[-2]))*float(animation.attrib['dur'][:-1])
+                    self.assertAlmostEqual(hold,3.2,places=4)
                 still=ET.fromstring(render_activity('user',counts,day,stats(counts,day),False,mobile=mobile,provider=provider))
                 self.assertFalse(still.findall('.//s:animateTransform',ns))
 

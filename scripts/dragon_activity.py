@@ -8,7 +8,7 @@ INK,PAPER,KI='#0B1428','#F5F8FF','#FFAB3B'
 
 def route_point(heads,index):
     def at(i):
-        if i<0:return (-1+i,3)
+        if i<0:return (heads[0][0]+i,heads[0][1])
         if i<len(heads):return heads[i]
         end=heads[-1];before=heads[-2] if len(heads)>1 else (end[0]-1,end[1])
         return tuple(end[a]+(end[a]-before[a])*(i-len(heads)+1) for a in (0,1))
@@ -38,9 +38,10 @@ def wave_angles(heads,n,lag):
 
 def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,mobile=False,provider='LEETCODE'):
     plan=plan_dragon(counts,today);frames=plan['frames']
-    if len(frames)==1:frames=frames*2
-    n=len(frames);times=';'.join(f'{i/(n-1):.6f}' for i in range(n));duration=max(18,min(65,n*.13))
-    heads=[f['head'] for f in frames]
+    movement=min(55,(len(frames)-1)*.14);duration=movement+3.2
+    timing=[(i/(len(frames)-1)*movement/duration) if len(frames)>1 else 0 for i in range(len(frames))]+[1]
+    frames=frames+[{**frames[-1],'ate':None,'hold':True,'travel':len(frames)-1}]
+    times=';'.join(f'{t:.6f}' for t in timing)
     w,h=(700,500) if mobile else (1200,450)
     ox,oy,pitch,size=(40,320,12,9) if mobile else (64,230,21,16)
     current,longest,active,total=metrics
@@ -58,7 +59,7 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
     s.append(f'<text x="30" y="{oy-27}" fill="{KI}" font-family="Arial,sans-serif" font-size="{14 if mobile else 16}">{note}</text>')
     for x in range(plan['columns']):
         for y in range(7):s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="{size}" height="{size}" rx="2" fill="{PAPER}" opacity=".06"/>')
-    arrival={f['ate']:i/(n-1) for i,f in enumerate(frames) if f['ate']}
+    arrival={f['ate']:timing[i] for i,f in enumerate(frames) if f['ate']}
     for food in plan['foods']:
         x=ox+food['x']*pitch+size/2;y=oy+food['y']*pitch+size/2
         s.append(f'<g><title>{food["date"]}: {food["count"]}</title><circle cx="{x}" cy="{y}" r="{size*.42}" fill="{KI}"/><path d="M{x-size*.2} {y}h{size*.4}M{x} {y-size*.2}v{size*.4}" stroke="{INK}" stroke-width="1.2"/>')
@@ -68,7 +69,7 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
         s.append('</g>')
     if animated and plan['foods']:
         from dragon_svg_art import render_dragon
-        s.append(render_dragon(frames,ox,oy,pitch,size,duration,wave_point))
+        s.append(render_dragon(frames,ox,oy,pitch,size,duration,wave_point,times))
     stamp=escape(fetched_at or str(today))
     for j,line in enumerate([f'{plan["from"]} — {today} / UTC',f'LAST FETCH: {stamp}']):
         s.append(f'<text x="30" y="{h-40+j*22}" fill="{PAPER}" opacity=".55" font-family="Arial,sans-serif" font-size="13">{line}</text>')

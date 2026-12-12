@@ -1,0 +1,20 @@
+{
+  "title": "Adult Goku transforms into Super Saiyan and launches forward",
+  "page": "https://gifdb.com/gif/dragon-ball-super-broly-goku-super-saiyan-transformation-wtaomrz739nm81nb.html",
+  "media_url": "https://gifdb.com/images/high/dragon-ball-super-broly-goku-super-saiyan-transformation-wtaomrz739nm81nb.mp4",
+  "downloaded_container": "GIF (the source .mp4 endpoint returns GIF bytes)",
+  "source_width": 889,
+  "source_height": 500,
+  "source_duration_seconds": 3.65,
+  "source_fps": 20,
+  "source_frames": 73,
+  "source_sha256": "94f833ab670f960e9d24c899ee88a38848b7baccdb9547d93b9599a3b88853ce",
+  "output_mp4": "assets/dragonball/goku/goku.mp4",
+  "output_mp4_width": 890,
+  "output_mp4_height": 500,
+  "output_container": "H.264 MP4, yuv420p, padded one column for codec compatibility; no source upscaling",
+  "poster": "assets/dragonball/goku/goku-still.png",
+  "poster_time_seconds": 1.85,
+  "hero_animation_duration_seconds": 3.65,
+  "source_note": "New adult Goku solo action/transformation footage; original colours and source watermark retained. Source is native 889x500, not 1080p. Hero display panel is smaller than source."
+}

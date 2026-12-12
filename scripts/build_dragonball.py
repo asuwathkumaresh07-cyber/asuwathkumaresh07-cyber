@@ -16,20 +16,20 @@ def motion(id,alt=None):
     lazy='' if id=='hero' else ' loading="lazy" decoding="async"'
     if id!='hero':
         return f'''<picture>
-  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png?v=colour3" width="700" height="{mh}">
-  <img src="{base}-still.png?v=colour3" width="{width}" height="{h}" alt="{alt}"{lazy}>
+  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png?v=goku4" width="700" height="{mh}">
+  <img src="{base}-still.png?v=goku4" width="{width}" height="{h}" alt="{alt}"{lazy}>
 </picture>
 
 '''
     return f'''<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png?v=colour3" width="700" height="{mh}">
-  <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp?v=colour3" width="700" height="{mh}">
-  <source media="(max-width: 600px)" srcset="{base}-mobile.gif?v=colour3" width="700" height="{mh}">
-  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-still.png?v=colour3">
-  <source type="image/webp" srcset="{base}.webp?v=colour3">
-  <img src="{base}.gif?v=colour3" width="{width}" height="{h}" alt="{alt}"{lazy}>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png?v=goku4" width="700" height="{mh}">
+  <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp?v=goku4" width="700" height="{mh}">
+  <source media="(max-width: 600px)" srcset="{base}-mobile.gif?v=goku4" width="700" height="{mh}">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-still.png?v=goku4">
+  <source type="image/webp" srcset="{base}.webp?v=goku4">
+  <img src="{base}.gif?v=goku4" width="{width}" height="{h}" alt="{alt}"{lazy}>
 </picture>
-<sub><a href="{base}.mp4">Watch motion clip</a> · <a href="{base}.gif?v=colour3">Open GIF</a></sub>
+<sub><a href="{base}.mp4">Watch motion clip</a> · <a href="{base}.gif?v=goku4">Open GIF</a></sub>
 
 '''
 
@@ -39,21 +39,33 @@ def dragon(provider):
     base='assets/aot/live/'+provider
     return f'''<a href="{URL}#dragon" title="Open the mouse-interactive dragon dojo">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-calendar-mobile.svg?v=jade3">
-  <source media="(max-width: 600px)" srcset="{base}-snake-mobile.svg?v=jade3">
-  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-calendar.svg?v=jade3">
-  <img src="{base}-snake.svg?v=jade3" width="1200" alt="Real {provider} activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-calendar-mobile.svg?v=focus4">
+  <source media="(max-width: 600px)" srcset="{base}-snake-mobile.svg?v=focus4">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-calendar.svg?v=focus4">
+  <img src="{base}-snake.svg?v=focus4" width="1200" alt="Real {provider} activity and streaks. A horned dragon follows active days, eats them, and grows; empty dates are only transit.">
 </picture>
 </a>
 
 '''
 
-readme=motion('hero','Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One Goku and Vegeta reaction clip.')
+readme=motion('hero','Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One full-colour Goku transformation loop.')
 readme+=f'''<p align="center"><a href="{URL}#dragon"><strong>SUMMON &amp; GUIDE THE DRAGON</strong></a> &nbsp; / &nbsp; <a href="#main-quests"><strong>PROJECTS</strong></a> &nbsp; / &nbsp; <a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE</strong></a></p>
 
 <p align="center"><strong>Mouse guidance. Growing dragon. Real coding activity.</strong><br><a href="{URL}">Enter the interactive Dev Dojo</a> — move the pointer near an active orb, guide the dragon, switch the cast, or replay the training arc.</p>
 
 '''
+readme+=heading('github')+'''My commit history has gaps. I prefer to call them strategically placed training montages.
+
+'''+dragon('github')+'''<sub>Public GitHub activity. Current streak allows today to remain incomplete; longest streak covers the displayed 365 days.</sub>
+
+'''+heading('leetcode')+'''The dragon only eats active days. Finally, a creature with better boundaries than my project scope.
+
+'''+dragon('leetcode')+f'''<p align="center"><a href="{URL}#dragon"><strong>PLAY WITH THE DRAGON — MOUSE &amp; TOUCH CONTROLS</strong></a></p>
+
+<sub>Food is real active-day data. The dragon grows after every meal, takes short safe routes to food, and avoids its body. Empty cells are roads, not food. LeetCode counts are submissions, including repeat attempts. Fetch timestamps are shown on the cards.</sub>
+
+'''
+
 readme+=heading('about')
 readme+=motion('developer-card','Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Earthling, debugging division. Approved by absolutely nobody.')
 readme+='''I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like making complicated workflows usable.
@@ -101,17 +113,6 @@ readme+='</p>\n\n'+heading('training')+'''**Currently exploring:** CTFs, reverse
 **Current arc:** learning. **Filler arc:** configuring the tooling I installed to help me learn.
 
 '''
-readme+=heading('github')+'''My commit history has gaps. I prefer to call them strategically placed training montages.
-
-'''+dragon('github')+'''<sub>Public GitHub activity. Current streak allows today to remain incomplete; longest streak covers the displayed 365 days.</sub>
-
-'''+heading('leetcode')+'''The dragon only eats active days. Finally, a creature with better boundaries than my project scope.
-
-'''+dragon('leetcode')+f'''<p align="center"><a href="{URL}#dragon"><strong>PLAY WITH THE DRAGON — MOUSE &amp; TOUCH CONTROLS</strong></a></p>
-
-<sub>Food is real active-day data. The dragon grows after every meal, takes short safe routes to food, and avoids its body. Empty cells are roads, not food. LeetCode counts are submissions, including repeat attempts. Fetch timestamps are shown on the cards.</sub>
-
-'''
 readme+=heading('debug')+'''> **“It works on my machine.”** Perfect. Your machine is now production.
 >
 > **“Just one tiny feature.”** And that's how the repository got a second season.
@@ -123,11 +124,11 @@ readme+=heading('debug')+'''> **“It works on my machine.”** Perfect. Your ma
 <details>
 <summary>Footage, dragon behaviour, and public data</summary>
 
-One reaction clip plays at the top. Section headings, the ID card, and project previews are still images; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy foundation with electric-blue, emerald, and orange accents; footage retains its original full colour. Project descriptions and demonstration scope notes remain factual and professional.
+One Goku transformation clip plays at the top. Live activity comes immediately after it. Section headings and the ID card use typography and graphics without repeated anime pictures; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy foundation with electric-blue, emerald, and orange accents; footage retains its original full colour. Project descriptions and demonstration scope notes remain factual and professional.
 
 GitHub READMEs display the animated preview. The linked public Dev Dojo provides the mouse/touch controls, character switcher, pause, replay, manual stepping, and speed controls.
 
-The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. A travelling wave flows down its shaded emerald body as it advances. Detailed dragon artwork supplies the scaled head, antlers, and four compact clawed limbs. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
+The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. The dragon starts beside its first active day, eats immediately, and follows a travelling wave down its shaded emerald body. The completed dragon holds its final pose before replaying. Detailed dragon artwork supplies the scaled head, antlers, and four compact clawed limbs. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
 
 The configured Windows PC refreshes the public GitHub and LeetCode data every six hours while its user session is available. The companion page reads those public snapshots and has a dated fallback for network failures. Current streaks use UTC days; longest streaks cover the displayed 365 days. Automatic refresh commits use a separate bot identity.
 

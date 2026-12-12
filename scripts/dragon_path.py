@@ -15,7 +15,10 @@ def plan_dragon(counts,today):
         if count>0:
             foods[(offset//7,offset%7)]={'x':offset//7,'y':offset%7,'date':str(day),'count':count}
     remaining=set(foods)
-    body=deque([(-1,3),(-2,3),(-3,3)])
+    # Begin beside the earliest active column, so the first meal is immediate.
+    first=min(foods) if foods else (0,3)
+    spawn=(first[0]-1,first[1])
+    body=deque([(spawn[0]-i,spawn[1]) for i in range(3)])
     frames=[{'head':list(body[0]),'length':3.,'eaten':0,'ate':None,'body':[list(p) for p in body]}]
     directions=[(1,0),(0,1),(-1,0),(0,-1)]
     eaten=0;last_direction=(1,0);idle=0
@@ -85,7 +88,7 @@ def plan_dragon(counts,today):
         frames.append({'head':list(nxt),'length':round(length,4),'eaten':eaten,'ate':ate,'body':[list(p) for p in body]})
         if len(frames)>10000 or idle>1200:raise ValueError('Dragon routing stalled')
     return {'columns':columns,'grid_start':str(grid_start),'from':str(start),'to':str(today),
-            'foods':list(foods.values()),'frames':frames,'growth_per_food':.22,
+            'foods':list(foods.values()),'frames':frames,'spawn':list(spawn),'growth_per_food':.22,
             'strategy':'nearest reachable active day using breadth-first search; avoid current body'}
 
 
