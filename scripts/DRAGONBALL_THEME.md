@@ -1,6 +1,8 @@
-# Dragon Ball Dev Dojo
+# Developer profile and Dragon Ball activity
 
-The profile uses five distinct Ultra Instinct GIFs in the hero, GitHub, LeetCode, training and closing sections. The hero comes from a native1920?1080 Ultra Instinct Omen aura loop and is delivered as a1280?720 web video; the other clips retain their native dimensions. Each slot has a different source hash and scene. The ID uses a static silver-haired Mastered Ultra Instinct portrait. Omen and Mastered forms are labelled accurately. Projects keep their professional descriptions and on-demand recordings. GIF/WebP fallbacks, stills, and desktop/mobile variants are included.
+The profile opens with native text and five professional project summaries. Complete project descriptions and demonstrations remain in expandable notes. Five distinct Ultra Instinct scenes appear as small GIF accents; the developer ID uses a static silver-haired Goku portrait. The public companion follows the same projects-first layout with normal system typography and restrained blue links.
+
+Build the current profile with `python scripts/build_clean_profile.py`. Rebuild its compact GIFs and static ID with `python scripts/prepare_clean_media.py`. The older `build_aot.py` and `build_dragonball.py` commands call the current builder. Current README media lives under `assets/profile`; earlier large compositions remain archived.
 
 ## Mouse interaction
 
@@ -28,7 +30,7 @@ All data is public. Current streaks use UTC days and allow today to remain incom
 
 ## Motion assets and footage
 
-`assets/dragonball/motion` retains 28 desktop/phone compositions. Five selected anime sections are animated; the portrait ID and professional project headings remain static. Earlier unused compositions are archived. The new raw Goku clip and poster are in `assets/dragonball/goku`. [Exact source and technical metadata](goku_source.json) and `prepare_goku.py` document rebuilding it. The public source is [Goku's Super Saiyan transformation/action loop](https://gifdb.com/gif/dragon-ball-super-broly-goku-super-saiyan-transformation-wtaomrz739nm81nb.html). The source watermark is retained. The delivered MP4 is genuine H.264; the upstream URL ending in `.mp4` serves GIF bytes.
+`assets/dragonball/motion` retains earlier desktop/phone compositions as an archive. The current README uses compact raw clips under `assets/profile`, with still alternatives for reduced motion. The public companion uses the corresponding MP4s at compact sizes. The new raw Goku clip and poster are in `assets/dragonball/goku`. [Exact source and technical metadata](goku_source.json) and `prepare_goku.py` document rebuilding it. The public source is [Goku's Super Saiyan transformation/action loop](https://gifdb.com/gif/dragon-ball-super-broly-goku-super-saiyan-transformation-wtaomrz739nm81nb.html). The source watermark is retained. The delivered MP4 is genuine H.264; the upstream URL ending in `.mp4` serves GIF bytes.
 
 Earlier archived footage credits:
 
@@ -44,4 +46,4 @@ Both fonts are from Google Fonts and licensed under the SIL Open Font License; l
 
 ## Ultra Instinct media and rebuilding
 
-[Per-clip source, native dimensions, form labels, hashes and credits](ultra_instinct_sources.json) documents all five current clips and the still portrait. Original source logos are retained. Decode the bundled web MP4s with `python scripts/prepare_ultra_frames.py`, serve the repository on8097, and run `node scripts/render_db_motion.cjs --ui`. Render the static ID with `--only=developer-card --preview` and `--only=developer-card-mobile --preview`. The sound engine is `companion/dragon-dev-dojo/energy-sound.js`; it uses Web Audio oscillators, filtered noise and a limiter, without external audio files.
+[Per-clip source, native dimensions, form labels, hashes and credits](ultra_instinct_sources.json) documents all five current clips and the still portrait. Original source logos are retained. Run `python scripts/prepare_clean_media.py` to build current GIFs and the simple static ID from the bundled Ultra Instinct clips. Older composited banners can still be rebuilt with the archived motion tools. The sound engine is `companion/dragon-dev-dojo/energy-sound.js`; it uses Web Audio oscillators, filtered noise and a limiter, without external audio files.

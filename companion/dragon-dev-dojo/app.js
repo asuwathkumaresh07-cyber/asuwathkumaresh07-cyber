@@ -8,9 +8,6 @@ function focusMotion(){
 }
 const footageObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.intersectionRatio>=.15)visibleVideos.add(entry.target);else visibleVideos.delete(entry.target)}heroVisible=visibleVideos.has(video);focusMotion()},{threshold:[0,.15,1]});
 videos.forEach(clip=>{footageObserver.observe(clip);clip.addEventListener('playing',focusMotion);clip.addEventListener('loadeddata',focusMotion)});document.addEventListener('visibilitychange',focusMotion);
-all('.tilt').forEach(card=>{card.addEventListener('pointermove',event=>{if(reduced||event.pointerType==='touch')return;const r=card.getBoundingClientRect(),x=(event.clientX-r.left)/r.width-.5,y=(event.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateX(${-y*5}deg) rotateY(${x*6}deg) translateY(-3px)`});card.addEventListener('pointerleave',()=>card.style.transform='')});
-document.addEventListener('pointermove',e=>{if(!reduced){const aura=$('.cursor-aura');aura.style.left=e.clientX+'px';aura.style.top=e.clientY+'px'}});
-
 const canvas=$('#dragon-canvas'),ctx=canvas.getContext('2d'),wrap=$('.stage-wrap');
 new IntersectionObserver(entries=>{stageVisible=entries[0].intersectionRatio>=.55;focusMotion()},{threshold:[0,.55,1]}).observe(wrap);
 const dragonArt={};
