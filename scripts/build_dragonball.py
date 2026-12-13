@@ -1,5 +1,4 @@
-"""Compatibility entry point for the projects-first developer profile."""
+"""Build the current Naruto profile."""
 from pathlib import Path
 import runpy
-
-runpy.run_path(str(Path(__file__).with_name("build_clean_profile.py")), run_name="__main__")
+runpy.run_path(str(Path(__file__).with_name("build_naruto_profile.py")),run_name="__main__")

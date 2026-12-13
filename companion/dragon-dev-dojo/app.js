@@ -64,4 +64,5 @@ $('#pause').addEventListener('click',()=>{paused=!paused;if(!paused&&!pending)do
 function showError(error){$('#stage-loading').textContent='Could not load the training log. Please reload.';$('#source-state').textContent='Data unavailable';console.error(error)}
 if(innerWidth<650)$('#arena-note').textContent='The arena follows the dragon as it moves. Swipe to explore the calendar, or tap near an active orb to guide it.';
 window.__dojo={state:()=>sim,provider:()=>provider,artReady:dragonArtReady,fastForward(n=1000){paused=true;guide=false;let i=0;while(pending&&i++<n)commitStep();draw(performance.now());return {eaten:sim.eaten,total:sim.initial,length:sim.length,collision:sim.collision,steps:sim.steps}},reset,loadProvider};
-loadProvider('github').catch(showError);requestAnimationFrame(tick);
+const requestedProvider=new URLSearchParams(location.search).get('provider');
+loadProvider(requestedProvider==='leetcode'?'leetcode':'github').catch(showError);requestAnimationFrame(tick);
