@@ -27,6 +27,31 @@ start=s.index('Every section heading and project heading uses')
 end=s.index('[Classic theme,',start)
 s=s[:start]+'The profile contains exactly one GIF: the Naruto reaction, shown once. All heading, hero, ID and project artwork is static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
 s=s.replace('(scripts/CLASSIC_THEME.md)','(scripts/NARUTO_LIVE.md)')
+# Replace first-frame screenshots with completed vector artwork and real phone layouts.
+def polished_picture(name,alt,width=1400):
+    base='assets/naruto/polished/'+name
+    return f'<picture>\n  <source media="(max-width:600px)" srcset="{base}-mobile.svg">\n  <img src="{base}.svg" width="{width}" alt="{alt}">\n</picture>'
+s=re.sub(r'<picture>.*?</picture>',lambda m:polished_picture('hero','Asuwath Kumaresh: software, security and applied AI. Static Naruto, Sasuke and Kakashi fan artwork.'),s,count=1,flags=re.S)
+def polished_heading(m):
+    block=m.group(0)
+    found=re.search(r'assets/classic/headings/([a-z-]+)\.png',block)
+    if not found:return block
+    alt=re.search(r'alt="([^"]+)"',block).group(1)
+    return polished_picture('heading-'+found.group(1),alt)
+s=re.sub(r'<picture>.*?</picture>',polished_heading,s,flags=re.S)
+s=re.sub(r'<p align="center"><img src="assets/naruto/shinobi-id.svg".*?</p>', '<p align="center"><a href="assets/naruto/polished/shinobi-id.svg">'+polished_picture('shinobi-id','Asuwath Kumaresh: Hidden Leaf developer ID, LeetCode Whatever077, static Naruto fan portrait.',1200)+'</a></p>',s,flags=re.S)
+projects=[('family-guard','childguard-ak-',None),('easata','EASATA','https://easata.onrender.com/'),('recallmind','recallmind','https://asuwathkumaresh07-cyber.github.io/recallmind/'),('cybersentinel','CyberSentinel',None),('daywell','FocusFlow',None)]
+for name,repo,demo in projects:
+    marker=f'<a name="{name}"></a>'
+    before,tail=s.split(marker,1)
+    block,after=tail.split('<a name=',1)
+    first_bullet=block.index('\n- **')
+    intro,details=block[:first_bullet].rstrip(),block[first_bullet:].strip()
+    links=f'[View source](https://github.com/asuwathkumaresh07-cyber/{repo})'
+    if demo:links+=f' / [Open live demo]({demo})'
+    revised=intro+'\n\n'+links+'\n\n<details>\n<summary>Features, technology and project preview</summary>\n\n'+details+'\n\n</details>\n\n'
+    s=before+marker+revised+'<a name='+after
+s=s.replace('Because trust me, I code apparently', 'Because "trust me, I code" apparently')
 # Links to recordings remain on demand; only one GIF is embedded.
 assert len(re.findall(r'<img\b[^>]*src="[^"]+\.gif"',s))==1
 assert not re.search(r'<img\b[^>]*src="[^"]+\.webp"',s)

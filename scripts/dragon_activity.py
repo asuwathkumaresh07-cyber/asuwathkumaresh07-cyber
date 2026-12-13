@@ -1,9 +1,9 @@
-"""Dragon Ball inspired cards: targeted food, real growth, no sweeping route."""
+"""Shinobi mission cards with public activity, targeted food and real growth."""
 from html import escape
 import math
 from dragon_path import plan_dragon
 
-INK,PAPER,KI='#0B1428','#F5F8FF','#FFAB3B'
+INK,PAPER,KI='#14151A','#F4E2B4','#FF8A1F'
 
 
 def route_point(heads,index):
@@ -45,20 +45,36 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
     w,h=(700,500) if mobile else (1200,450)
     ox,oy,pitch,size=(40,320,12,9) if mobile else (64,230,21,16)
     current,longest,active,total=metrics
+    source=provider.upper()
+    def text(x,y,content,size=16,fill=PAPER,weight=400,extra=''):
+        return f'<text x="{x}" y="{y}" fill="{fill}" font-family="Arial,sans-serif" font-size="{size}" font-weight="{weight}" {extra}>{escape(str(content))}</text>'
+    grid_width=(plan['columns']-1)*pitch+size
     s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
-       f'<title id="title">{provider} training log — growing food-seeking dragon</title>',
-       f'<desc id="desc">{escape(username)}. Current streak {current}; longest {longest} in 365 days. The dragon follows shortest reachable paths to active days, avoids its body, and grows by 0.22 tiles for every day eaten. It does not eat empty dates.</desc>',
-       '<defs><radialGradient id="scales" cx=".32" cy=".2" r=".9"><stop stop-color="#FFF1D6"/><stop offset=".28" stop-color="#FF9F1C"/><stop offset="1" stop-color="#101827"/></radialGradient><linearGradient id="face" x2="0" y2="1"><stop stop-color="#FFF1D6"/><stop offset=".5" stop-color="#FF9F1C"/><stop offset="1" stop-color="#8B5A1A"/></linearGradient></defs>',
-       f'<rect width="{w}" height="{h}" rx="16" fill="{INK}"/><rect x="0" y="0" width="{w}" height="4" fill="{KI}"/>',
-       f'<text x="30" y="39" fill="{KI}" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">{provider} / DRAGON TRAINING LOG</text>',
-       f'<text x="30" y="79" fill="{PAPER}" font-family="Arial,sans-serif" font-size="{26 if mobile else 30}" font-weight="700">{escape(username)}</text>']
-    for i,(value,label) in enumerate([(current,'CURRENT STREAK'),(longest,'LONGEST / 365D'),(active,'ACTIVE DAYS'),(total,'SUBMISSIONS' if provider=='LEETCODE' else 'CONTRIBUTIONS')]):
-        x=30+(i%2)*340 if mobile else 30+i*288;y=132+(i//2)*82 if mobile else 140
-        s += [f'<text x="{x}" y="{y}" fill="{PAPER}" font-family="Arial,sans-serif" font-size="38" font-weight="700">{value}</text>',f'<text x="{x}" y="{y+25}" fill="{PAPER}" opacity=".65" font-family="Arial,sans-serif" font-size="14">{label}</text>']
-    note=f'{len(plan["foods"])} active days to eat · grows {3:.1f} → {frames[-1]["length"]:.1f} tiles'
-    s.append(f'<text x="30" y="{oy-27}" fill="{KI}" font-family="Arial,sans-serif" font-size="{14 if mobile else 16}">{note}</text>')
+       f'<title id="title">{source} shinobi mission log - growing activity summon</title>',
+       f'<desc id="desc">{escape(username)}. Current streak {current} days; longest {longest} in 365 days. {active} active days and {total} {"submissions" if source=="LEETCODE" else "contributions"}. The dragon follows shortest reachable paths to active days, avoids its body, and grows by 0.22 tiles for every day eaten. It does not eat empty dates.</desc>',
+       f'<defs><radialGradient id="scales" cx=".8" cy="0" r="1"><stop stop-color="{KI}" stop-opacity=".1"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient><linearGradient id="mission-accent"><stop stop-color="{KI}"/><stop offset="1" stop-color="{KI}" stop-opacity=".1"/></linearGradient></defs>',
+       f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="20" fill="{INK}" stroke="{PAPER}" stroke-opacity=".2" stroke-width="2"/>',
+       f'<rect x="2" y="2" width="{w-4}" height="{h-4}" rx="19" fill="url(#scales)"/>',
+       f'<path d="M25 1H{w-25}" stroke="url(#mission-accent)" stroke-width="3"/>',
+       f'<g transform="translate(33 21)" fill="none" stroke="{KI}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18C1 18 0 7 7 4C14 1 20 7 17 12C15 16 9 15 8 12C7 9 10 7 12 9"/><path d="M17 5L24 1M5 19L0 23H11M20 8L23 14"/></g>',
+       text(70,39,f'{source} / SHINOBI MISSION LOG',14,KI,700,'letter-spacing="1.8"'),
+       text(32,79,username,26 if mobile else 30,PAPER,700,'letter-spacing="-.5"'),
+       f'<rect x="{w-142}" y="23" width="110" height="26" rx="13" fill="{PAPER}" fill-opacity=".06" stroke="{PAPER}" stroke-opacity=".2"/>',
+       text(w-87,41,'365 DAYS / UTC',12,PAPER,400,'text-anchor="middle" letter-spacing=".5"')]
+    for i,(value,label) in enumerate([(current,'CURRENT STREAK'),(longest,'LONGEST / 365 DAYS'),(active,'ACTIVE DAYS'),(total,'SUBMISSIONS' if source=='LEETCODE' else 'CONTRIBUTIONS')]):
+        x=30+(i%2)*326 if mobile else 32+i*286
+        y=100+(i//2)*88 if mobile else 102
+        tile_width=314 if mobile else 272
+        s += [f'<rect x="{x}" y="{y}" width="{tile_width}" height="78" rx="9" fill="{KI if i==0 else PAPER}" fill-opacity="{.09 if i==0 else .035}" stroke="{KI if i==0 else PAPER}" stroke-opacity="{.5 if i==0 else .12}"/>',
+              text(x+18,y+42,f'{value:,}',39,KI if i==0 else PAPER,700,'letter-spacing="-1.2"'),
+              text(x+18,y+64,label,16 if mobile else 14,PAPER,400,'letter-spacing="1"')]
+    note=f'{len(plan["foods"])} active days / summon grows {3:.1f} to {frames[-1]["length"]:.1f} tiles'
+    s.append(text(32,oy-27,note,15,KI,400))
+    if not mobile:
+        s.append(text(w-32,oy-27,'ONLY ACTIVE DAYS BECOME FOOD',12,PAPER,400,'text-anchor="end" opacity=".65" letter-spacing="1"'))
+    s.append(f'<rect x="{ox-14}" y="{oy-13}" width="{grid_width+28}" height="{6*pitch+size+26}" rx="9" fill="{PAPER}" fill-opacity=".025" stroke="{PAPER}" stroke-opacity=".12"/>')
     for x in range(plan['columns']):
-        for y in range(7):s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="{size}" height="{size}" rx="2" fill="{PAPER}" opacity=".06"/>')
+        for y in range(7):s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="{size}" height="{size}" rx="2" fill="{PAPER}" opacity=".085"/>')
     arrival={f['ate']:timing[i] for i,f in enumerate(frames) if f['ate']}
     for food in plan['foods']:
         x=ox+food['x']*pitch+size/2;y=oy+food['y']*pitch+size/2
@@ -70,7 +86,10 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
     if animated and plan['foods']:
         from dragon_svg_art import render_dragon
         s.append(render_dragon(frames,ox,oy,pitch,size,duration,wave_point,times))
-    stamp=escape(fetched_at or str(today))
-    for j,line in enumerate([f'{plan["from"]} — {today} / UTC',f'LAST FETCH: {stamp}']):
-        s.append(f'<text x="30" y="{h-40+j*22}" fill="{PAPER}" opacity=".55" font-family="Arial,sans-serif" font-size="13">{line}</text>')
+    stamp=fetched_at or str(today)
+    s.append(f'<path d="M32 {h-60}H{w-32}" stroke="{PAPER}" stroke-opacity=".13"/>')
+    s.append(text(32,h-36,f'{plan["from"]} to {today} / UTC',13,PAPER,400,'opacity=".7"'))
+    s.append(text(32,h-15,f'FETCHED {stamp}',12,PAPER,400,'opacity=".65"'))
+    if not mobile:
+        s.append(text(w-32,h-20,'REAL DAYS. REAL GROWTH.',13,KI,700,'text-anchor="end" letter-spacing="1.4"'))
     s.append('</svg>');return ''.join(s)

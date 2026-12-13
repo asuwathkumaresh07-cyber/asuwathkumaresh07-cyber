@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "kind": "AI-generated Naruto fan illustration",
+  "source": "cover-art.png",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "prompt": "Use case: stylized-concept. Create a single static wide illustration for a Naruto fan developer portfolio. Naruto Uzumaki, Sasuke Uchiha, and Kakashi Hatake stand together as friends on the right half of the frame, with natural relaxed expressions and their familiar anime clothing. Show their heads and shoulders clearly. Polished anime illustration, crisp confident linework, soft warm orange sunset lighting, dark charcoal background and light parchment accents. Keep the entire left half simple and empty dark charcoal to support website text added later. A few subtle leaves in the background. The scene is calm, friendly and nonviolent. Horizontal 16:9 composition. No written text, no logos, no watermark."
+}

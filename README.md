@@ -1,6 +1,7 @@
 <!-- Classic Naruto identity: orange #FF8A1F / ink #14151A / parchment #F4E2B4. Character-background GIFs with static alternatives. -->
 <picture>
-  <img src="assets/classic/hero.png" width="1200" alt="Whatever07 — Asuwath Kumaresh. Classic Naruto and Sasuke on an ink-black background, with orange ninja lettering and a parchment debugging scroll. Believe it. The build failed again.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/hero-mobile.svg">
+  <img src="assets/naruto/polished/hero.svg" width="1400" alt="Asuwath Kumaresh: software, security and applied AI. Static Naruto, Sasuke and Kakashi fan artwork.">
 </picture>
 
 <p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>My ninja way is shipping useful things. My compiler has filed a restraining order.</em></p>
@@ -15,7 +16,8 @@
 <a name="about"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/about.png" width="1200" alt="HIDDEN LEAF DEVELOPER FILE — Rank: Genin. Confidence: Hokage. Build status: do not ask.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-about-mobile.svg">
+  <img src="assets/naruto/polished/heading-about.svg" width="1400" alt="HIDDEN LEAF DEVELOPER FILE — Rank: Genin. Confidence: Hokage. Build status: do not ask.">
 </picture>
 </h2>
 
@@ -25,25 +27,35 @@ Outside that sentence, my development process involves ambitious ideas, an unrea
 
 > **Talk-no-jutsu does not work on TypeScript. Apparently it wants actual types. Unreasonable.**
 
-<p align="center"><img src="assets/naruto/shinobi-id.svg" width="1000" alt="Asuwath Kumaresh Hidden Leaf developer ID, LeetCode Whatever077, with a still Naruto portrait"></p>
+<p align="center"><a href="assets/naruto/polished/shinobi-id.svg"><picture>
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/shinobi-id-mobile.svg">
+  <img src="assets/naruto/polished/shinobi-id.svg" width="1200" alt="Asuwath Kumaresh: Hidden Leaf developer ID, LeetCode Whatever077, static Naruto fan portrait.">
+</picture></a></p>
 
 <a name="main-quests"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/main-quests.png" width="1200" alt="MISSION SCROLLS: ACTUAL PROJECTS — Less filler than the anime. Slightly more npm install.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-main-quests-mobile.svg">
+  <img src="assets/naruto/polished/heading-main-quests.svg" width="1400" alt="MISSION SCROLLS: ACTUAL PROJECTS — Less filler than the anime. Slightly more npm install.">
 </picture>
 </h2>
 
 <a name="family-guard"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/family-guard.png" width="1200" alt="FAMILY GUARD — Connected family digital wellbeing and child-specific device controls.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-family-guard-mobile.svg">
+  <img src="assets/naruto/polished/heading-family-guard.svg" width="1400" alt="FAMILY GUARD — Connected family digital wellbeing and child-specific device controls.">
 </picture>
 </h3>
 
 **A connected platform for family digital wellbeing.**
 
 Family Guard pairs a parent dashboard with an Android child application to help families manage device use through child-specific controls, clear activity views, and positive daily routines. The parent experience brings monitoring and configuration together; the child experience combines protection features with tasks, rewards, learning activities, and animated companions.
+
+[View source](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)
+
+<details>
+<summary>Features, technology and project preview</summary>
 
 - **Family controls:** website and content-category filtering, app blocking, daily limits, and location/geofence views for the selected child.
 - **Child engagement:** task deadlines, parent-approved time rewards, focus activities, optional shared check-ins, and selectable animated companions.
@@ -60,16 +72,24 @@ Family Guard pairs a parent dashboard with an Android child application to help 
 <p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>VIEW SOURCE ↗</strong></a> &nbsp; · &nbsp; <a href="assets/family-guard-ui-demo.gif">Open full UI walkthrough ↗</a></p>
 <sub>The recording uses real Flutter widgets with sample data. Android device services and cloud synchronization are outside this UI recording.</sub>
 
+</details>
+
 <a name="easata"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/easata.png" width="1200" alt="EASATA — Explainable transaction-risk analysis and customer-response workflows.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-easata-mobile.svg">
+  <img src="assets/naruto/polished/heading-easata.svg" width="1400" alt="EASATA — Explainable transaction-risk analysis and customer-response workflows.">
 </picture>
 </h3>
 
 **From a transaction-risk signal to an explainable review and response.**
 
 EASATA is a transaction-risk demonstration that connects suspicious-payment analysis, supporting explanations, analyst review, and customer verification in one workflow. It explores how a risk system can help a reviewer understand an alert and follow the next steps, rather than presenting an isolated score.
+
+[View source](https://github.com/asuwathkumaresh07-cyber/EASATA) / [Open live demo](https://easata.onrender.com/)
+
+<details>
+<summary>Features, technology and project preview</summary>
 
 - **Risk and explanation:** point-in-time customer features, CatBoost scoring, verified reason templates, and SHAP-based analyst explanations; anomaly signals are presented separately.
 - **Review and response:** payment scenarios, alert investigation, customer verification, simulated account actions, case management, and an audit trail.
@@ -86,10 +106,13 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 <p><a href="https://easata.onrender.com/"><strong>OPEN LIVE DEMO ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/EASATA">View source ↗</a></p>
 <sub>The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub>
 
+</details>
+
 <a name="sidequests"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/sidequests.png" width="1200" alt="SIDE QUESTS. THE FILLER ARC. — One weekend project became a whole season. Nobody approved the budget.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-sidequests-mobile.svg">
+  <img src="assets/naruto/polished/heading-sidequests.svg" width="1400" alt="SIDE QUESTS. THE FILLER ARC. — One weekend project became a whole season. Nobody approved the budget.">
 </picture>
 </h2>
 
@@ -98,13 +121,19 @@ The original plan was to finish one project. The original plan is no longer avai
 <a name="recallmind"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/recallmind.png" width="1200" alt="RECALLMIND — Source-linked study planning, quizzes, flashcards, and spaced repetition.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-recallmind-mobile.svg">
+  <img src="assets/naruto/polished/heading-recallmind.svg" width="1400" alt="RECALLMIND — Source-linked study planning, quizzes, flashcards, and spaced repetition.">
 </picture>
 </h3>
 
 **A study workflow built around the learner's own material.**
 
 RecallMind turns imported notes into study plans, quizzes, flashcards, summaries, and additional study aids. Learners can move from source material to structured practice, inspect supporting passages, and track progress through a locally stored study library.
+
+[View source](https://github.com/asuwathkumaresh07-cyber/recallmind) / [Open live demo](https://asuwathkumaresh07-cyber.github.io/recallmind/)
+
+<details>
+<summary>Features, technology and project preview</summary>
 
 - **Import and organize:** paste notes or import TXT, Markdown, and text from Word documents.
 - **Practice and verify:** source-linked questions and answers, quiz history, spaced-repetition cards, and study-plan completion.
@@ -116,16 +145,24 @@ RecallMind turns imported notes into study plans, quizzes, flashcards, summaries
 
 [**Open live app ↗**](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [View source ↗](https://github.com/asuwathkumaresh07-cyber/recallmind)
 
+</details>
+
 <a name="cybersentinel"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/cybersentinel.png" width="1200" alt="CYBERSENTINEL — Brand-impersonation discovery, phishing investigation, and evidence reporting.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-cybersentinel-mobile.svg">
+  <img src="assets/naruto/polished/heading-cybersentinel.svg" width="1400" alt="CYBERSENTINEL — Brand-impersonation discovery, phishing investigation, and evidence reporting.">
 </picture>
 </h3>
 
 **An evidence-focused workspace for brand impersonation and phishing investigations.**
 
 CyberSentinel helps an analyst move from lookalike-domain discovery to investigation, risk assessment, and a reviewable response. It keeps supporting observations alongside findings so the reviewer can understand both the signals that were collected and the evidence that is still missing.
+
+[View source](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
+
+<details>
+<summary>Features, technology and project preview</summary>
 
 - **Discover:** certificate signals, historical certificate-transparency records, and generated domain variants.
 - **Investigate:** DNS, HTTP, TLS, WHOIS/RDAP, page screenshots, credential-form signals, and perceptual image similarity.
@@ -139,16 +176,24 @@ CyberSentinel helps an analyst move from lookalike-domain discovery to investiga
 
 [**Explore the investigation workflow ↗**](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
 
+</details>
+
 <a name="daywell"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/daywell.png" width="1200" alt="DAYWELL — Personal planning and focus sessions with private, on-device AI assistance.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-daywell-mobile.svg">
+  <img src="assets/naruto/polished/heading-daywell.svg" width="1400" alt="DAYWELL — Personal planning and focus sessions with private, on-device AI assistance.">
 </picture>
 </h3>
 
 **Personal planning and focus support with optional on-device AI.**
 
 Daywell brings tasks, focus sessions, progress tracking, and an animated companion into a Flutter application. An optional downloaded language model generates short task steps locally, allowing the planning flow to run without a cloud API request after the model is installed.
+
+[View source](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
+
+<details>
+<summary>Features, technology and project preview</summary>
 
 - **Plan and execute:** editable tasks and subtasks, categories, search, focus timers, and short or long breaks.
 - **Keep progress visible:** persistent streaks, once-only task rewards, milestone badges, and bonus-break redemptions.
@@ -160,10 +205,13 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 
 [**View Daywell source ↗**](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
 
+</details>
+
 <a name="loadout"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/loadout.png" width="1200" alt="THE FORBIDDEN JUTSU LOADOUT — Ninjutsu. Genjutsu. npm install. One of these is still terrifying.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-loadout-mobile.svg">
+  <img src="assets/naruto/polished/heading-loadout.svg" width="1400" alt="THE FORBIDDEN JUTSU LOADOUT — Ninjutsu. Genjutsu. npm install. One of these is still terrifying.">
 </picture>
 </h2>
 
@@ -184,7 +232,8 @@ Every tool below has helped me build something. Some have also helped me develop
 <a name="training"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/training.png" width="1200" alt="TRAINING ARC: READ THE SCROLL. — Kakashi said read the docs. I chose character development instead.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-training-mobile.svg">
+  <img src="assets/naruto/polished/heading-training.svg" width="1400" alt="TRAINING ARC: READ THE SCROLL. — Kakashi said read the docs. I chose character development instead.">
 </picture>
 </h2>
 
@@ -197,7 +246,8 @@ Also practicing the forbidden technique of reading the error message **before** 
 <a name="debug"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/debug.png" width="1200" alt="TALK-NO-JUTSU VS THE COMPILER — I gave a heartfelt speech. It returned 47 type errors.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-debug-mobile.svg">
+  <img src="assets/naruto/polished/heading-debug.svg" width="1400" alt="TALK-NO-JUTSU VS THE COMPILER — I gave a heartfelt speech. It returned 47 type errors.">
 </picture>
 </h2>
 
@@ -221,11 +271,12 @@ Also practicing the forbidden technique of reading the error message **before** 
 <a name="activity"></a>
 <h2>
 <picture>
-  <img src="assets/classic/headings/activity.png" width="1200" alt="THE VILLAGE DEMANDS RECEIPTS — My contribution graph has more continuity than my sleep schedule.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-activity-mobile.svg">
+  <img src="assets/naruto/polished/heading-activity.svg" width="1400" alt="THE VILLAGE DEMANDS RECEIPTS — My contribution graph has more continuity than my sleep schedule.">
 </picture>
 </h2>
 
-Because trust me, I code apparently isn't an accepted portfolio format.
+Because "trust me, I code" apparently isn't an accepted portfolio format.
 
 ### GitHub streak and activity
 
@@ -261,7 +312,8 @@ Because trust me, I code apparently isn't an accepted portfolio format.
 <a name="previews"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/previews.png" width="1200" alt="BONUS EPISODES. SKIP NOTHING. — The demo is moving. So is the deadline. Fascinating.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-previews-mobile.svg">
+  <img src="assets/naruto/polished/heading-previews.svg" width="1400" alt="BONUS EPISODES. SKIP NOTHING. — The demo is moving. So is the deadline. Fascinating.">
 </picture>
 </h3>
 
@@ -272,7 +324,8 @@ Because trust me, I code apparently isn't an accepted portfolio format.
 <a name="motion"></a>
 <h3>
 <picture>
-  <img src="assets/classic/headings/motion.png" width="1200" alt="ANIMATION-NO-JUTSU: ACTIVE. — The background has more energy than me before a code review.">
+  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-motion-mobile.svg">
+  <img src="assets/naruto/polished/heading-motion.svg" width="1400" alt="ANIMATION-NO-JUTSU: ACTIVE. — The background has more energy than me before a code review.">
 </picture>
 </h3>
 
