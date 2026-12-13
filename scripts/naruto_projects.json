@@ -1,0 +1,158 @@
+[
+  {
+    "id": "family-guard",
+    "title": "Family Guard",
+    "category": "Digital wellbeing",
+    "lead": "A connected platform for family digital wellbeing.",
+    "intro": "Family Guard pairs a parent dashboard with an Android child application to help families manage device use through child-specific controls, clear activity views, and positive daily routines. The parent experience brings monitoring and configuration together; the child experience combines protection features with tasks, rewards, learning activities, and animated companions.",
+    "features": [
+      {
+        "label": "Family controls",
+        "text": "website and content-category filtering, app blocking, daily limits, and location/geofence views for the selected child."
+      },
+      {
+        "label": "Child engagement",
+        "text": "task deadlines, parent-approved time rewards, focus activities, optional shared check-ins, and selectable animated companions."
+      },
+      {
+        "label": "Application architecture",
+        "text": "Android VPN and accessibility services support device controls; a local SQLite event queue connects to Supabase authentication, database, and realtime features."
+      }
+    ],
+    "stack": "Flutter · Dart · Android · SQLite · Supabase",
+    "repository": "https://github.com/asuwathkumaresh07-cyber/childguard-ak-",
+    "demo": null,
+    "gif": "assets/naruto/projects/family-guard.gif",
+    "gif_alt": "Naruto and Hinata embracing",
+    "preview": "assets/family-guard-ui-demo.png",
+    "preview_alt": "Family Guard's real Flutter widgets: companion, learning quest, focus timer, and screen-time activity charts.",
+    "preview_href": "assets/family-guard-ui-demo.gif",
+    "notes": [
+      "The recording uses real Flutter widgets with sample data. Android device services and cloud synchronization are outside this UI recording."
+    ]
+  },
+  {
+    "id": "easata",
+    "title": "EASATA",
+    "category": "Transaction risk",
+    "lead": "From a transaction-risk signal to an explainable review and response.",
+    "intro": "EASATA is a transaction-risk demonstration that connects suspicious-payment analysis, supporting explanations, analyst review, and customer verification in one workflow. It explores how a risk system can help a reviewer understand an alert and follow the next steps, rather than presenting an isolated score.",
+    "features": [
+      {
+        "label": "Risk and explanation",
+        "text": "point-in-time customer features, CatBoost scoring, verified reason templates, and SHAP-based analyst explanations; anomaly signals are presented separately."
+      },
+      {
+        "label": "Review and response",
+        "text": "payment scenarios, alert investigation, customer verification, simulated account actions, case management, and an audit trail."
+      },
+      {
+        "label": "Clear interpretation",
+        "text": "synthetic transaction data and simulated outcomes; a flagged score supports review and is not proof of fraud."
+      }
+    ],
+    "stack": "React · TypeScript · FastAPI · CatBoost · SHAP · SQLite",
+    "repository": "https://github.com/asuwathkumaresh07-cyber/EASATA",
+    "demo": "https://easata.onrender.com/",
+    "gif": "assets/naruto/live/sasuke-chidori.gif",
+    "gif_alt": "Sasuke activating Chidori",
+    "preview": "assets/easata-ui-demo.png",
+    "preview_alt": "EASATA's frontend simulation moves through dashboard, payment scenarios, flagged results, and supporting risk explanations.",
+    "preview_href": "https://easata.onrender.com/",
+    "notes": [
+      "The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing."
+    ]
+  },
+  {
+    "id": "recallmind",
+    "title": "RecallMind",
+    "category": "Study and learning",
+    "lead": "A study workflow built around the learner's own material.",
+    "intro": "RecallMind turns imported notes into study plans, quizzes, flashcards, summaries, and additional study aids. Learners can move from source material to structured practice, inspect supporting passages, and track progress through a locally stored study library.",
+    "features": [
+      {
+        "label": "Import and organize",
+        "text": "paste notes or import TXT, Markdown, and text from Word documents."
+      },
+      {
+        "label": "Practice and verify",
+        "text": "source-linked questions and answers, quiz history, spaced-repetition cards, and study-plan completion."
+      },
+      {
+        "label": "Choose a generation mode",
+        "text": "source extraction works without an API key; optional OpenAI or Gemini generation uses the learner's configured provider and key."
+      }
+    ],
+    "stack": "Flutter · Dart · SQLite",
+    "repository": "https://github.com/asuwathkumaresh07-cyber/recallmind",
+    "demo": "https://asuwathkumaresh07-cyber.github.io/recallmind/",
+    "gif": "assets/naruto/live/kakashi-reading.gif",
+    "gif_alt": "Kakashi reading his book",
+    "preview": "assets/dragonball/project-stills/recallmind.png",
+    "preview_alt": "Actual RecallMind workflow: import notes, request study materials, generate a study set, and take a quiz.",
+    "preview_href": "https://asuwathkumaresh07-cyber.github.io/recallmind/",
+    "notes": []
+  },
+  {
+    "id": "cybersentinel",
+    "title": "CyberSentinel",
+    "category": "Security investigations",
+    "lead": "An evidence-focused workspace for brand impersonation and phishing investigations.",
+    "intro": "CyberSentinel helps an analyst move from lookalike-domain discovery to investigation, risk assessment, and a reviewable response. It keeps supporting observations alongside findings so the reviewer can understand both the signals that were collected and the evidence that is still missing.",
+    "features": [
+      {
+        "label": "Discover",
+        "text": "certificate signals, historical certificate-transparency records, and generated domain variants."
+      },
+      {
+        "label": "Investigate",
+        "text": "DNS, HTTP, TLS, WHOIS/RDAP, page screenshots, credential-form signals, and perceptual image similarity."
+      },
+      {
+        "label": "Review and report",
+        "text": "severity and confidence breakdowns, analyst decisions, PDF evidence reports, and prepared registrar notices."
+      }
+    ],
+    "stack": "Python · Streamlit · FastAPI · SQLite",
+    "repository": "https://github.com/asuwathkumaresh07-cyber/CyberSentinel",
+    "demo": null,
+    "gif": "assets/naruto/projects/cybersentinel.gif",
+    "gif_alt": "Itachi observing with Sharingan",
+    "preview": "assets/naruto/cybersentinel.png",
+    "preview_alt": "Illustrated CyberSentinel workflow: discover domains, investigate evidence, assess risk, and prepare a response with analyst review.",
+    "preview_href": "https://github.com/asuwathkumaresh07-cyber/CyberSentinel",
+    "notes": [
+      "Workflow animation is illustrative, not live monitoring telemetry."
+    ]
+  },
+  {
+    "id": "daywell",
+    "title": "Daywell",
+    "category": "Planning and focus",
+    "lead": "Personal planning and focus support with optional on-device AI.",
+    "intro": "Daywell brings tasks, focus sessions, progress tracking, and an animated companion into a Flutter application. An optional downloaded language model generates short task steps locally, allowing the planning flow to run without a cloud API request after the model is installed.",
+    "features": [
+      {
+        "label": "Plan and execute",
+        "text": "editable tasks and subtasks, categories, search, focus timers, and short or long breaks."
+      },
+      {
+        "label": "Keep progress visible",
+        "text": "persistent streaks, once-only task rewards, milestone badges, and bonus-break redemptions."
+      },
+      {
+        "label": "Local assistance",
+        "text": "SQLite storage and on-device task suggestions, with an explicitly identified built-in fallback when the model is unavailable or its output is unusable."
+      }
+    ],
+    "stack": "Flutter · Dart · SQLite · llama.cpp / llamadart",
+    "repository": "https://github.com/asuwathkumaresh07-cyber/FocusFlow",
+    "demo": null,
+    "gif": "assets/naruto/projects/daywell.gif",
+    "gif_alt": "Rock Lee giving a thumbs-up",
+    "preview": "assets/naruto/daywell.png",
+    "preview_alt": "Daywell's recorded dashboard with an animated procedural 3D companion and responsive controls.",
+    "preview_href": "https://github.com/asuwathkumaresh07-cyber/FocusFlow",
+    "notes": []
+  }
+]

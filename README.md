@@ -45,72 +45,52 @@ Outside that sentence, my development process involves ambitious ideas, an unrea
 </h2>
 
 <a name="family-guard"></a>
-<h3>
-<picture>
-  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-family-guard-mobile.svg">
-  <img src="assets/naruto/polished/heading-family-guard.svg" width="1400" alt="FAMILY GUARD — Connected family digital wellbeing and child-specific device controls.">
-</picture>
-</h3>
-
-**A connected platform for family digital wellbeing.**
-
-Family Guard pairs a parent dashboard with an Android child application to help families manage device use through child-specific controls, clear activity views, and positive daily routines. The parent experience brings monitoring and configuration together; the child experience combines protection features with tasks, rewards, learning activities, and animated companions.
-
-[View source](https://github.com/asuwathkumaresh07-cyber/childguard-ak-)
-
+<table width="100%">
+<tr><td>
+<p><sub>DIGITAL WELLBEING</sub></p>
+<h3>Family Guard</h3>
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/family-guard.png"><img src="assets/naruto/projects/family-guard.gif" width="280" height="156" alt="Naruto and Hinata embracing / Family Guard title animation" loading="lazy"></picture></p>
+<p><strong>A connected platform for family digital wellbeing.</strong></p>
+<p>Family Guard pairs a parent dashboard with an Android child application to help families manage device use through child-specific controls, clear activity views, and positive daily routines. The parent experience brings monitoring and configuration together; the child experience combines protection features with tasks, rewards, learning activities, and animated companions.</p>
+<ul>
+<li><strong>Family controls:</strong> website and content-category filtering, app blocking, daily limits, and location/geofence views for the selected child.</li>
+<li><strong>Child engagement:</strong> task deadlines, parent-approved time rewards, focus activities, optional shared check-ins, and selectable animated companions.</li>
+<li><strong>Application architecture:</strong> Android VPN and accessibility services support device controls; a local SQLite event queue connects to Supabase authentication, database, and realtime features.</li>
+</ul>
+<p><strong>Built with:</strong> Flutter · Dart · Android · SQLite · Supabase</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>View source</strong></a></p>
 <details>
-<summary>Features, technology and project preview</summary>
-
-- **Family controls:** website and content-category filtering, app blocking, daily limits, and location/geofence views for the selected child.
-- **Child engagement:** task deadlines, parent-approved time rewards, focus activities, optional shared check-ins, and selectable animated companions.
-- **Application architecture:** Android VPN and accessibility services support device controls; a local SQLite event queue connects to Supabase authentication, database, and realtime features.
-
-**Built with:** Flutter · Dart · Android · SQLite · Supabase
-
-<a href="assets/family-guard-ui-demo.gif">
-<picture>
-  <img src="assets/family-guard-ui-demo.png" width="1200" alt="Family Guard's real Flutter widgets: companion, learning quest, focus timer, and screen-time activity charts.">
-</picture>
-</a>
-
-<p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>VIEW SOURCE ↗</strong></a> &nbsp; · &nbsp; <a href="assets/family-guard-ui-demo.gif">Open full UI walkthrough ↗</a></p>
-<sub>The recording uses real Flutter widgets with sample data. Android device services and cloud synchronization are outside this UI recording.</sub>
-
+<summary><strong>Project preview and implementation notes</strong></summary>
+<p align="center"><a href="assets/family-guard-ui-demo.png"><img src="assets/family-guard-ui-demo.png" width="280" alt="Family Guard&#x27;s real Flutter widgets: companion, learning quest, focus timer, and screen-time activity charts." loading="lazy"></a></p>
+<p><a href="assets/family-guard-ui-demo.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="assets/family-guard-ui-demo.gif">Open project walkthrough</a></p>
+<p><sub>The recording uses real Flutter widgets with sample data. Android device services and cloud synchronization are outside this UI recording.</sub></p>
 </details>
+</td></tr>
+</table>
 
 <a name="easata"></a>
-<h3>
-<picture>
-  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-easata-mobile.svg">
-  <img src="assets/naruto/polished/heading-easata.svg" width="1400" alt="EASATA — Explainable transaction-risk analysis and customer-response workflows.">
-</picture>
-</h3>
-
-**From a transaction-risk signal to an explainable review and response.**
-
-EASATA is a transaction-risk demonstration that connects suspicious-payment analysis, supporting explanations, analyst review, and customer verification in one workflow. It explores how a risk system can help a reviewer understand an alert and follow the next steps, rather than presenting an isolated score.
-
-[View source](https://github.com/asuwathkumaresh07-cyber/EASATA) / [Open live demo](https://easata.onrender.com/)
-
+<table width="100%">
+<tr><td>
+<p><sub>TRANSACTION RISK</sub></p>
+<h3>EASATA</h3>
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/sasuke-chidori.png"><img src="assets/naruto/live/sasuke-chidori.gif" width="280" height="157" alt="Sasuke activating Chidori / EASATA title animation" loading="lazy"></picture></p>
+<p><strong>From a transaction-risk signal to an explainable review and response.</strong></p>
+<p>EASATA is a transaction-risk demonstration that connects suspicious-payment analysis, supporting explanations, analyst review, and customer verification in one workflow. It explores how a risk system can help a reviewer understand an alert and follow the next steps, rather than presenting an isolated score.</p>
+<ul>
+<li><strong>Risk and explanation:</strong> point-in-time customer features, CatBoost scoring, verified reason templates, and SHAP-based analyst explanations; anomaly signals are presented separately.</li>
+<li><strong>Review and response:</strong> payment scenarios, alert investigation, customer verification, simulated account actions, case management, and an audit trail.</li>
+<li><strong>Clear interpretation:</strong> synthetic transaction data and simulated outcomes; a flagged score supports review and is not proof of fraud.</li>
+</ul>
+<p><strong>Built with:</strong> React · TypeScript · FastAPI · CatBoost · SHAP · SQLite</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/EASATA"><strong>View source</strong></a> &nbsp; / &nbsp; <a href="https://easata.onrender.com/"><strong>Open live demo</strong></a></p>
 <details>
-<summary>Features, technology and project preview</summary>
-
-- **Risk and explanation:** point-in-time customer features, CatBoost scoring, verified reason templates, and SHAP-based analyst explanations; anomaly signals are presented separately.
-- **Review and response:** payment scenarios, alert investigation, customer verification, simulated account actions, case management, and an audit trail.
-- **Clear interpretation:** synthetic transaction data and simulated outcomes; a flagged score supports review and is not proof of fraud.
-
-**Built with:** React · TypeScript · FastAPI · CatBoost · SHAP · SQLite
-
-<a href="https://easata.onrender.com/">
-<picture>
-  <img src="assets/easata-ui-demo.png" width="1200" alt="EASATA's frontend simulation moves through dashboard, payment scenarios, flagged results, and supporting risk explanations.">
-</picture>
-</a>
-
-<p><a href="https://easata.onrender.com/"><strong>OPEN LIVE DEMO ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/EASATA">View source ↗</a></p>
-<sub>The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub>
-
+<summary><strong>Project preview and implementation notes</strong></summary>
+<p align="center"><a href="assets/easata-ui-demo.png"><img src="assets/easata-ui-demo.png" width="280" alt="EASATA&#x27;s frontend simulation moves through dashboard, payment scenarios, flagged results, and supporting risk explanations." loading="lazy"></a></p>
+<p><a href="assets/easata-ui-demo.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://easata.onrender.com/">Open project walkthrough</a></p>
+<p><sub>The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub></p>
 </details>
+</td></tr>
+</table>
 
 <a name="sidequests"></a>
 <h2>
@@ -123,93 +103,74 @@ EASATA is a transaction-risk demonstration that connects suspicious-payment anal
 The original plan was to finish one project. The original plan is no longer available for comment.
 
 <a name="recallmind"></a>
-<h3>
-<picture>
-  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-recallmind-mobile.svg">
-  <img src="assets/naruto/polished/heading-recallmind.svg" width="1400" alt="RECALLMIND — Source-linked study planning, quizzes, flashcards, and spaced repetition.">
-</picture>
-</h3>
-
-**A study workflow built around the learner's own material.**
-
-RecallMind turns imported notes into study plans, quizzes, flashcards, summaries, and additional study aids. Learners can move from source material to structured practice, inspect supporting passages, and track progress through a locally stored study library.
-
-[View source](https://github.com/asuwathkumaresh07-cyber/recallmind) / [Open live demo](https://asuwathkumaresh07-cyber.github.io/recallmind/)
-
+<table width="100%">
+<tr><td>
+<p><sub>STUDY AND LEARNING</sub></p>
+<h3>RecallMind</h3>
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/kakashi-reading.png"><img src="assets/naruto/live/kakashi-reading.gif" width="280" height="112" alt="Kakashi reading his book / RecallMind title animation" loading="lazy"></picture></p>
+<p><strong>A study workflow built around the learner&#x27;s own material.</strong></p>
+<p>RecallMind turns imported notes into study plans, quizzes, flashcards, summaries, and additional study aids. Learners can move from source material to structured practice, inspect supporting passages, and track progress through a locally stored study library.</p>
+<ul>
+<li><strong>Import and organize:</strong> paste notes or import TXT, Markdown, and text from Word documents.</li>
+<li><strong>Practice and verify:</strong> source-linked questions and answers, quiz history, spaced-repetition cards, and study-plan completion.</li>
+<li><strong>Choose a generation mode:</strong> source extraction works without an API key; optional OpenAI or Gemini generation uses the learner&#x27;s configured provider and key.</li>
+</ul>
+<p><strong>Built with:</strong> Flutter · Dart · SQLite</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/recallmind"><strong>View source</strong></a> &nbsp; / &nbsp; <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><strong>Open live demo</strong></a></p>
 <details>
-<summary>Features, technology and project preview</summary>
-
-- **Import and organize:** paste notes or import TXT, Markdown, and text from Word documents.
-- **Practice and verify:** source-linked questions and answers, quiz history, spaced-repetition cards, and study-plan completion.
-- **Choose a generation mode:** source extraction works without an API key; optional OpenAI or Gemini generation uses the learner's configured provider and key.
-
-**Built with:** Flutter · Dart · SQLite
-
-<p align="center"><a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><img src="assets/dragonball/project-stills/recallmind.png" width="850" alt="Actual RecallMind workflow: import notes, request study materials, generate a study set, and take a quiz."></a></p>
-
-[**Open live app ↗**](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [View source ↗](https://github.com/asuwathkumaresh07-cyber/recallmind)
-
+<summary><strong>Project preview and implementation notes</strong></summary>
+<p align="center"><a href="assets/dragonball/project-stills/recallmind.png"><img src="assets/dragonball/project-stills/recallmind.png" width="280" alt="Actual RecallMind workflow: import notes, request study materials, generate a study set, and take a quiz." loading="lazy"></a></p>
+<p><a href="assets/dragonball/project-stills/recallmind.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/">Open project walkthrough</a></p>
 </details>
+</td></tr>
+</table>
 
 <a name="cybersentinel"></a>
-<h3>
-<picture>
-  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-cybersentinel-mobile.svg">
-  <img src="assets/naruto/polished/heading-cybersentinel.svg" width="1400" alt="CYBERSENTINEL — Brand-impersonation discovery, phishing investigation, and evidence reporting.">
-</picture>
-</h3>
-
-**An evidence-focused workspace for brand impersonation and phishing investigations.**
-
-CyberSentinel helps an analyst move from lookalike-domain discovery to investigation, risk assessment, and a reviewable response. It keeps supporting observations alongside findings so the reviewer can understand both the signals that were collected and the evidence that is still missing.
-
-[View source](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
-
+<table width="100%">
+<tr><td>
+<p><sub>SECURITY INVESTIGATIONS</sub></p>
+<h3>CyberSentinel</h3>
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/cybersentinel.png"><img src="assets/naruto/projects/cybersentinel.gif" width="280" height="137" alt="Itachi observing with Sharingan / CyberSentinel title animation" loading="lazy"></picture></p>
+<p><strong>An evidence-focused workspace for brand impersonation and phishing investigations.</strong></p>
+<p>CyberSentinel helps an analyst move from lookalike-domain discovery to investigation, risk assessment, and a reviewable response. It keeps supporting observations alongside findings so the reviewer can understand both the signals that were collected and the evidence that is still missing.</p>
+<ul>
+<li><strong>Discover:</strong> certificate signals, historical certificate-transparency records, and generated domain variants.</li>
+<li><strong>Investigate:</strong> DNS, HTTP, TLS, WHOIS/RDAP, page screenshots, credential-form signals, and perceptual image similarity.</li>
+<li><strong>Review and report:</strong> severity and confidence breakdowns, analyst decisions, PDF evidence reports, and prepared registrar notices.</li>
+</ul>
+<p><strong>Built with:</strong> Python · Streamlit · FastAPI · SQLite</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel"><strong>View source</strong></a></p>
 <details>
-<summary>Features, technology and project preview</summary>
-
-- **Discover:** certificate signals, historical certificate-transparency records, and generated domain variants.
-- **Investigate:** DNS, HTTP, TLS, WHOIS/RDAP, page screenshots, credential-form signals, and perceptual image similarity.
-- **Review and report:** severity and confidence breakdowns, analyst decisions, PDF evidence reports, and prepared registrar notices.
-
-**Built with:** Python · Streamlit · FastAPI · SQLite
-
-<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel"><img src="assets/naruto/cybersentinel.png" width="1000" alt="Illustrated CyberSentinel workflow: discover domains, investigate evidence, assess risk, and prepare a response with analyst review."></a></p>
-
-<sub>Workflow animation is illustrative, not live monitoring telemetry.</sub>
-
-[**Explore the investigation workflow ↗**](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)
-
+<summary><strong>Project preview and implementation notes</strong></summary>
+<p align="center"><a href="assets/naruto/cybersentinel.png"><img src="assets/naruto/cybersentinel.png" width="280" alt="Illustrated CyberSentinel workflow: discover domains, investigate evidence, assess risk, and prepare a response with analyst review." loading="lazy"></a></p>
+<p><a href="assets/naruto/cybersentinel.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel">Open project walkthrough</a></p>
+<p><sub>Workflow animation is illustrative, not live monitoring telemetry.</sub></p>
 </details>
+</td></tr>
+</table>
 
 <a name="daywell"></a>
-<h3>
-<picture>
-  <source media="(max-width:600px)" srcset="assets/naruto/polished/heading-daywell-mobile.svg">
-  <img src="assets/naruto/polished/heading-daywell.svg" width="1400" alt="DAYWELL — Personal planning and focus sessions with private, on-device AI assistance.">
-</picture>
-</h3>
-
-**Personal planning and focus support with optional on-device AI.**
-
-Daywell brings tasks, focus sessions, progress tracking, and an animated companion into a Flutter application. An optional downloaded language model generates short task steps locally, allowing the planning flow to run without a cloud API request after the model is installed.
-
-[View source](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
-
+<table width="100%">
+<tr><td>
+<p><sub>PLANNING AND FOCUS</sub></p>
+<h3>Daywell</h3>
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/daywell.png"><img src="assets/naruto/projects/daywell.gif" width="280" height="158" alt="Rock Lee giving a thumbs-up / Daywell title animation" loading="lazy"></picture></p>
+<p><strong>Personal planning and focus support with optional on-device AI.</strong></p>
+<p>Daywell brings tasks, focus sessions, progress tracking, and an animated companion into a Flutter application. An optional downloaded language model generates short task steps locally, allowing the planning flow to run without a cloud API request after the model is installed.</p>
+<ul>
+<li><strong>Plan and execute:</strong> editable tasks and subtasks, categories, search, focus timers, and short or long breaks.</li>
+<li><strong>Keep progress visible:</strong> persistent streaks, once-only task rewards, milestone badges, and bonus-break redemptions.</li>
+<li><strong>Local assistance:</strong> SQLite storage and on-device task suggestions, with an explicitly identified built-in fallback when the model is unavailable or its output is unusable.</li>
+</ul>
+<p><strong>Built with:</strong> Flutter · Dart · SQLite · llama.cpp / llamadart</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow"><strong>View source</strong></a></p>
 <details>
-<summary>Features, technology and project preview</summary>
-
-- **Plan and execute:** editable tasks and subtasks, categories, search, focus timers, and short or long breaks.
-- **Keep progress visible:** persistent streaks, once-only task rewards, milestone badges, and bonus-break redemptions.
-- **Local assistance:** SQLite storage and on-device task suggestions, with an explicitly identified built-in fallback when the model is unavailable or its output is unusable.
-
-**Built with:** Flutter · Dart · SQLite · llama.cpp / llamadart
-
-<p align="center"><a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow"><img src="assets/naruto/daywell.png" width="380" alt="Daywell's recorded dashboard with an animated procedural 3D companion and responsive controls."></a></p>
-
-[**View Daywell source ↗**](https://github.com/asuwathkumaresh07-cyber/FocusFlow)
-
+<summary><strong>Project preview and implementation notes</strong></summary>
+<p align="center"><a href="assets/naruto/daywell.png"><img src="assets/naruto/daywell.png" width="280" alt="Daywell&#x27;s recorded dashboard with an animated procedural 3D companion and responsive controls." loading="lazy"></a></p>
+<p><a href="assets/naruto/daywell.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow">Open project walkthrough</a></p>
 </details>
+</td></tr>
+</table>
 
 <a name="loadout"></a>
 <h2>
@@ -218,10 +179,6 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
   <img src="assets/naruto/polished/heading-loadout.svg" width="1400" alt="THE FORBIDDEN JUTSU LOADOUT — Ninjutsu. Genjutsu. npm install. One of these is still terrifying.">
 </picture>
 </h2>
-
-<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/sasuke-chidori.png"><img src="assets/naruto/live/sasuke-chidori.gif" width="270" height="152" alt="Sasuke activating Chidori" loading="lazy"></picture><br><sub>Dependency installation: forbidden technique unlocked.</sub></p>
-
-
 
 Every tool below has helped me build something. Some have also helped me develop a deeply personal relationship with their issue tracker.
 
@@ -244,10 +201,6 @@ Every tool below has helped me build something. Some have also helped me develop
   <img src="assets/naruto/polished/heading-training.svg" width="1400" alt="TRAINING ARC: READ THE SCROLL. — Kakashi said read the docs. I chose character development instead.">
 </picture>
 </h2>
-
-<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/kakashi-reading.png"><img src="assets/naruto/live/kakashi-reading.gif" width="300" height="120" alt="Kakashi reading his book" loading="lazy"></picture><br><sub>Training arc: actually reading the documentation.</sub></p>
-
-
 
 **Currently exploring:** CTFs, reverse engineering, web and network security, computer vision, useful AI, and AWS cloud security.
 
@@ -345,7 +298,7 @@ Because "trust me, I code" apparently isn't an accepted portfolio format.
 </picture>
 </h3>
 
-Five different GIFs add motion throughout the profile, with each clip used once. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.
+Each of the five project frames has its own unique title GIF, with three other GIFs in the personal and activity sections. No clip is repeated. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.
 
 Authored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.
 

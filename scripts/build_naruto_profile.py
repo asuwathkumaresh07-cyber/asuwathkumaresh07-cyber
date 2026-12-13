@@ -1,5 +1,6 @@
 """Build the Naruto profile with distinct GIFs, a static ID and live activity cards."""
 from pathlib import Path
+from html import escape
 import re,json
 ROOT=Path(__file__).resolve().parents[1]
 URL=json.loads((ROOT/'scripts/dragonball_site.json').read_text(encoding='utf-8'))['url']
@@ -25,7 +26,7 @@ activity+='<sub>Public data refreshes every six hours while the configured Windo
 s=s[:start]+activity+s[end:]
 start=s.index('Every section heading and project heading uses')
 end=s.index('[Classic theme,',start)
-s=s[:start]+'Five different GIFs add motion throughout the profile, with each clip used once. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
+s=s[:start]+'Each of the five project frames has its own unique title GIF, with three other GIFs in the personal and activity sections. No clip is repeated. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
 s=s.replace('(scripts/CLASSIC_THEME.md)','(scripts/NARUTO_LIVE.md)')
 # Replace first-frame screenshots with completed vector artwork and real phone layouts.
 def polished_picture(name,alt,width=1400):
@@ -40,17 +41,29 @@ def polished_heading(m):
     return polished_picture('heading-'+found.group(1),alt)
 s=re.sub(r'<picture>.*?</picture>',polished_heading,s,flags=re.S)
 s=re.sub(r'<p align="center"><img src="assets/naruto/shinobi-id.svg".*?</p>', '<p align="center"><a href="assets/naruto/polished/shinobi-id.svg">'+polished_picture('shinobi-id','Asuwath Kumaresh: Hidden Leaf developer ID, LeetCode Whatever077, static Naruto fan portrait.',1200)+'</a></p>',s,flags=re.S)
-projects=[('family-guard','childguard-ak-',None),('easata','EASATA','https://easata.onrender.com/'),('recallmind','recallmind','https://asuwathkumaresh07-cyber.github.io/recallmind/'),('cybersentinel','CyberSentinel',None),('daywell','FocusFlow',None)]
-for name,repo,demo in projects:
-    marker=f'<a name="{name}"></a>'
+projects=json.loads((ROOT/'scripts/naruto_projects.json').read_text(encoding='utf-8'))
+for project in projects:
+    marker=f'<a name="{project["id"]}"></a>'
     before,tail=s.split(marker,1)
     block,after=tail.split('<a name=',1)
-    first_bullet=block.index('\n- **')
-    intro,details=block[:first_bullet].rstrip(),block[first_bullet:].strip()
-    links=f'[View source](https://github.com/asuwathkumaresh07-cyber/{repo})'
-    if demo:links+=f' / [Open live demo]({demo})'
-    revised=intro+'\n\n'+links+'\n\n<details>\n<summary>Features, technology and project preview</summary>\n\n'+details+'\n\n</details>\n\n'
-    s=before+marker+revised+'<a name='+after
+    gif=project['gif'];base=gif[:-4]
+    data=json.loads((ROOT/(base+'.json')).read_text(encoding='utf-8'))
+    width,height=data['delivered_dimensions'];display_height=round(280*height/width)
+    card='\n<table width="100%">\n<tr><td>\n'
+    card+=f'<p><sub>{escape(project["category"].upper())}</sub></p>\n<h3>{escape(project["title"])}</h3>\n'
+    card+=f'<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="{base}.png"><img src="{gif}" width="280" height="{display_height}" alt="{escape(project["gif_alt"])} / {escape(project["title"])} title animation" loading="lazy"></picture></p>\n'
+    card+=f'<p><strong>{escape(project["lead"])}</strong></p>\n<p>{escape(project["intro"])}</p>\n<ul>\n'
+    for feature in project['features']:
+        card+=f'<li><strong>{escape(feature["label"])}:</strong> {escape(feature["text"])}</li>\n'
+    card+=f'</ul>\n<p><strong>Built with:</strong> {escape(project["stack"])}</p>\n'
+    card+=f'<p><a href="{project["repository"]}"><strong>View source</strong></a>'
+    if project['demo']:card+=f' &nbsp; / &nbsp; <a href="{project["demo"]}"><strong>Open live demo</strong></a>'
+    card+='</p>\n<details>\n<summary><strong>Project preview and implementation notes</strong></summary>\n'
+    card+=f'<p align="center"><a href="{project["preview"]}"><img src="{project["preview"]}" width="280" alt="{escape(project["preview_alt"])}" loading="lazy"></a></p>\n'
+    card+=f'<p><a href="{project["preview"]}">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="{project["preview_href"]}">Open project walkthrough</a></p>\n'
+    for note in project['notes']:card+=f'<p><sub>{escape(note)}</sub></p>\n'
+    card+='</details>\n</td></tr>\n</table>\n\n'
+    s=before+marker+card+'<a name='+after
 s=s.replace('Because trust me, I code apparently', 'Because "trust me, I code" apparently')
 def live_gif(name,alt,width,caption):
     base='assets/naruto/live/'+name
@@ -64,16 +77,14 @@ def after_heading(key,content):
     end=s.index('</h2>',start)+len('</h2>')
     s=s[:end]+'\n\n'+content+s[end:]
 after_heading('about',live_gif('shikamaru-reaction','Shikamaru scratching his head with a confused sweat-drop reaction',130,'Me, reviewing code I wrote yesterday.'))
-after_heading('loadout',live_gif('sasuke-chidori','Sasuke activating Chidori',270,'Dependency installation: forbidden technique unlocked.'))
-after_heading('training',live_gif('kakashi-reading','Kakashi reading his book',300,'Training arc: actually reading the documentation.'))
 after_heading('activity',live_gif('naruto-rasengan','Naruto forming a spinning Rasengan',300,'Charging chakra. The contribution graph calls it consistency.'))
 # Multiple animated clips are intentional. Each file and its content must be unique.
 gifs=re.findall(r'<img\b[^>]*src="([^"]+\.gif)"',s)
-assert len(gifs)==5 and len(set(gifs))==5
+assert len(gifs)==8 and len(set(gifs))==8
 import hashlib
 assert len({hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in gifs})==len(gifs)
 assert not re.search(r'<img\b[^>]*src="[^"]+\.webp"',s)
 for p in re.findall(r'(?:src|srcset)="([^"#]+)"',s):
     if not p.startswith('http'):assert (ROOT/p).is_file(),p
 (ROOT/'README.md').write_text(s,encoding='utf-8',newline='\n')
-print('Naruto profile built: five distinct GIFs, each used once, plus both boards and static ID.')
+print('Naruto profile built: five complete project frames with unique GIFs, eight distinct clips total.')
