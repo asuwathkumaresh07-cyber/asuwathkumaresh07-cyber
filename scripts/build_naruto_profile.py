@@ -1,4 +1,4 @@
-"""Build the Naruto profile with one GIF, static ID and two live activity cards."""
+"""Build the Naruto profile with distinct GIFs, a static ID and live activity cards."""
 from pathlib import Path
 import re,json
 ROOT=Path(__file__).resolve().parents[1]
@@ -25,7 +25,7 @@ activity+='<sub>Public data refreshes every six hours while the configured Windo
 s=s[:start]+activity+s[end:]
 start=s.index('Every section heading and project heading uses')
 end=s.index('[Classic theme,',start)
-s=s[:start]+'The profile contains exactly one GIF: the Naruto reaction, shown once. All heading, hero, ID and project artwork is static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
+s=s[:start]+'Five different GIFs add motion throughout the profile, with each clip used once. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
 s=s.replace('(scripts/CLASSIC_THEME.md)','(scripts/NARUTO_LIVE.md)')
 # Replace first-frame screenshots with completed vector artwork and real phone layouts.
 def polished_picture(name,alt,width=1400):
@@ -52,10 +52,28 @@ for name,repo,demo in projects:
     revised=intro+'\n\n'+links+'\n\n<details>\n<summary>Features, technology and project preview</summary>\n\n'+details+'\n\n</details>\n\n'
     s=before+marker+revised+'<a name='+after
 s=s.replace('Because trust me, I code apparently', 'Because "trust me, I code" apparently')
-# Links to recordings remain on demand; only one GIF is embedded.
-assert len(re.findall(r'<img\b[^>]*src="[^"]+\.gif"',s))==1
+def live_gif(name,alt,width,caption):
+    base='assets/naruto/live/'+name
+    data=json.loads((ROOT/(base+'.json')).read_text(encoding='utf-8'))
+    native_width,native_height=data['delivered_dimensions']
+    height=round(width*native_height/native_width)
+    return f'<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="{base}.png"><img src="{base}.gif" width="{width}" height="{height}" alt="{alt}" loading="lazy"></picture><br><sub>{caption}</sub></p>\n\n'
+def after_heading(key,content):
+    global s
+    start=s.index(f'<a name="{key}"></a>')
+    end=s.index('</h2>',start)+len('</h2>')
+    s=s[:end]+'\n\n'+content+s[end:]
+after_heading('about',live_gif('shikamaru-reaction','Shikamaru scratching his head with a confused sweat-drop reaction',130,'Me, reviewing code I wrote yesterday.'))
+after_heading('loadout',live_gif('sasuke-chidori','Sasuke activating Chidori',270,'Dependency installation: forbidden technique unlocked.'))
+after_heading('training',live_gif('kakashi-reading','Kakashi reading his book',300,'Training arc: actually reading the documentation.'))
+after_heading('activity',live_gif('naruto-rasengan','Naruto forming a spinning Rasengan',300,'Charging chakra. The contribution graph calls it consistency.'))
+# Multiple animated clips are intentional. Each file and its content must be unique.
+gifs=re.findall(r'<img\b[^>]*src="([^"]+\.gif)"',s)
+assert len(gifs)==5 and len(set(gifs))==5
+import hashlib
+assert len({hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in gifs})==len(gifs)
 assert not re.search(r'<img\b[^>]*src="[^"]+\.webp"',s)
 for p in re.findall(r'(?:src|srcset)="([^"#]+)"',s):
     if not p.startswith('http'):assert (ROOT/p).is_file(),p
 (ROOT/'README.md').write_text(s,encoding='utf-8',newline='\n')
-print('Naruto profile built: one GIF, two activity boards, static shinobi ID.')
+print('Naruto profile built: five distinct GIFs, each used once, plus both boards and static ID.')

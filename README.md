@@ -21,6 +21,10 @@
 </picture>
 </h2>
 
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/shikamaru-reaction.png"><img src="assets/naruto/live/shikamaru-reaction.gif" width="130" height="183" alt="Shikamaru scratching his head with a confused sweat-drop reaction" loading="lazy"></picture><br><sub>Me, reviewing code I wrote yesterday.</sub></p>
+
+
+
 I build software around **digital wellbeing, security investigations, explainable AI, and practical learning tools**. I like turning a complicated workflow into something a person can actually use.
 
 Outside that sentence, my development process involves ambitious ideas, an unreasonable number of browser tabs, and politely asking a stack trace what its problem is.
@@ -215,6 +219,10 @@ Daywell brings tasks, focus sessions, progress tracking, and an animated compani
 </picture>
 </h2>
 
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/sasuke-chidori.png"><img src="assets/naruto/live/sasuke-chidori.gif" width="270" height="152" alt="Sasuke activating Chidori" loading="lazy"></picture><br><sub>Dependency installation: forbidden technique unlocked.</sub></p>
+
+
+
 Every tool below has helped me build something. Some have also helped me develop a deeply personal relationship with their issue tracker.
 
 <p align="center">
@@ -236,6 +244,10 @@ Every tool below has helped me build something. Some have also helped me develop
   <img src="assets/naruto/polished/heading-training.svg" width="1400" alt="TRAINING ARC: READ THE SCROLL. — Kakashi said read the docs. I chose character development instead.">
 </picture>
 </h2>
+
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/kakashi-reading.png"><img src="assets/naruto/live/kakashi-reading.gif" width="300" height="120" alt="Kakashi reading his book" loading="lazy"></picture><br><sub>Training arc: actually reading the documentation.</sub></p>
+
+
 
 **Currently exploring:** CTFs, reverse engineering, web and network security, computer vision, useful AI, and AWS cloud security.
 
@@ -275,6 +287,10 @@ Also practicing the forbidden technique of reading the error message **before** 
   <img src="assets/naruto/polished/heading-activity.svg" width="1400" alt="THE VILLAGE DEMANDS RECEIPTS — My contribution graph has more continuity than my sleep schedule.">
 </picture>
 </h2>
+
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/naruto-rasengan.png"><img src="assets/naruto/live/naruto-rasengan.gif" width="300" height="150" alt="Naruto forming a spinning Rasengan" loading="lazy"></picture><br><sub>Charging chakra. The contribution graph calls it consistency.</sub></p>
+
+
 
 Because "trust me, I code" apparently isn't an accepted portfolio format.
 
@@ -329,7 +345,7 @@ Because "trust me, I code" apparently isn't an accepted portfolio format.
 </picture>
 </h3>
 
-The profile contains exactly one GIF: the Naruto reaction, shown once. All heading, hero, ID and project artwork is static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.
+Five different GIFs add motion throughout the profile, with each clip used once. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.
 
 Authored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.
 
