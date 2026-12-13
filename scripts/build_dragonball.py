@@ -14,22 +14,22 @@ def motion(id,alt=None):
     width=1400 if id=='hero' else 1200
     alt=alt or scenes.get(id,{}).get('title',id)
     lazy='' if id=='hero' else ' loading="lazy" decoding="async"'
-    if id!='hero':
+    if id not in {'hero','github','leetcode','training','debug'}:
         return f'''<picture>
-  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png?v=goku4" width="700" height="{mh}">
-  <img src="{base}-still.png?v=goku4" width="{width}" height="{h}" alt="{alt}"{lazy}>
+  <source media="(max-width: 600px)" srcset="{base}-mobile-still.png?v=ultra6" width="700" height="{mh}">
+  <img src="{base}-still.png?v=ultra6" width="{width}" height="{h}" alt="{alt}"{lazy}>
 </picture>
 
 '''
     return f'''<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png?v=goku4" width="700" height="{mh}">
-  <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp?v=goku4" width="700" height="{mh}">
-  <source media="(max-width: 600px)" srcset="{base}-mobile.gif?v=goku4" width="700" height="{mh}">
-  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-still.png?v=goku4">
-  <source type="image/webp" srcset="{base}.webp?v=goku4">
-  <img src="{base}.gif?v=goku4" width="{width}" height="{h}" alt="{alt}"{lazy}>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="{base}-mobile-still.png?v=ultra6" width="700" height="{mh}">
+  <source media="(max-width: 600px)" type="image/webp" srcset="{base}-mobile.webp?v=ultra6" width="700" height="{mh}">
+  <source media="(max-width: 600px)" srcset="{base}-mobile.gif?v=ultra6" width="700" height="{mh}">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{base}-still.png?v=ultra6">
+  <source type="image/webp" srcset="{base}.webp?v=ultra6">
+  <img src="{base}.gif?v=ultra6" width="{width}" height="{h}" alt="{alt}"{lazy}>
 </picture>
-<sub><a href="{base}.mp4">Watch motion clip</a> · <a href="{base}.gif?v=goku4">Open GIF</a></sub>
+<sub><a href="{base}.mp4">Watch motion clip</a> · <a href="{base}.gif?v=ultra6">Open GIF</a></sub>
 
 '''
 
@@ -48,7 +48,7 @@ def dragon(provider):
 
 '''
 
-readme=motion('hero','Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. One full-colour Goku transformation loop.')
+readme=motion('hero','Asuwath Kumaresh — Dragon Ball developer dojo. Over 9000. Mostly warnings. Ultra Instinct Omen Goku with a bright blue-white aura.')
 readme+=f'''<p align="center"><a href="{URL}#dragon"><strong>SUMMON &amp; GUIDE THE DRAGON</strong></a> &nbsp; / &nbsp; <a href="#main-quests"><strong>PROJECTS</strong></a> &nbsp; / &nbsp; <a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE</strong></a></p>
 
 <p align="center"><strong>Mouse guidance. Growing dragon. Real coding activity.</strong><br><a href="{URL}">Enter the interactive Dev Dojo</a> — move the pointer near an active orb, guide the dragon, switch the cast, or replay the training arc.</p>
@@ -67,7 +67,7 @@ readme+=heading('github')+'''My commit history has gaps. I prefer to call them s
 '''
 
 readme+=heading('about')
-readme+=motion('developer-card','Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Earthling, debugging division. Approved by absolutely nobody.')
+readme+=motion('developer-card','Asuwath Kumaresh / Whatever077 — fan-made Capsule Corp developer licence. Static Ultra Instinct Goku portrait, debugging division. Approved by absolutely nobody.')
 readme+='''I build software for **digital wellbeing, security investigations, explainable AI, and practical learning**. I like making complicated workflows usable.
 
 Goku trains in a gravity chamber. I train in a repository with no README. Similar risk profile.
@@ -97,7 +97,7 @@ original=(ROOT/'README.original.md').read_text(encoding='utf-8')
 for id in ['family-guard','easata','recallmind','cybersentinel','daywell']:
     body=original.split(f'<a name="{id}"></a>',1)[1].split('<a name=',1)[0]
     body=re.sub(r'^\s*<h3>.*?</h3>\s*','',body,flags=re.S).strip()
-    # Keep demonstrations available on click; the hero is the only inline GIF.
+    # Keep project recordings on demand; selected anime sections have distinct GIFs.
     body=re.sub(r'(src|srcset)="([^"]+)\.gif"',r'\1="\2.png"',body)
     body=body.replace('src="https://raw.githubusercontent.com/asuwathkumaresh07-cyber/recallmind/main/docs/images/recallmind-demo.png"','src="assets/dragonball/project-stills/recallmind.png"')
     readme+=heading(id)+'<details>\n<summary><strong>Overview, implementation details, and demonstration</strong></summary>\n\n'+body+'\n\n'+f'[Open project demonstration video](assets/aot/motion/demos/{id}.mp4)\n\n</details>\n\n'
@@ -124,9 +124,9 @@ readme+=heading('debug')+'''> **“It works on my machine.”** Perfect. Your ma
 <details>
 <summary>Footage, dragon behaviour, and public data</summary>
 
-One Goku transformation clip plays at the top. Live activity comes immediately after it. Section headings and the ID card use typography and graphics without repeated anime pictures; project recordings open on click. Bangers display lettering and Space Grotesk labels carry a navy foundation with electric-blue, emerald, and orange accents; footage retains its original full colour. Project descriptions and demonstration scope notes remain factual and professional.
+Distinct Ultra Instinct Goku GIFs play in the hero, activity and personal sections. The ID card uses a still Goku portrait. Live activity remains near the top, and project descriptions stay professional with recordings available on click. Bangers display lettering and Space Grotesk labels carry a navy foundation with electric-blue, emerald, and orange accents; footage retains its original full colour. Project descriptions and demonstration scope notes remain factual and professional.
 
-GitHub READMEs display the animated preview. The linked public Dev Dojo provides the mouse/touch controls, character switcher, pause, replay, manual stepping, and speed controls.
+GitHub READMEs display the animated preview. The linked public Dev Dojo provides mouse/touch controls, pause, replay, stepping, speed controls, and an optional sound button. Sound is off until clicked; it adds synthesized energy ambience and feeding chimes. GitHub READMEs cannot run an audio button.
 
 The dragon seeks the nearest safe reachable active day using breadth-first search. It checks that its tail stays reachable, avoids its body, eats each active day once, and grows by 0.22 tiles per day consumed. The dragon starts beside its first active day, eats immediately, and follows a travelling wave down its shaded emerald body. The completed dragon holds its final pose before replaying. Detailed dragon artwork supplies the scaled head, antlers, and four compact clawed limbs. It can cross empty dates to reach food; it does not sweep the whole board. Playing never changes recorded activity.
 

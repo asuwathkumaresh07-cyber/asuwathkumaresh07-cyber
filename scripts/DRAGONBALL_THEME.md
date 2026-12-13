@@ -1,10 +1,10 @@
 # Dragon Ball Dev Dojo
 
-The profile has one inline anime GIF: a fresh adult Goku solo transformation/action loop, with alternate desktop and phone encodings. Its source is native 889×500 at 20fps, 73 frames / 3.65 seconds; it is not labelled 1080p or upscaled. The hero GIF renditions use 55 frames at 15fps. Live activity is placed immediately after the hero, before About and projects. Headings use typography and abstract rules; the developer card uses an AK monogram. No character footage is repeated in these still images. Project recordings open on click. Electric-blue, emerald and orange accents remain over neutral navy and white. All five complete professional project descriptions and demonstration scope notes are preserved.
+The profile uses five distinct Ultra Instinct GIFs in the hero, GitHub, LeetCode, training and closing sections. The hero comes from a native1920?1080 Ultra Instinct Omen aura loop and is delivered as a1280?720 web video; the other clips retain their native dimensions. Each slot has a different source hash and scene. The ID uses a static silver-haired Mastered Ultra Instinct portrait. Omen and Mastered forms are labelled accurately. Projects keep their professional descriptions and on-demand recordings. GIF/WebP fallbacks, stills, and desktop/mobile variants are included.
 
 ## Mouse interaction
 
-The public companion is recorded in `dragonball_site.json`. GitHub's README renderer cannot run mouse-controlled JavaScript. The companion supports mouse/touch guidance, pause/replay, one-step feeding, speed controls and switching between GitHub and LeetCode. Its only video player is the new Goku clip. Viewport observers pause the clip when the live arena takes focus, and pause simulation progress when the arena is out of view. The cast selector and old companion video files were removed.
+The public companion is recorded in `dragonball_site.json`. It contains five muted Ultra Instinct players, the static portrait ID, mouse/touch guidance, pause/replay, stepping, and speed/provider controls. Offscreen videos pause and offscreen canvas drawing stops. The user can explicitly enable the sound button for original synthesized energy ambience and feeding chimes. AudioContext is created only after a click; audio fades and suspends when muted. No anime soundtrack is auto-played. GitHub README images are silent; its live-page link provides the sound controls.
 
 The website source is maintained in the sibling `dragon-dev-dojo` Sites project. A reviewable source copy is also stored under `companion/dragon-dev-dojo` in this repository. It is buildless HTML, CSS, and JavaScript; no visitor account or credentials are required. The page fetches the public JSON data from this repository and falls back to its dated bundled snapshot on a network failure. Interactive play never updates the recorded contributions or submissions.
 
@@ -28,7 +28,7 @@ All data is public. Current streaks use UTC days and allow today to remain incom
 
 ## Motion assets and footage
 
-`assets/dragonball/motion` retains 28 desktop/phone compositions. Only the hero animation is embedded; headings and the ID use their graphic PNG stills. Earlier unused animated compositions are archived. The new raw Goku clip and poster are in `assets/dragonball/goku`. [Exact source and technical metadata](goku_source.json) and `prepare_goku.py` document rebuilding it. The public source is [Goku's Super Saiyan transformation/action loop](https://gifdb.com/gif/dragon-ball-super-broly-goku-super-saiyan-transformation-wtaomrz739nm81nb.html). The source watermark is retained. The delivered MP4 is genuine H.264; the upstream URL ending in `.mp4` serves GIF bytes.
+`assets/dragonball/motion` retains 28 desktop/phone compositions. Five selected anime sections are animated; the portrait ID and professional project headings remain static. Earlier unused compositions are archived. The new raw Goku clip and poster are in `assets/dragonball/goku`. [Exact source and technical metadata](goku_source.json) and `prepare_goku.py` document rebuilding it. The public source is [Goku's Super Saiyan transformation/action loop](https://gifdb.com/gif/dragon-ball-super-broly-goku-super-saiyan-transformation-wtaomrz739nm81nb.html). The source watermark is retained. The delivered MP4 is genuine H.264; the upstream URL ending in `.mp4` serves GIF bytes.
 
 Earlier archived footage credits:
 
@@ -40,3 +40,8 @@ Earlier archived footage credits:
 The motion stage, renderer, and optimiser are `db_motion_stage.html`, `render_db_motion.cjs`, and `optimize_db_motion.py`. Download and decode sources with `prepare_dragonball.py`, serve the repository on port 8097, then run the renderer. Authoring uses Chrome, Node, Python, Pillow, and imageio-ffmpeg. Scheduled stats refresh uses only Python's standard library.
 
 Both fonts are from Google Fonts and licensed under the SIL Open Font License; license texts are stored alongside them. Dragon Ball imagery belongs to its respective rights holders. This is a fan-made developer profile with no affiliation or endorsement. Actual project recordings retain their original colours and factual limitations.
+
+
+## Ultra Instinct media and rebuilding
+
+[Per-clip source, native dimensions, form labels, hashes and credits](ultra_instinct_sources.json) documents all five current clips and the still portrait. Original source logos are retained. Decode the bundled web MP4s with `python scripts/prepare_ultra_frames.py`, serve the repository on8097, and run `node scripts/render_db_motion.cjs --ui`. Render the static ID with `--only=developer-card --preview` and `--only=developer-card-mobile --preview`. The sound engine is `companion/dragon-dev-dojo/energy-sound.js`; it uses Web Audio oscillators, filtered noise and a limiter, without external audio files.

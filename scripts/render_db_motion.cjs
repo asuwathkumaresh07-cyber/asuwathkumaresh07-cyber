@@ -2,9 +2,10 @@
 const fs=require('node:fs'),path=require('node:path'),{spawn,spawnSync}=require('node:child_process');
 const root=path.resolve(__dirname,'..'),preview=path.join(root,'.preview'),out=path.join(root,'assets/dragonball/motion');
 const ffmpeg=spawnSync('python',['-c','import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())'],{encoding:'utf8',windowsHide:true}).stdout.trim();
+const ui=JSON.parse(fs.readFileSync(path.join(__dirname,'ultra_instinct_sources.json'),'utf8')).clips;
 const configs=JSON.parse(fs.readFileSync(path.join(__dirname,'db_scenes.json'),'utf8'));
-const jobs=[{id:'hero',asset:'hero',duration:3.65,poster:1.85},{id:'scout-id',asset:'developer-card'},...configs].flatMap(scene=>[false,true].map(mobile=>({scene,mobile,id:(scene.asset||scene.id)+(mobile?'-mobile':'')})));
-const only=process.argv.find(a=>a.startsWith('--only='))?.slice(7);const selected=only?jobs.filter(j=>j.id===only):process.argv.includes('--features')?jobs.filter(j=>['hero','scout-id'].includes(j.scene.id)):jobs;
+const jobs=[{id:'hero',asset:'hero'},{id:'scout-id',asset:'developer-card'},...configs].map(scene=>({...scene,duration:ui[scene.id]?.composition_duration_seconds||6,poster:scene.id==='hero'?1:0})).flatMap(scene=>[false,true].map(mobile=>({scene,mobile,id:(scene.asset||scene.id)+(mobile?'-mobile':'')})));
+const only=process.argv.find(a=>a.startsWith('--only='))?.slice(7);const selected=only?jobs.filter(j=>j.id===only):process.argv.includes('--ui')?jobs.filter(j=>!!ui[j.scene.id]):process.argv.includes('--features')?jobs.filter(j=>['hero','scout-id'].includes(j.scene.id)):jobs;
 const check=process.argv.includes('--preview');
 fs.mkdirSync(out,{recursive:true});
 const chrome=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless','--disable-gpu','--hide-scrollbars','--no-first-run','--remote-debugging-port=9230','--user-data-dir='+path.join(preview,'db-motion-chrome')],{stdio:'ignore',windowsHide:true});
