@@ -33,7 +33,7 @@ for mobile in [False,True]:
         s+=text(34,49,'HIDDEN LEAF / DEVELOPER DOSSIER',15,ORANGE,700, 'letter-spacing="2"')
         s+=text(34,118,'ASUWATH KUMARESH',43,PAPER,800)
         s+=text(34,165,'Software / Security / Applied AI',23,PAPER)
-        s+=text(34,210,'My ninja way? Shipping before the filler arc.',21,ORANGE)
+        s+=text(34,210,'Genin skills. Hokage-level browser tabs.',21,ORANGE)
     else:
         s+=f'<image href="{ART}" width="1400" height="788" y="-98"/><rect width="1400" height="570" rx="18" fill="url(#shade)"/>'
         s+=text(48,61,'HIDDEN LEAF / DEVELOPER DOSSIER',17,ORANGE,700,'letter-spacing="3"')
@@ -41,9 +41,9 @@ for mobile in [False,True]:
         s+=text(46,257,'KUMARESH',73,PAPER,800)
         s+=text(48,310,'Software / Security / Applied AI',24,PAPER)
         s+='<rect x="48" y="366" width="502" height="125" rx="10" fill="#f4e2b4"/>'
-        s+=text(72,397,'MY NINJA WAY',14,INK,700,'letter-spacing="3"')
-        s+=text(72,436,'Ship useful things.',28,INK,700)
-        s+=text(72,470,'Argue with the compiler.',24,INK)
+        s+=text(72,397,'GENIN / PRODUCTION ACCESS',14,INK,700,'letter-spacing="2"')
+        s+=text(72,436,'Trust me. I read the docs.',26,INK,700)
+        s+=text(72,470,'Once. In a flashback.',24,INK)
         s+=text(48,535,'WHATEVER07 / STILL BLAMING THE CACHE',15,ORANGE,700,'letter-spacing="2"')
     s+=f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="17" fill="none" stroke="{ORANGE}" stroke-opacity=".5" stroke-width="3"/>'
     save('hero'+('-mobile' if mobile else '')+'.svg',s)

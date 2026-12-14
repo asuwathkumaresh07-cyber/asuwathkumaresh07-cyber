@@ -1,0 +1,40 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "kind": "AI-generated transparent Naruto-inspired Kurama-style fox body layer",
+  "file": "assets/aot/live/kurama-body.png",
+  "dimensions": [
+    1774,
+    887
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "nontransparent_bbox": [
+    59,
+    0,
+    1679,
+    868
+  ],
+  "tails_in_asset": 0,
+  "facing": "right",
+  "paws": 4,
+  "recommended_tail_attachment_pixels": [
+    300,
+    300
+  ],
+  "recommended_tail_attachment_note": "Attach nine procedural tails behind the upper left rump; body art contains no tail. Approximate source-space anchor, adjust in renderer as needed.",
+  "bytes": 1143332,
+  "sha256": "a17b9c7a762b3e7ad563536bccd2eddd98e41b6f3d11fdeba8ea487fce44070c",
+  "processing": "Original transparent1774x887 PNG preserved as master; proportional640x320 alpha-preserving runtime downsample for small board display.",
+  "prompt": "Use case: stylized-concept. Asset type: transparent animation sprite, BODY LAYER ONLY for a Naruto-inspired nine-tailed fox game character. Create a polished Kurama-style orange fox body viewed perfectly side-on, facing RIGHT. Include the entire compact muscular fox torso, head, four short clearly separated paws, pointed black-tipped ears, cream muzzle and underside, distinctive elegant black markings around the eyes and ears, sharp readable anime outlines, detailed fur, and a slightly sarcastic confident grin. The stance is a low energetic walk, all four paws visible without awkward overlaps; head and ears fully within the frame. Warm saturated orange fur, cream and black accents. IMPORTANT LAYERING RULE: draw NO TAIL OR TAILS AT ALL. This image is only the body layer; all nine tails will be drawn separately by the game renderer and attached at the left rump. End the torso at a smooth natural rump with no tail, tail stump, tail silhouette or tail wisps. Full body centered with a little transparent breathing room around it. Genuine fully transparent background with alpha, not a checkerboard. No ground, no ground shadow, no aura, no scenery, no border, no writing, no logos, no watermark. High-quality crisp anime game cutout suitable for scaling down.",
+  "master_file": "assets/naruto/refined/kurama-body-master.png",
+  "runtime_file": "assets/aot/live/kurama-body.png",
+  "runtime_dimensions": [
+    640,
+    320
+  ],
+  "runtime_sha256": "75422c83deab285476006fd7865ec2c45abc1689e21fd91530f5b934f0f32cc3",
+  "runtime_bytes": 176739
+}

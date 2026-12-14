@@ -4,7 +4,7 @@
   <img src="assets/naruto/polished/hero.svg" width="1400" alt="Asuwath Kumaresh: software, security and applied AI. Static Naruto, Sasuke and Kakashi fan artwork.">
 </picture>
 
-<p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>My ninja way is shipping useful things. My compiler has filed a restraining order.</em></p>
+<p align="center"><strong>Asuwath Kumaresh · Software Development · Cybersecurity · Applied AI</strong><br><em>Genin skills. Hokage-level browser tabs. My shadow clones also blame the cache.</em></p>
 
 <p align="center">
   <a href="#main-quests"><strong>PROJECTS</strong></a> &nbsp; / &nbsp;
@@ -27,9 +27,9 @@
 
 I build software around **digital wellbeing, security investigations, explainable AI, and practical learning tools**. I like turning a complicated workflow into something a person can actually use.
 
-Outside that sentence, my development process involves ambitious ideas, an unreasonable number of browser tabs, and politely asking a stack trace what its problem is.
+My development process is mostly calling a bug a training arc and hoping the next episode fixes it.
 
-> **Talk-no-jutsu does not work on TypeScript. Apparently it wants actual types. Unreasonable.**
+> **Talk-no-jutsu failed. TypeScript has chosen violence.**
 
 <p align="center"><a href="assets/naruto/polished/shinobi-id.svg"><picture>
   <source media="(max-width:600px)" srcset="assets/naruto/polished/shinobi-id-mobile.svg">
@@ -48,8 +48,8 @@ Outside that sentence, my development process involves ambitious ideas, an unrea
 <table width="100%">
 <tr><td>
 <p><sub>DIGITAL WELLBEING</sub></p>
-<h3>Family Guard</h3>
-<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/family-guard.png"><img src="assets/naruto/projects/family-guard.gif" width="280" height="156" alt="Naruto and Hinata embracing / Family Guard title animation" loading="lazy"></picture></p>
+<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/family-guard-still.svg"><img src="assets/naruto/icons/family-guard.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; Family Guard</h3>
+<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/refined/naruto-laugh-clean.png"><img src="assets/naruto/refined/naruto-laugh-clean.gif" width="280" height="156" alt="Naruto laughing in a clean, subtitle-free reaction / Family Guard title animation" loading="lazy"></picture></p>
 <p><strong>A connected platform for family digital wellbeing.</strong></p>
 <p>Family Guard pairs a parent dashboard with an Android child application to help families manage device use through child-specific controls, clear activity views, and positive daily routines. The parent experience brings monitoring and configuration together; the child experience combines protection features with tasks, rewards, learning activities, and animated companions.</p>
 <ul>
@@ -72,7 +72,7 @@ Outside that sentence, my development process involves ambitious ideas, an unrea
 <table width="100%">
 <tr><td>
 <p><sub>TRANSACTION RISK</sub></p>
-<h3>EASATA</h3>
+<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/easata-still.svg"><img src="assets/naruto/icons/easata.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; EASATA</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/sasuke-chidori.png"><img src="assets/naruto/live/sasuke-chidori.gif" width="280" height="157" alt="Sasuke activating Chidori / EASATA title animation" loading="lazy"></picture></p>
 <p><strong>From a transaction-risk signal to an explainable review and response.</strong></p>
 <p>EASATA is a transaction-risk demonstration that connects suspicious-payment analysis, supporting explanations, analyst review, and customer verification in one workflow. It explores how a risk system can help a reviewer understand an alert and follow the next steps, rather than presenting an isolated score.</p>
@@ -106,7 +106,7 @@ The original plan was to finish one project. The original plan is no longer avai
 <table width="100%">
 <tr><td>
 <p><sub>STUDY AND LEARNING</sub></p>
-<h3>RecallMind</h3>
+<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/recallmind-still.svg"><img src="assets/naruto/icons/recallmind.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; RecallMind</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/kakashi-reading.png"><img src="assets/naruto/live/kakashi-reading.gif" width="280" height="112" alt="Kakashi reading his book / RecallMind title animation" loading="lazy"></picture></p>
 <p><strong>A study workflow built around the learner&#x27;s own material.</strong></p>
 <p>RecallMind turns imported notes into study plans, quizzes, flashcards, summaries, and additional study aids. Learners can move from source material to structured practice, inspect supporting passages, and track progress through a locally stored study library.</p>
@@ -129,7 +129,7 @@ The original plan was to finish one project. The original plan is no longer avai
 <table width="100%">
 <tr><td>
 <p><sub>SECURITY INVESTIGATIONS</sub></p>
-<h3>CyberSentinel</h3>
+<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/cybersentinel-still.svg"><img src="assets/naruto/icons/cybersentinel.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; CyberSentinel</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/cybersentinel.png"><img src="assets/naruto/projects/cybersentinel.gif" width="280" height="137" alt="Itachi observing with Sharingan / CyberSentinel title animation" loading="lazy"></picture></p>
 <p><strong>An evidence-focused workspace for brand impersonation and phishing investigations.</strong></p>
 <p>CyberSentinel helps an analyst move from lookalike-domain discovery to investigation, risk assessment, and a reviewable response. It keeps supporting observations alongside findings so the reviewer can understand both the signals that were collected and the evidence that is still missing.</p>
@@ -153,7 +153,7 @@ The original plan was to finish one project. The original plan is no longer avai
 <table width="100%">
 <tr><td>
 <p><sub>PLANNING AND FOCUS</sub></p>
-<h3>Daywell</h3>
+<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/daywell-still.svg"><img src="assets/naruto/icons/daywell.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; Daywell</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/daywell.png"><img src="assets/naruto/projects/daywell.gif" width="280" height="158" alt="Rock Lee giving a thumbs-up / Daywell title animation" loading="lazy"></picture></p>
 <p><strong>Personal planning and focus support with optional on-device AI.</strong></p>
 <p>Daywell brings tasks, focus sessions, progress tracking, and an animated companion into a Flutter application. An optional downloaded language model generates short task steps locally, allowing the planning flow to run without a cloud API request after the model is installed.</p>
@@ -254,11 +254,11 @@ Because "trust me, I code" apparently isn't an accepted portfolio format.
   <source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/aot/live/github-calendar-mobile.svg">
   <source media="(max-width:600px)" srcset="assets/aot/live/github-snake-mobile.svg">
   <source media="(prefers-reduced-motion:reduce)" srcset="assets/aot/live/github-calendar.svg">
-  <img src="assets/aot/live/github-snake.svg" width="1200" alt="GitHub current streak, longest streak and growing activity summon. Click to guide with mouse or touch.">
+  <img src="assets/aot/live/github-snake.svg" width="1200" alt="GitHub current streak, longest streak and growing Kurama Nine-Tailed Fox. Click to guide with mouse or touch.">
 </picture>
 </a>
 
-[Guide the GitHub summon](https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site?provider=github#dragon) / Pause, replay, step and change speed. Hover active days for dates and counts.
+[Guide Kurama through GitHub](https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site?provider=github#dragon) / Pause, replay, step and change speed. Hover active days for dates and counts.
 
 ### LeetCode streak and activity
 
@@ -267,11 +267,11 @@ Because "trust me, I code" apparently isn't an accepted portfolio format.
   <source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/aot/live/leetcode-calendar-mobile.svg">
   <source media="(max-width:600px)" srcset="assets/aot/live/leetcode-snake-mobile.svg">
   <source media="(prefers-reduced-motion:reduce)" srcset="assets/aot/live/leetcode-calendar.svg">
-  <img src="assets/aot/live/leetcode-snake.svg" width="1200" alt="LeetCode current streak, longest streak and growing activity summon. Click to guide with mouse or touch.">
+  <img src="assets/aot/live/leetcode-snake.svg" width="1200" alt="LeetCode current streak, longest streak and growing Kurama Nine-Tailed Fox. Click to guide with mouse or touch.">
 </picture>
 </a>
 
-[Guide the LeetCode summon](https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site?provider=leetcode#dragon) / Pause, replay, step and change speed. Hover active days for dates and counts.
+[Guide Kurama through LeetCode](https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site?provider=leetcode#dragon) / Pause, replay, step and change speed. Hover active days for dates and counts.
 
 <sub>Public data refreshes every six hours while the configured Windows PC and user session are available. Fetch times appear on the boards. Streaks use UTC; LeetCode totals count submissions, including repeated attempts. Mouse and touch controls run on the linked public page.</sub>
 

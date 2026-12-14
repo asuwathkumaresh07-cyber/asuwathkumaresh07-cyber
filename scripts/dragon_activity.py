@@ -50,8 +50,8 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
         return f'<text x="{x}" y="{y}" fill="{fill}" font-family="Arial,sans-serif" font-size="{size}" font-weight="{weight}" {extra}>{escape(str(content))}</text>'
     grid_width=(plan['columns']-1)*pitch+size
     s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
-       f'<title id="title">{source} shinobi mission log - growing activity summon</title>',
-       f'<desc id="desc">{escape(username)}. Current streak {current} days; longest {longest} in 365 days. {active} active days and {total} {"submissions" if source=="LEETCODE" else "contributions"}. The dragon follows shortest reachable paths to active days, avoids its body, and grows by 0.22 tiles for every day eaten. It does not eat empty dates.</desc>',
+       f'<title id="title">{source} shinobi mission log - Kurama Nine-Tailed Fox activity</title>',
+       f'<desc id="desc">{escape(username)}. Current streak {current} days; longest {longest} in 365 days. {active} active days and {total} {"submissions" if source=="LEETCODE" else "contributions"}. Kurama, the Nine-Tailed Fox, follows safe routes to active days. Exactly nine tails sway as he moves; his size grows with every active day eaten. The faint chakra trail marks occupied cells. Empty dates are never eaten.</desc>',
        f'<defs><radialGradient id="scales" cx=".8" cy="0" r="1"><stop stop-color="{KI}" stop-opacity=".1"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient><linearGradient id="mission-accent"><stop stop-color="{KI}"/><stop offset="1" stop-color="{KI}" stop-opacity=".1"/></linearGradient></defs>',
        f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="20" fill="{INK}" stroke="{PAPER}" stroke-opacity=".2" stroke-width="2"/>',
        f'<rect x="2" y="2" width="{w-4}" height="{h-4}" rx="19" fill="url(#scales)"/>',
@@ -68,10 +68,11 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
         s += [f'<rect x="{x}" y="{y}" width="{tile_width}" height="78" rx="9" fill="{KI if i==0 else PAPER}" fill-opacity="{.09 if i==0 else .035}" stroke="{KI if i==0 else PAPER}" stroke-opacity="{.5 if i==0 else .12}"/>',
               text(x+18,y+42,f'{value:,}',39,KI if i==0 else PAPER,700,'letter-spacing="-1.2"'),
               text(x+18,y+64,label,16 if mobile else 14,PAPER,400,'letter-spacing="1"')]
-    note=f'{len(plan["foods"])} active days / summon grows {3:.1f} to {frames[-1]["length"]:.1f} tiles'
-    s.append(text(32,oy-27,note,15,KI,400))
+    from kurama_art import growth,render_fox
+    note=f'{len(plan["foods"])} active days / Kurama grows 1.00 to {growth(frames[-1]["eaten"]):.2f}x'
+    s.append(text(32,oy-(38 if mobile else 40),note,15,KI,400))
     if not mobile:
-        s.append(text(w-32,oy-27,'ONLY ACTIVE DAYS BECOME FOOD',12,PAPER,400,'text-anchor="end" opacity=".65" letter-spacing="1"'))
+        s.append(text(w-32,oy-40,'NINE TAILS / REAL ACTIVE DAYS',12,PAPER,400,'text-anchor="end" opacity=".65" letter-spacing="1"'))
     s.append(f'<rect x="{ox-14}" y="{oy-13}" width="{grid_width+28}" height="{6*pitch+size+26}" rx="9" fill="{PAPER}" fill-opacity=".025" stroke="{PAPER}" stroke-opacity=".12"/>')
     for x in range(plan['columns']):
         for y in range(7):s.append(f'<rect x="{ox+x*pitch}" y="{oy+y*pitch}" width="{size}" height="{size}" rx="2" fill="{PAPER}" opacity=".085"/>')
@@ -83,9 +84,7 @@ def render_activity(username,counts,today,metrics,animated=True,fetched_at=None,
             at=arrival[food['date']]
             s.append(f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;{max(0,at-.00001):.6f};{at:.6f};1" dur="{duration}s" repeatCount="indefinite"/>')
         s.append('</g>')
-    if animated and plan['foods']:
-        from dragon_svg_art import render_dragon
-        s.append(render_dragon(frames,ox,oy,pitch,size,duration,wave_point,times))
+    s.append(render_fox(frames,ox,oy,pitch,size,duration,times,animated))
     stamp=fetched_at or str(today)
     s.append(f'<path d="M32 {h-60}H{w-32}" stroke="{PAPER}" stroke-opacity=".13"/>')
     s.append(text(32,h-36,f'{plan["from"]} to {today} / UTC',13,PAPER,400,'opacity=".7"'))

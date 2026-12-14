@@ -21,13 +21,16 @@ end=s.index('<details>',start)
 activity='Because trust me, I code apparently isn\'t an accepted portfolio format.\n\n'
 for provider,name in [('github','GitHub'),('leetcode','LeetCode')]:
     target=URL+'?provider='+provider+'#dragon'
-    activity+=f'### {name} streak and activity\n\n<a href="{target}">\n<picture>\n  <source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/aot/live/{provider}-calendar-mobile.svg">\n  <source media="(max-width:600px)" srcset="assets/aot/live/{provider}-snake-mobile.svg">\n  <source media="(prefers-reduced-motion:reduce)" srcset="assets/aot/live/{provider}-calendar.svg">\n  <img src="assets/aot/live/{provider}-snake.svg" width="1200" alt="{name} current streak, longest streak and growing activity summon. Click to guide with mouse or touch.">\n</picture>\n</a>\n\n[Guide the {name} summon]({target}) / Pause, replay, step and change speed. Hover active days for dates and counts.\n\n'
+    activity+=f'### {name} streak and activity\n\n<a href="{target}">\n<picture>\n  <source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/aot/live/{provider}-calendar-mobile.svg">\n  <source media="(max-width:600px)" srcset="assets/aot/live/{provider}-snake-mobile.svg">\n  <source media="(prefers-reduced-motion:reduce)" srcset="assets/aot/live/{provider}-calendar.svg">\n  <img src="assets/aot/live/{provider}-snake.svg" width="1200" alt="{name} current streak, longest streak and growing Kurama Nine-Tailed Fox. Click to guide with mouse or touch.">\n</picture>\n</a>\n\n[Guide Kurama through {name}]({target}) / Pause, replay, step and change speed. Hover active days for dates and counts.\n\n'
 activity+='<sub>Public data refreshes every six hours while the configured Windows PC and user session are available. Fetch times appear on the boards. Streaks use UTC; LeetCode totals count submissions, including repeated attempts. Mouse and touch controls run on the linked public page.</sub>\n\n'
 s=s[:start]+activity+s[end:]
 start=s.index('Every section heading and project heading uses')
 end=s.index('[Classic theme,',start)
 s=s[:start]+'Each of the five project frames has its own unique title GIF, with three other GIFs in the personal and activity sections. No clip is repeated. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
 s=s.replace('(scripts/CLASSIC_THEME.md)','(scripts/NARUTO_LIVE.md)')
+s=s.replace('My ninja way is shipping useful things. My compiler has filed a restraining order.', 'Genin skills. Hokage-level browser tabs. My shadow clones also blame the cache.')
+s=s.replace('Outside that sentence, my development process involves ambitious ideas, an unreasonable number of browser tabs, and politely asking a stack trace what its problem is.', 'My development process is mostly calling a bug a training arc and hoping the next episode fixes it.')
+s=s.replace('Talk-no-jutsu does not work on TypeScript. Apparently it wants actual types. Unreasonable.', 'Talk-no-jutsu failed. TypeScript has chosen violence.')
 # Replace first-frame screenshots with completed vector artwork and real phone layouts.
 def polished_picture(name,alt,width=1400):
     base='assets/naruto/polished/'+name
@@ -50,7 +53,8 @@ for project in projects:
     data=json.loads((ROOT/(base+'.json')).read_text(encoding='utf-8'))
     width,height=data['delivered_dimensions'];display_height=round(280*height/width)
     card='\n<table width="100%">\n<tr><td>\n'
-    card+=f'<p><sub>{escape(project["category"].upper())}</sub></p>\n<h3>{escape(project["title"])}</h3>\n'
+    icon='assets/naruto/icons/'+project['id']
+    card+=f'<p><sub>{escape(project["category"].upper())}</sub></p>\n<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="{icon}-still.svg"><img src="{icon}.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; {escape(project["title"])}</h3>\n'
     card+=f'<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="{base}.png"><img src="{gif}" width="280" height="{display_height}" alt="{escape(project["gif_alt"])} / {escape(project["title"])} title animation" loading="lazy"></picture></p>\n'
     card+=f'<p><strong>{escape(project["lead"])}</strong></p>\n<p>{escape(project["intro"])}</p>\n<ul>\n'
     for feature in project['features']:
