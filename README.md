@@ -51,16 +51,16 @@ My development process is mostly calling a bug a training arc and hoping the nex
 <h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/family-guard-still.svg"><img src="assets/naruto/icons/family-guard.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; Family Guard</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/refined/naruto-laugh-clean.png"><img src="assets/naruto/refined/naruto-laugh-clean.gif" width="280" height="156" alt="Naruto laughing in a clean, subtitle-free reaction / Family Guard title animation" loading="lazy"></picture></p>
 <p><strong>A connected platform for family digital wellbeing.</strong></p>
+<p><strong>Built with:</strong> Flutter · Dart · Android · SQLite · Supabase</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>View source</strong></a></p>
+<details>
+<summary><strong>Full project details, features and preview</strong></summary>
 <p>Family Guard pairs a parent dashboard with an Android child application to help families manage device use through child-specific controls, clear activity views, and positive daily routines. The parent experience brings monitoring and configuration together; the child experience combines protection features with tasks, rewards, learning activities, and animated companions.</p>
 <ul>
 <li><strong>Family controls:</strong> website and content-category filtering, app blocking, daily limits, and location/geofence views for the selected child.</li>
 <li><strong>Child engagement:</strong> task deadlines, parent-approved time rewards, focus activities, optional shared check-ins, and selectable animated companions.</li>
 <li><strong>Application architecture:</strong> Android VPN and accessibility services support device controls; a local SQLite event queue connects to Supabase authentication, database, and realtime features.</li>
 </ul>
-<p><strong>Built with:</strong> Flutter · Dart · Android · SQLite · Supabase</p>
-<p><a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-"><strong>View source</strong></a></p>
-<details>
-<summary><strong>Project preview and implementation notes</strong></summary>
 <p align="center"><a href="assets/family-guard-ui-demo.png"><img src="assets/family-guard-ui-demo.png" width="280" alt="Family Guard&#x27;s real Flutter widgets: companion, learning quest, focus timer, and screen-time activity charts." loading="lazy"></a></p>
 <p><a href="assets/family-guard-ui-demo.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="assets/family-guard-ui-demo.gif">Open project walkthrough</a></p>
 <p><sub>The recording uses real Flutter widgets with sample data. Android device services and cloud synchronization are outside this UI recording.</sub></p>
@@ -75,16 +75,16 @@ My development process is mostly calling a bug a training arc and hoping the nex
 <h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/easata-still.svg"><img src="assets/naruto/icons/easata.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; EASATA</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/sasuke-chidori.png"><img src="assets/naruto/live/sasuke-chidori.gif" width="280" height="157" alt="Sasuke activating Chidori / EASATA title animation" loading="lazy"></picture></p>
 <p><strong>From a transaction-risk signal to an explainable review and response.</strong></p>
+<p><strong>Built with:</strong> React · TypeScript · FastAPI · CatBoost · SHAP · SQLite</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/EASATA"><strong>View source</strong></a> &nbsp; / &nbsp; <a href="https://easata.onrender.com/"><strong>Open live demo</strong></a></p>
+<details>
+<summary><strong>Full project details, features and preview</strong></summary>
 <p>EASATA is a transaction-risk demonstration that connects suspicious-payment analysis, supporting explanations, analyst review, and customer verification in one workflow. It explores how a risk system can help a reviewer understand an alert and follow the next steps, rather than presenting an isolated score.</p>
 <ul>
 <li><strong>Risk and explanation:</strong> point-in-time customer features, CatBoost scoring, verified reason templates, and SHAP-based analyst explanations; anomaly signals are presented separately.</li>
 <li><strong>Review and response:</strong> payment scenarios, alert investigation, customer verification, simulated account actions, case management, and an audit trail.</li>
 <li><strong>Clear interpretation:</strong> synthetic transaction data and simulated outcomes; a flagged score supports review and is not proof of fraud.</li>
 </ul>
-<p><strong>Built with:</strong> React · TypeScript · FastAPI · CatBoost · SHAP · SQLite</p>
-<p><a href="https://github.com/asuwathkumaresh07-cyber/EASATA"><strong>View source</strong></a> &nbsp; / &nbsp; <a href="https://easata.onrender.com/"><strong>Open live demo</strong></a></p>
-<details>
-<summary><strong>Project preview and implementation notes</strong></summary>
 <p align="center"><a href="assets/easata-ui-demo.png"><img src="assets/easata-ui-demo.png" width="280" alt="EASATA&#x27;s frontend simulation moves through dashboard, payment scenarios, flagged results, and supporting risk explanations." loading="lazy"></a></p>
 <p><a href="assets/easata-ui-demo.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://easata.onrender.com/">Open project walkthrough</a></p>
 <p><sub>The recording demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub></p>
@@ -109,16 +109,16 @@ The original plan was to finish one project. The original plan is no longer avai
 <h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/recallmind-still.svg"><img src="assets/naruto/icons/recallmind.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; RecallMind</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/live/kakashi-reading.png"><img src="assets/naruto/live/kakashi-reading.gif" width="280" height="112" alt="Kakashi reading his book / RecallMind title animation" loading="lazy"></picture></p>
 <p><strong>A study workflow built around the learner&#x27;s own material.</strong></p>
+<p><strong>Built with:</strong> Flutter · Dart · SQLite</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/recallmind"><strong>View source</strong></a> &nbsp; / &nbsp; <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><strong>Open live demo</strong></a></p>
+<details>
+<summary><strong>Full project details, features and preview</strong></summary>
 <p>RecallMind turns imported notes into study plans, quizzes, flashcards, summaries, and additional study aids. Learners can move from source material to structured practice, inspect supporting passages, and track progress through a locally stored study library.</p>
 <ul>
 <li><strong>Import and organize:</strong> paste notes or import TXT, Markdown, and text from Word documents.</li>
 <li><strong>Practice and verify:</strong> source-linked questions and answers, quiz history, spaced-repetition cards, and study-plan completion.</li>
 <li><strong>Choose a generation mode:</strong> source extraction works without an API key; optional OpenAI or Gemini generation uses the learner&#x27;s configured provider and key.</li>
 </ul>
-<p><strong>Built with:</strong> Flutter · Dart · SQLite</p>
-<p><a href="https://github.com/asuwathkumaresh07-cyber/recallmind"><strong>View source</strong></a> &nbsp; / &nbsp; <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/"><strong>Open live demo</strong></a></p>
-<details>
-<summary><strong>Project preview and implementation notes</strong></summary>
 <p align="center"><a href="assets/dragonball/project-stills/recallmind.png"><img src="assets/dragonball/project-stills/recallmind.png" width="280" alt="Actual RecallMind workflow: import notes, request study materials, generate a study set, and take a quiz." loading="lazy"></a></p>
 <p><a href="assets/dragonball/project-stills/recallmind.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://asuwathkumaresh07-cyber.github.io/recallmind/">Open project walkthrough</a></p>
 </details>
@@ -132,16 +132,16 @@ The original plan was to finish one project. The original plan is no longer avai
 <h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/cybersentinel-still.svg"><img src="assets/naruto/icons/cybersentinel.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; CyberSentinel</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/cybersentinel.png"><img src="assets/naruto/projects/cybersentinel.gif" width="280" height="137" alt="Itachi observing with Sharingan / CyberSentinel title animation" loading="lazy"></picture></p>
 <p><strong>An evidence-focused workspace for brand impersonation and phishing investigations.</strong></p>
+<p><strong>Built with:</strong> Python · Streamlit · FastAPI · SQLite</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel"><strong>View source</strong></a></p>
+<details>
+<summary><strong>Full project details, features and preview</strong></summary>
 <p>CyberSentinel helps an analyst move from lookalike-domain discovery to investigation, risk assessment, and a reviewable response. It keeps supporting observations alongside findings so the reviewer can understand both the signals that were collected and the evidence that is still missing.</p>
 <ul>
 <li><strong>Discover:</strong> certificate signals, historical certificate-transparency records, and generated domain variants.</li>
 <li><strong>Investigate:</strong> DNS, HTTP, TLS, WHOIS/RDAP, page screenshots, credential-form signals, and perceptual image similarity.</li>
 <li><strong>Review and report:</strong> severity and confidence breakdowns, analyst decisions, PDF evidence reports, and prepared registrar notices.</li>
 </ul>
-<p><strong>Built with:</strong> Python · Streamlit · FastAPI · SQLite</p>
-<p><a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel"><strong>View source</strong></a></p>
-<details>
-<summary><strong>Project preview and implementation notes</strong></summary>
 <p align="center"><a href="assets/naruto/cybersentinel.png"><img src="assets/naruto/cybersentinel.png" width="280" alt="Illustrated CyberSentinel workflow: discover domains, investigate evidence, assess risk, and prepare a response with analyst review." loading="lazy"></a></p>
 <p><a href="assets/naruto/cybersentinel.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/CyberSentinel">Open project walkthrough</a></p>
 <p><sub>Workflow animation is illustrative, not live monitoring telemetry.</sub></p>
@@ -156,16 +156,16 @@ The original plan was to finish one project. The original plan is no longer avai
 <h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/icons/daywell-still.svg"><img src="assets/naruto/icons/daywell.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; Daywell</h3>
 <p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/projects/daywell.png"><img src="assets/naruto/projects/daywell.gif" width="280" height="158" alt="Rock Lee giving a thumbs-up / Daywell title animation" loading="lazy"></picture></p>
 <p><strong>Personal planning and focus support with optional on-device AI.</strong></p>
+<p><strong>Built with:</strong> Flutter · Dart · SQLite · llama.cpp / llamadart</p>
+<p><a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow"><strong>View source</strong></a></p>
+<details>
+<summary><strong>Full project details, features and preview</strong></summary>
 <p>Daywell brings tasks, focus sessions, progress tracking, and an animated companion into a Flutter application. An optional downloaded language model generates short task steps locally, allowing the planning flow to run without a cloud API request after the model is installed.</p>
 <ul>
 <li><strong>Plan and execute:</strong> editable tasks and subtasks, categories, search, focus timers, and short or long breaks.</li>
 <li><strong>Keep progress visible:</strong> persistent streaks, once-only task rewards, milestone badges, and bonus-break redemptions.</li>
 <li><strong>Local assistance:</strong> SQLite storage and on-device task suggestions, with an explicitly identified built-in fallback when the model is unavailable or its output is unusable.</li>
 </ul>
-<p><strong>Built with:</strong> Flutter · Dart · SQLite · llama.cpp / llamadart</p>
-<p><a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow"><strong>View source</strong></a></p>
-<details>
-<summary><strong>Project preview and implementation notes</strong></summary>
 <p align="center"><a href="assets/naruto/daywell.png"><img src="assets/naruto/daywell.png" width="280" alt="Daywell&#x27;s recorded dashboard with an animated procedural 3D companion and responsive controls." loading="lazy"></a></p>
 <p><a href="assets/naruto/daywell.png">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="https://github.com/asuwathkumaresh07-cyber/FocusFlow">Open project walkthrough</a></p>
 </details>

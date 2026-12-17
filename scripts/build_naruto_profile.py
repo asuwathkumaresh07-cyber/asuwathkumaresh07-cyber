@@ -56,13 +56,15 @@ for project in projects:
     icon='assets/naruto/icons/'+project['id']
     card+=f'<p><sub>{escape(project["category"].upper())}</sub></p>\n<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="{icon}-still.svg"><img src="{icon}.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; {escape(project["title"])}</h3>\n'
     card+=f'<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="{base}.png"><img src="{gif}" width="280" height="{display_height}" alt="{escape(project["gif_alt"])} / {escape(project["title"])} title animation" loading="lazy"></picture></p>\n'
-    card+=f'<p><strong>{escape(project["lead"])}</strong></p>\n<p>{escape(project["intro"])}</p>\n<ul>\n'
-    for feature in project['features']:
-        card+=f'<li><strong>{escape(feature["label"])}:</strong> {escape(feature["text"])}</li>\n'
-    card+=f'</ul>\n<p><strong>Built with:</strong> {escape(project["stack"])}</p>\n'
+    card+=f'<p><strong>{escape(project["lead"])}</strong></p>\n'
+    card+=f'<p><strong>Built with:</strong> {escape(project["stack"])}</p>\n'
     card+=f'<p><a href="{project["repository"]}"><strong>View source</strong></a>'
     if project['demo']:card+=f' &nbsp; / &nbsp; <a href="{project["demo"]}"><strong>Open live demo</strong></a>'
-    card+='</p>\n<details>\n<summary><strong>Project preview and implementation notes</strong></summary>\n'
+    card+='</p>\n<details>\n<summary><strong>Full project details, features and preview</strong></summary>\n'
+    card+=f'<p>{escape(project["intro"])}</p>\n<ul>\n'
+    for feature in project['features']:
+        card+=f'<li><strong>{escape(feature["label"])}:</strong> {escape(feature["text"])}</li>\n'
+    card+='</ul>\n'
     card+=f'<p align="center"><a href="{project["preview"]}"><img src="{project["preview"]}" width="280" alt="{escape(project["preview_alt"])}" loading="lazy"></a></p>\n'
     card+=f'<p><a href="{project["preview"]}">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="{project["preview_href"]}">Open project walkthrough</a></p>\n'
     for note in project['notes']:card+=f'<p><sub>{escape(note)}</sub></p>\n'

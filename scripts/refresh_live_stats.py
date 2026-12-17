@@ -66,6 +66,16 @@ def fetch_github(username,today):
     return result
 
 
+def validate_github_refresh(counts, previous, today):
+    """Retain a verified snapshot when an upstream response erases recent history."""
+    start=today-timedelta(days=364)
+    recent=lambda day: str(start)<=day<=str(today)
+    if any(value>0 for day,value in counts.items() if recent(day)):
+        return
+    if any(value>0 for day,value in previous.get('submissions',{}).items() if recent(day)):
+        raise ValueError('GitHub returned an unexpected all-zero calendar; the previous verified snapshot was retained.')
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--fixture',action='store_true')
@@ -80,6 +90,8 @@ def main():
         else:
             if provider=='GITHUB':
                 counts=fetch_github(user,today)
+                if dest.exists():
+                    validate_github_refresh(counts,json.loads(dest.read_text(encoding='utf-8')),today)
             else:
                 counts=fetch_calendar(user,today.year-1)
                 counts.update(fetch_calendar(user,today.year))
