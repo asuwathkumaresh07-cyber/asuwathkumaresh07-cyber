@@ -12,26 +12,61 @@ def growth(eaten):
     return 1 + .55 * eaten / (eaten + 32)
 
 
-def tail_points(index, travel):
-    angle = math.pi - .58 + index * 1.16 / 8
-    length = 48 + 5 * math.sin(index / 8 * math.pi)
+def tail_center(index, travel, t):
+    """A curved centreline with a wave that grows from the hip to the tip."""
+    angle = math.pi - .84 + index * 1.68 / 8
+    length = 48 + 11 * math.sin(index / 8 * math.pi) + (index % 3) * 2
+    bx, by = -44, -12 + (index - 4) * .42
     dx, dy = math.cos(angle) * length, math.sin(angle) * length
     nx, ny = -math.sin(angle), math.cos(angle)
-    swish = math.sin(travel * .68 - index * .47) * 3.2
-    bx, by = -44, -12 + (index - 4) * .36
-    tx, ty = bx + dx + nx * swish, by + dy + ny * swish
-    return [(bx - nx * 1.9, by - ny * 1.9),
-            (bx + dx * .4 - nx * 3.8, by + dy * .4 - ny * 3.8),
-            (tx - dx * .16 - nx * 3.8, ty - dy * .16 - ny * 3.8), (tx, ty),
-            (tx - dx * .12 + nx * 3.2, ty - dy * .12 + ny * 3.2),
-            (bx + dx * .35 + nx * 3.4, by + dy * .35 + ny * 3.4),
-            (bx + nx * 1.9, by + ny * 1.9)]
+    phase = travel * .48 - index * .63
+    bend = (9 + (index % 2) * 3) * math.sin(index * 1.08 + .7)
+    p0 = (bx, by)
+    p1 = (bx - 15, by + (index - 4) * .8)
+    p2 = (bx + dx * .68 + nx * bend, by + dy * .68 + ny * bend)
+    p3 = (bx + dx, by + dy)
+    u = 1 - t
+    x = u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0]
+    y = u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1]
+    wave = math.sin(t * math.pi * 2.6 - phase) * 7.5 * math.sin(t*math.pi*.8) * t**.7 + math.sin(phase)*2*t**3
+    return x + nx * wave, y + ny * wave
+
+
+def tail_outline(index, travel):
+    """Closed, sampled fur-tail outline shared by SVG and raster GIF renderers."""
+    left, right = [], []
+    for step in range(21):
+        t = step / 20
+        x, y = tail_center(index, travel, t)
+        a = tail_center(index, travel, max(0, t-.008))
+        b = tail_center(index, travel, min(1, t+.008))
+        dx, dy = b[0]-a[0], b[1]-a[1]
+        magnitude = math.hypot(dx, dy) or 1
+        nx, ny = -dy/magnitude, dx/magnitude
+        # A narrow root, plush middle and soft rounded pointed tip.
+        radius = .22 + 2.5*(1-t) + 3.6*math.sin(math.pi*t)**.8
+        radius *= 1 + .035*math.sin(t*math.pi*8 + index)
+        left.append((x+nx*radius, y+ny*radius))
+        right.append((x-nx*radius, y-ny*radius))
+    return left + list(reversed(right))
+
+
+def tail_points(index, travel):
+    """Compatibility alias; returns the complete sampled outline."""
+    return tail_outline(index, travel)
 
 
 def tail_path(index, travel):
-    p = tail_points(index, travel)
-    point = lambda at: f'{p[at][0]:.2f},{p[at][1]:.2f}'
-    return f'M{point(0)}C{point(1)} {point(2)} {point(3)}C{point(4)} {point(5)} {point(6)}Z'
+    points = tail_outline(index, travel)
+    # Smooth periodic Catmull-Rom outline converted to cubic Bezier segments.
+    path = f'M{points[0][0]:.2f},{points[0][1]:.2f}'
+    n = len(points)
+    for i in range(n):
+        a,b,c,d = points[(i-1)%n],points[i],points[(i+1)%n],points[(i+2)%n]
+        c1 = (b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6)
+        c2 = (c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6)
+        path += f'C{c1[0]:.2f},{c1[1]:.2f} {c2[0]:.2f},{c2[1]:.2f} {c[0]:.2f},{c[1]:.2f}'
+    return path+'Z'
 
 
 @lru_cache(maxsize=1)
@@ -60,7 +95,7 @@ def render_fox(frames, ox, oy, pitch, size, duration, key_times, animated=True):
         dx=target[0]-frame['head'][0]
         if dx:facing=1 if dx>0 else -1
         facings.append(f'{facing} 1')
-    scales=[f'{.63*pitch/21*growth(f["eaten"]):.4f}' for f in source_frames]
+    scales=[f'{.70*pitch/21*growth(f["eaten"]):.4f}' for f in source_frames]
     s=['<defs><linearGradient id="kurama-tail" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc369"/><stop offset=".45" stop-color="#ff8a1f"/><stop offset="1" stop-color="#b84e15"/></linearGradient></defs>']
     # A faint chakra trace explains the route's logical occupied cells.
     if animated:

@@ -26,7 +26,7 @@ activity+='<sub>Public data refreshes every six hours while the configured Windo
 s=s[:start]+activity+s[end:]
 start=s.index('Every section heading and project heading uses')
 end=s.index('[Classic theme,',start)
-s=s[:start]+'Each of the five project frames has its own unique title GIF, with three other GIFs in the personal and activity sections. No clip is repeated. The cover and ID remain static. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
+s=s[:start]+'Each of the five project frames has its own unique title GIF, with three other GIFs in the personal and activity sections. No clip is repeated. Every displayed visual is a GIF, including the animated cover, ID, icons and streak boards. The activity boards animate as SVGs; their linked page provides mouse and touch guidance. Reduced-motion alternatives are included.\n\nAuthored graphics use orange, ink-black and parchment. Project explanations remain professional; the personal sections contain the sarcasm. The ID is a fan-themed developer card.\n\n'+s[end:]
 s=s.replace('(scripts/CLASSIC_THEME.md)','(scripts/NARUTO_LIVE.md)')
 s=s.replace('My ninja way is shipping useful things. My compiler has filed a restraining order.', 'Genin skills. Hokage-level browser tabs. My shadow clones also blame the cache.')
 s=s.replace('Outside that sentence, my development process involves ambitious ideas, an unreasonable number of browser tabs, and politely asking a stack trace what its problem is.', 'My development process is mostly calling a bug a training arc and hoping the next episode fixes it.')
@@ -35,7 +35,7 @@ s=s.replace('Talk-no-jutsu does not work on TypeScript. Apparently it wants actu
 def polished_picture(name,alt,width=1400):
     base='assets/naruto/polished/'+name
     return f'<picture>\n  <source media="(max-width:600px)" srcset="{base}-mobile.svg">\n  <img src="{base}.svg" width="{width}" alt="{alt}">\n</picture>'
-s=re.sub(r'<picture>.*?</picture>',lambda m:polished_picture('hero','Asuwath Kumaresh: software, security and applied AI. Static Naruto, Sasuke and Kakashi fan artwork.'),s,count=1,flags=re.S)
+s=re.sub(r'<picture>.*?</picture>',lambda m:polished_picture('hero','Asuwath Kumaresh: software, security and applied AI. Animated Naruto, Sasuke and Kakashi cover artwork.'),s,count=1,flags=re.S)
 def polished_heading(m):
     block=m.group(0)
     found=re.search(r'assets/classic/headings/([a-z-]+)\.png',block)
@@ -83,14 +83,17 @@ def after_heading(key,content):
     end=s.index('</h2>',start)+len('</h2>')
     s=s[:end]+'\n\n'+content+s[end:]
 after_heading('about',live_gif('shikamaru-reaction','Shikamaru scratching his head with a confused sweat-drop reaction',130,'Me, reviewing code I wrote yesterday.'))
-after_heading('activity',live_gif('naruto-rasengan','Naruto forming a spinning Rasengan',300,'Charging chakra. The contribution graph calls it consistency.'))
+after_heading('training',live_gif('naruto-rasengan','Naruto forming a spinning Rasengan',300,'Training arc: keep the chakra, read the error.'))
+after_heading('activity','<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/gif/kurama-showcase-still.gif"><img src="assets/naruto/gif/kurama-showcase.gif" width="560" height="400" alt="Kurama with nine full flowing tails and breathing chakra animation"></picture></p>\n\n')
 # Multiple animated clips are intentional. Each file and its content must be unique.
+from gif_profile_assets import finalize
+s=finalize(s)
 gifs=re.findall(r'<img\b[^>]*src="([^"]+\.gif)"',s)
-assert len(gifs)==8 and len(set(gifs))==8
+assert len(gifs)==len(set(gifs))
 import hashlib
 assert len({hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in gifs})==len(gifs)
 assert not re.search(r'<img\b[^>]*src="[^"]+\.webp"',s)
 for p in re.findall(r'(?:src|srcset)="([^"#]+)"',s):
     if not p.startswith('http'):assert (ROOT/p).is_file(),p
 (ROOT/'README.md').write_text(s,encoding='utf-8',newline='\n')
-print('Naruto profile built: five complete project frames with unique GIFs, eight distinct clips total.')
+print('Naruto profile built: every displayed visual is a unique animated GIF.')

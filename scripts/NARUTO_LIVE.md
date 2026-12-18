@@ -40,3 +40,11 @@ Each project has a semantic animated SVG icon and a static alternative, generate
 The fox body was generated with the built-in imagegen tool. Its full-resolution alpha master and [prompt/provenance](../assets/naruto/refined/kurama-body.provenance.json) are under `assets/naruto/refined`. The optimized runtime copy is `assets/aot/live/kurama-body.png`, included in the existing scheduled sparse checkout. The SVG renderer is `kurama_art.py`.
 
 An unexpectedly empty GitHub calendar is checked against recent recorded history before replacing a saved snapshot. When a positive snapshot is retained, its original date and fetch time stay intact, the SVG says SAVED SNAPSHOT, and the live page labels the upstream calendar as empty. New accounts and genuinely expired histories can still have zero activity. A later successful nonempty refresh resumes the normal display.
+
+## GIF-only display and flowing Kurama
+
+All displayed profile images and reduced-motion alternatives are GIF files. Normal visuals have multiple changing frames; still GIFs are used only when reduced motion is requested. SVG and PNG assets remain editable sources, not displayed profile images. Shields badges are represented by plain text. Full project recordings use their original GIF demonstrations.
+
+Rebuild the graphic animations with `python scripts/render_gif_assets.py --rasterize`, the text-free large fox portrait with `python scripts/render_kurama_showcase.py`, then run `python scripts/gif_activity.py` and `python scripts/build_naruto_profile.py`. Pillow is installed in the scheduled Windows Python runtime; scheduled activity refresh now regenerates the GIF boards as well as compatibility SVGs.
+
+Kurama has nine wider, independently curling S-shaped tails with waves travelling towards their tips. The new animated portrait makes the fur, paws and tail shape visible at a larger size. Calendar movement, food-based growth, upright turns and pause controls are retained. Every GIF is used once per page.

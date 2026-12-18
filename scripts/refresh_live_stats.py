@@ -91,7 +91,15 @@ def main():
             if provider=='GITHUB':
                 counts=fetch_github(user,today)
                 if dest.exists():
-                    validate_github_refresh(counts,json.loads(dest.read_text(encoding='utf-8')),today)
+                    previous=json.loads(dest.read_text(encoding='utf-8'))
+                    try:
+                        validate_github_refresh(counts,previous,today)
+                    except ValueError:
+                        previous['verification_status']='retained_snapshot'
+                        previous['upstream_checked_at']=fetched
+                        previous['upstream_note']='GitHub returned an empty calendar; showing the last recorded snapshot with its original timestamp.'
+                        snapshots.append(previous)
+                        continue
             else:
                 counts=fetch_calendar(user,today.year-1)
                 counts.update(fetch_calendar(user,today.year))
@@ -112,6 +120,8 @@ def main():
                 svg=render_activity(user,counts,day,metrics,animated,snapshot['fetched_at'],mobile,provider)
                 (OUT/name).write_text(svg,encoding='utf-8',newline='\n')
         (OUT/(provider.lower()+'.json')).write_text(json.dumps(snapshot,indent=2)+'\n',encoding='utf-8',newline='\n')
+        from gif_activity import write_activity_gifs
+        write_activity_gifs(snapshot,OUT)
         print(provider,user,metrics,flush=True)
 
 

@@ -45,20 +45,28 @@ function wavyPoint(lag){
 function bodySection(lag){const p=pixel(wavyPoint(lag)),a=pixel(wavyPoint(Math.max(0,lag-.06))),b=pixel(wavyPoint(lag+.06)),dx=a[0]-b[0],dy=a[1]-b[1],m=Math.hypot(dx,dy)||1;return{p,n:[-dy/m,dx/m],angle:Math.atan2(dy,dx),r:6.5*Math.min(1,Math.max(0,(sim.length-lag)/.85))}}
 const pixel=p=>[OX+p[0]*PITCH+7,OY+p[1]*PITCH+7];
 function star(x,y,r){ctx.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.42:r;const px=x+Math.cos(a)*rr,py=y+Math.sin(a)*rr;if(i===0)ctx.moveTo(px,py);else ctx.lineTo(px,py)}ctx.closePath();ctx.fill()}
-function kuramaTail(index,travel){
- const angle=Math.PI-.58+index*1.16/8,length=48+5*Math.sin(index/8*Math.PI),dx=Math.cos(angle)*length,dy=Math.sin(angle)*length,nx=-Math.sin(angle),ny=Math.cos(angle),swish=Math.sin(travel*.68-index*.47)*3.2,bx=-44,by=-12+(index-4)*.36,tx=bx+dx+nx*swish,ty=by+dy+ny*swish;
- return[[bx-nx*1.9,by-ny*1.9],[bx+dx*.4-nx*3.8,by+dy*.4-ny*3.8],[tx-dx*.16-nx*3.8,ty-dy*.16-ny*3.8],[tx,ty],[tx-dx*.12+nx*3.2,ty-dy*.12+ny*3.2],[bx+dx*.35+nx*3.4,by+dy*.35+ny*3.4],[bx+nx*1.9,by+ny*1.9]];
+function kuramaTailCenter(index,travel,t){
+ const angle=Math.PI-.84+index*1.68/8,length=48+11*Math.sin(index/8*Math.PI)+(index%3)*2,bx=-44,by=-12+(index-4)*.42,dx=Math.cos(angle)*length,dy=Math.sin(angle)*length,nx=-Math.sin(angle),ny=Math.cos(angle),phase=travel*.48-index*.63,bend=(9+(index%2)*3)*Math.sin(index*1.08+.7),u=1-t;
+ const p0=[bx,by],p1=[bx-15,by+(index-4)*.8],p2=[bx+dx*.68+nx*bend,by+dy*.68+ny*bend],p3=[bx+dx,by+dy];
+ const x=u*u*u*p0[0]+3*u*u*t*p1[0]+3*u*t*t*p2[0]+t*t*t*p3[0],y=u*u*u*p0[1]+3*u*u*t*p1[1]+3*u*t*t*p2[1]+t*t*t*p3[1],wave=Math.sin(t*Math.PI*2.6-phase)*7.5*Math.sin(t*Math.PI*.8)*Math.pow(t,.7)+Math.sin(phase)*2*Math.pow(t,3);
+ return[x+nx*wave,y+ny*wave];
 }
+function kuramaTail(index,travel){
+ const left=[],right=[];
+ for(let step=0;step<=20;step++){const t=step/20,[x,y]=kuramaTailCenter(index,travel,t),a=kuramaTailCenter(index,travel,Math.max(0,t-.008)),b=kuramaTailCenter(index,travel,Math.min(1,t+.008)),dx=b[0]-a[0],dy=b[1]-a[1],m=Math.hypot(dx,dy)||1,nx=-dy/m,ny=dx/m,r=(.22+2.5*(1-t)+3.6*Math.pow(Math.sin(Math.PI*t),.8))*(1+.035*Math.sin(t*Math.PI*8+index));left.push([x+nx*r,y+ny*r]);right.push([x-nx*r,y-ny*r])}
+ return left.concat(right.reverse());
+}
+
 function drawFoxFallback(){
  ctx.fillStyle='#ff8a1f';ctx.strokeStyle='#632b14';ctx.lineWidth=1.1;const body=new Path2D('M-43-10Q-33-21-18-13L-9-17 0-14 5-18 5-6 12-1 8 6-3 8-13 3-18 11-27 11-32 4-40 9-48 9-46 1Z');ctx.fill(body);ctx.stroke(body);const legs=new Path2D('m-41 1-7 16h8l10-17m9 0 3 17h8l-2-18');ctx.fillStyle='#df671c';ctx.fill(legs);ctx.stroke(legs);const ears=new Path2D('M-6-12-7-23 1-15m1 2 7-9-2 16');ctx.fillStyle='#ff8a1f';ctx.fill(ears);ctx.stroke(ears);ctx.fillStyle='#f4e2b4';ctx.fill(new Path2D('m-5-10 7 5-7 2m1 5 10 1-8 4'));ctx.fillStyle='#251b1a';ctx.fill(new Path2D('m-1-8 5 1-3 3Z'));ctx.beginPath();ctx.arc(10,-1,1.6,0,Math.PI*2);ctx.fill();
 }
 function drawDragon(time){
  // The collision body remains a faint chakra trail; the creature is one upright fox.
  ctx.save();ctx.beginPath();sim.body.forEach((point,i)=>{const p=pixel(point);i?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.strokeStyle='#ff8a1f2b';ctx.lineWidth=2.2;ctx.lineCap='round';ctx.setLineDash([2,4]);ctx.stroke();ctx.restore();
- const travel=sim.steps+(pending?progress:0),p=pixel(trailPoint(0)),facing=pending&&pending[0]!==sim.body[0][0]?Math.sign(pending[0]-sim.body[0][0]):foxFacing,scale=.63*PITCH/21*foxGrowth(sim.eaten);
+ const travel=sim.steps+(pending?progress:0),p=pixel(trailPoint(0)),facing=pending&&pending[0]!==sim.body[0][0]?Math.sign(pending[0]-sim.body[0][0]):foxFacing,scale=.70*PITCH/21*foxGrowth(sim.eaten);
  ctx.save();ctx.translate(...p);ctx.scale(facing*scale,scale);
  const paint=ctx.createLinearGradient(0,-43,0,17);paint.addColorStop(0,'#ffc369');paint.addColorStop(.45,'#ff8a1f');paint.addColorStop(1,'#b84e15');
- for(let index=0;index<9;index++){const points=kuramaTail(index,travel);ctx.beginPath();ctx.moveTo(...points[0]);ctx.bezierCurveTo(...points[1],...points[2],...points[3]);ctx.bezierCurveTo(...points[4],...points[5],...points[6]);ctx.closePath();ctx.fillStyle=paint;ctx.fill();ctx.strokeStyle='#632b14';ctx.lineWidth=1.15;ctx.lineJoin='round';ctx.stroke()}
+ for(let index=0;index<9;index++){const points=kuramaTail(index,travel),n=points.length;ctx.beginPath();ctx.moveTo(...points[0]);for(let i=0;i<n;i++){const a=points[(i-1+n)%n],b=points[i],c=points[(i+1)%n],d=points[(i+2)%n];ctx.bezierCurveTo(b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6,...c)}ctx.closePath();ctx.fillStyle=paint;ctx.fill();ctx.strokeStyle='#632b14';ctx.lineWidth=1.05;ctx.lineJoin='round';ctx.stroke()}
  if(dragonArt.fox)ctx.drawImage(dragonArt.fox,-56,-24,68,34);else drawFoxFallback();ctx.restore();
  if(innerWidth<650&&performance.now()>panHold){const target=p[0]*canvas.clientWidth/canvas.width-wrap.clientWidth*.5;wrap.scrollLeft=Math.max(0,Math.min(wrap.scrollWidth-wrap.clientWidth,target))}
 }
