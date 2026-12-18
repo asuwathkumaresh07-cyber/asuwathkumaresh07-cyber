@@ -14,9 +14,10 @@ def growth(eaten):
 
 def tail_center(index, travel, t):
     """A curved centreline with a wave that grows from the hip to the tip."""
-    angle = math.pi - .84 + index * 1.68 / 8
+    wag = math.sin(travel * .48) * .14
+    angle = math.pi - 1.03 + index * 2.06 / 8 + wag
     length = 48 + 11 * math.sin(index / 8 * math.pi) + (index % 3) * 2
-    bx, by = -44, -12 + (index - 4) * .42
+    bx, by = -44, -12 + (index - 4) * .32 + math.sin(travel * .96) * .6
     dx, dy = math.cos(angle) * length, math.sin(angle) * length
     nx, ny = -math.sin(angle), math.cos(angle)
     phase = travel * .48 - index * .63
@@ -28,7 +29,7 @@ def tail_center(index, travel, t):
     u = 1 - t
     x = u*u*u*p0[0] + 3*u*u*t*p1[0] + 3*u*t*t*p2[0] + t*t*t*p3[0]
     y = u*u*u*p0[1] + 3*u*u*t*p1[1] + 3*u*t*t*p2[1] + t*t*t*p3[1]
-    wave = math.sin(t * math.pi * 2.6 - phase) * 7.5 * math.sin(t*math.pi*.8) * t**.7 + math.sin(phase)*2*t**3
+    wave = math.sin(t * math.pi * 1.8 - phase) * 9 * math.sin(t*math.pi*.8) * t**.7 + math.sin(phase)*3.5*t**3
     return x + nx * wave, y + ny * wave
 
 

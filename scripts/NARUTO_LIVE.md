@@ -1,10 +1,12 @@
-# Naruto profile with live activity
+# Naruto profile and interactive activity
 
-The README uses a polished Naruto mission dossier design with a new static cover illustration, vector headings and responsive ID layouts. All five projects use the same single-column frame with a unique title GIF, complete professional summary, three feature groups, technology stack, source/demo links and an expandable preview. Eight different GIFs play throughout the profile. Each clip is used exactly once per page; the limit applies to repeats, not the total number of animations. Five GIFs belong to project headers; three remain in the personal and activity sections. Sasuke and Kakashi moved into EASATA and RecallMind rather than being repeated. The static fan ID is `assets/naruto/polished/shinobi-id.svg`, with a separate mobile composition. Its portrait comes from the new generated fan illustration.
+The README opens with the original classic animated Naruto dossier rather than the generated cover illustration. Desktop and phone compositions are actual GIFs, converted from the preserved 120-frame original. Each project has a full-width animated title banner and a unique anime clip in the same 480 by 270 frame, displayed at 360px. Project descriptions, features, stack and previews remain professional. Native single-column sections replace table containers, so GitHub does not shrink different project frames to different widths. Banners, the developer ID and activity boards use a common content width.
 
-GitHub and LeetCode activity use the existing scheduled public snapshots in `assets/aot/live`. SVG motion shows a growing summon following real active days. Clicking either board opens that provider on the public interactive page: hover dates, guide with mouse or touch, pause, replay, step or change speed. Interaction does not change real activity. Public refresh runs every six hours while the configured Windows PC and user session are available. UTC streaks and submission counts are labelled on the boards.
+Every displayed README visual is a GIF. Normal visuals contain changing frames; still GIFs are selected only for reduced-motion preferences. Source SVGs and PNGs remain editable assets. No GIF is embedded twice on either page. The companion source is mirrored in `companion/dragon-dev-dojo`.
 
-Rebuild the static artwork with `python scripts/prepare_naruto_polish.py`, then assemble the README with `python scripts/build_naruto_profile.py`. The cover was generated with the built-in imagegen tool; [full prompt and provenance](../assets/naruto/polished/cover-art.provenance.json) are included. Compatibility theme commands use this builder. `README.original.md` remains the unmodified original Naruto template. The companion source is mirrored in `companion/dragon-dev-dojo`.
+GitHub and LeetCode activity use public snapshots in `assets/aot/live`. GIF boards show the fox following actual active days; the linked public canvas supports mouse/touch guidance, pause, replay, stepping and speed controls. Growth follows real meals and interaction never changes recorded activity. The six-hour Windows refresh operates while the configured PC and user session are available. UTC dates, counts and source fetch times are labelled. Unexpectedly empty GitHub responses retain a dated positive snapshot and are explicitly labelled as saved; LeetCode refresh continues independently.
+
+Rebuild aligned media with `python scripts/prepare_aligned_media.py`, the large fox and internal motion sheet with `python scripts/render_kurama_showcase.py`, and activity boards with `python scripts/gif_activity.py`. Assemble the README with `python scripts/build_naruto_profile.py`. Generic authored heading/ID animations can be rebuilt with `python scripts/render_gif_assets.py --rasterize`.
 
 [Original Naruto media credits](CLASSIC_THEME.md) / [Dragon artwork and routing](DRAGON_ART.md) / [Project recording notes](PROJECT_PREVIEWS.md)
 
@@ -29,22 +31,10 @@ All four downloaded GIFs retain their native dimensions and original bytes, with
 
 The README uses one-column HTML table frames for GitHub compatibility. The public companion uses matching responsive cards, and places theme artwork in a separate well from actual project previews. All 15 feature descriptions, stack details and recording limitations are preserved in `naruto_projects.json`.
 
-## Kurama, live icons and clean footage
+## Kurama body and tail animation
 
-Both boards now show Kurama, the Nine-Tailed Fox, with exactly nine filled tails. Tail phase follows forward travel, so pause freezes its motion. Fox size grows with every active day eaten using `1 + 0.55 * eaten / (eaten + 32)`. A faint chakra trail shows the route's occupied cells. The safe planner, real counts and public JSON schema are preserved. Static board variants show the fox without animation.
+The nine tails have root wagging, travelling curves, thinner coat outlines and short fur highlights. A 64-pose sprite mesh moves each paw independently, lifts the feet, breathes through the chest and nods the head while preserving the connected fur coat. The same poses drive GIF exports and the live canvas. The runtime sprite sheet is `assets/aot/live/kurama-motion.png`; it is an internal canvas source, never displayed as a profile image.
 
-The captioned Family Guard GIF was replaced with a clean Naruto laugh. All used clips were checked across their sequences for subtitle or meme overlays; source watermarks and natural scene lettering are preserved. Every clip appears once per page. The original Naruto humour stays in the personal sections; project descriptions remain factual.
+The completed route holds its final recorded position and count while Kurama continues breathing and wagging. Pausing freezes the body and tails. Reduced motion selects still GIFs and stops the canvas pose clock. Nine tails, meal-based growth, safe routing and real counts are preserved.
 
-Each project has a semantic animated SVG icon and a static alternative, generated by `prepare_project_icons.py`. Frame accents match those icons while retaining the orange, ink and parchment theme.
-
-The fox body was generated with the built-in imagegen tool. Its full-resolution alpha master and [prompt/provenance](../assets/naruto/refined/kurama-body.provenance.json) are under `assets/naruto/refined`. The optimized runtime copy is `assets/aot/live/kurama-body.png`, included in the existing scheduled sparse checkout. The SVG renderer is `kurama_art.py`.
-
-An unexpectedly empty GitHub calendar is checked against recent recorded history before replacing a saved snapshot. When a positive snapshot is retained, its original date and fetch time stay intact, the SVG says SAVED SNAPSHOT, and the live page labels the upstream calendar as empty. New accounts and genuinely expired histories can still have zero activity. A later successful nonempty refresh resumes the normal display.
-
-## GIF-only display and flowing Kurama
-
-All displayed profile images and reduced-motion alternatives are GIF files. Normal visuals have multiple changing frames; still GIFs are used only when reduced motion is requested. SVG and PNG assets remain editable sources, not displayed profile images. Shields badges are represented by plain text. Full project recordings use their original GIF demonstrations.
-
-Rebuild the graphic animations with `python scripts/render_gif_assets.py --rasterize`, the text-free large fox portrait with `python scripts/render_kurama_showcase.py`, then run `python scripts/gif_activity.py` and `python scripts/build_naruto_profile.py`. Pillow is installed in the scheduled Windows Python runtime; scheduled activity refresh now regenerates the GIF boards as well as compatibility SVGs.
-
-Kurama has nine wider, independently curling S-shaped tails with waves travelling towards their tips. The new animated portrait makes the fur, paws and tail shape visible at a larger size. Calendar movement, food-based growth, upright turns and pause controls are retained. Every GIF is used once per page.
+The body artwork was generated with imagegen; the original [prompt and provenance](../assets/naruto/refined/kurama-body.provenance.json) remain included. The original generated entrance illustration is retained as an editable source but is no longer used at the entrance.

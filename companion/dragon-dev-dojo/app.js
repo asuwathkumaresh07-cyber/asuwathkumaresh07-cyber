@@ -10,7 +10,8 @@ const footageObserver=new IntersectionObserver(entries=>{for(const entry of entr
 videos.forEach(clip=>{footageObserver.observe(clip);clip.addEventListener('playing',focusMotion);clip.addEventListener('loadeddata',focusMotion)});document.addEventListener('visibilitychange',focusMotion);
 const canvas=$('#dragon-canvas'),ctx=canvas.getContext('2d'),wrap=$('.stage-wrap');
 new IntersectionObserver(entries=>{stageVisible=entries[0].intersectionRatio>=.55;focusMotion()},{threshold:[0,.55,1]}).observe(wrap);
-const dragonArt={fox:null};
+const dragonArt={fox:null,motion:null};let foxMotion=0;
+const motionSprite=new Image();motionSprite.onload=()=>dragonArt.motion=motionSprite;motionSprite.src="assets/kurama-motion.png";
 const dragonArtReady=new Promise(resolve=>{const sprite=new Image();sprite.onload=()=>{dragonArt.fox=sprite;resolve({source:'generated-kurama'})};sprite.onerror=()=>resolve({source:'vector-fallback'});sprite.src='assets/kurama-body.png'});
 let foxFacing=1;
 const foxGrowth=eaten=>1+.55*eaten/(eaten+32);
@@ -46,9 +47,9 @@ function bodySection(lag){const p=pixel(wavyPoint(lag)),a=pixel(wavyPoint(Math.m
 const pixel=p=>[OX+p[0]*PITCH+7,OY+p[1]*PITCH+7];
 function star(x,y,r){ctx.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.42:r;const px=x+Math.cos(a)*rr,py=y+Math.sin(a)*rr;if(i===0)ctx.moveTo(px,py);else ctx.lineTo(px,py)}ctx.closePath();ctx.fill()}
 function kuramaTailCenter(index,travel,t){
- const angle=Math.PI-.84+index*1.68/8,length=48+11*Math.sin(index/8*Math.PI)+(index%3)*2,bx=-44,by=-12+(index-4)*.42,dx=Math.cos(angle)*length,dy=Math.sin(angle)*length,nx=-Math.sin(angle),ny=Math.cos(angle),phase=travel*.48-index*.63,bend=(9+(index%2)*3)*Math.sin(index*1.08+.7),u=1-t;
+ const wag=Math.sin(travel*.48)*.14,angle=Math.PI-1.03+index*2.06/8+wag,length=48+11*Math.sin(index/8*Math.PI)+(index%3)*2,bx=-44,by=-12+(index-4)*.32+Math.sin(travel*.96)*.6,dx=Math.cos(angle)*length,dy=Math.sin(angle)*length,nx=-Math.sin(angle),ny=Math.cos(angle),phase=travel*.48-index*.63,bend=(9+(index%2)*3)*Math.sin(index*1.08+.7),u=1-t;
  const p0=[bx,by],p1=[bx-15,by+(index-4)*.8],p2=[bx+dx*.68+nx*bend,by+dy*.68+ny*bend],p3=[bx+dx,by+dy];
- const x=u*u*u*p0[0]+3*u*u*t*p1[0]+3*u*t*t*p2[0]+t*t*t*p3[0],y=u*u*u*p0[1]+3*u*u*t*p1[1]+3*u*t*t*p2[1]+t*t*t*p3[1],wave=Math.sin(t*Math.PI*2.6-phase)*7.5*Math.sin(t*Math.PI*.8)*Math.pow(t,.7)+Math.sin(phase)*2*Math.pow(t,3);
+ const x=u*u*u*p0[0]+3*u*u*t*p1[0]+3*u*t*t*p2[0]+t*t*t*p3[0],y=u*u*u*p0[1]+3*u*u*t*p1[1]+3*u*t*t*p2[1]+t*t*t*p3[1],wave=Math.sin(t*Math.PI*1.8-phase)*9*Math.sin(t*Math.PI*.8)*Math.pow(t,.7)+Math.sin(phase)*3.5*Math.pow(t,3);
  return[x+nx*wave,y+ny*wave];
 }
 function kuramaTail(index,travel){
@@ -63,15 +64,17 @@ function drawFoxFallback(){
 function drawDragon(time){
  // The collision body remains a faint chakra trail; the creature is one upright fox.
  ctx.save();ctx.beginPath();sim.body.forEach((point,i)=>{const p=pixel(point);i?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.strokeStyle='#ff8a1f2b';ctx.lineWidth=2.2;ctx.lineCap='round';ctx.setLineDash([2,4]);ctx.stroke();ctx.restore();
- const travel=sim.steps+(pending?progress:0),p=pixel(trailPoint(0)),facing=pending&&pending[0]!==sim.body[0][0]?Math.sign(pending[0]-sim.body[0][0]):foxFacing,scale=.70*PITCH/21*foxGrowth(sim.eaten);
+ const travel=reduced?0:foxMotion*.0033,p=pixel(trailPoint(0)),facing=pending&&pending[0]!==sim.body[0][0]?Math.sign(pending[0]-sim.body[0][0]):foxFacing,scale=.70*PITCH/21*foxGrowth(sim.eaten);
  ctx.save();ctx.translate(...p);ctx.scale(facing*scale,scale);
- const paint=ctx.createLinearGradient(0,-43,0,17);paint.addColorStop(0,'#ffc369');paint.addColorStop(.45,'#ff8a1f');paint.addColorStop(1,'#b84e15');
- for(let index=0;index<9;index++){const points=kuramaTail(index,travel),n=points.length;ctx.beginPath();ctx.moveTo(...points[0]);for(let i=0;i<n;i++){const a=points[(i-1+n)%n],b=points[i],c=points[(i+1)%n],d=points[(i+2)%n];ctx.bezierCurveTo(b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6,...c)}ctx.closePath();ctx.fillStyle=paint;ctx.fill();ctx.strokeStyle='#632b14';ctx.lineWidth=1.05;ctx.lineJoin='round';ctx.stroke()}
- if(dragonArt.fox)ctx.drawImage(dragonArt.fox,-56,-24,68,34);else drawFoxFallback();ctx.restore();
+ const paint=ctx.createLinearGradient(0,-43,0,17);paint.addColorStop(0,'#ffae48');paint.addColorStop(.45,'#f78d25');paint.addColorStop(1,'#ce641d');
+ for(let index=0;index<9;index++){const points=kuramaTail(index,travel),n=points.length;ctx.beginPath();ctx.moveTo(...points[0]);for(let i=0;i<n;i++){const a=points[(i-1+n)%n],b=points[i],c=points[(i+1)%n],d=points[(i+2)%n];ctx.bezierCurveTo(b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6,...c)}ctx.closePath();ctx.fillStyle=paint;ctx.fill();ctx.strokeStyle='#974617';ctx.lineWidth=.7;ctx.lineJoin='round';ctx.stroke();
+ for(const start of [4,8,12,16])for(const [side,colour] of [[-.34,'#b65b1e'],[.30,'#ffc16a']]){ctx.beginPath();for(let k=start;k<start+3;k++){const a=points[k],b=points[41-k],weight=side*(.4+.6*(k-start)/2),x=(a[0]+b[0])/2+(a[0]-b[0])*weight,y=(a[1]+b[1])/2+(a[1]-b[1])*weight;k===start?ctx.moveTo(x,y):ctx.lineTo(x,y)}ctx.strokeStyle=colour;ctx.lineWidth=.5;ctx.lineCap='round';ctx.stroke()}
+ }
+ if(dragonArt.motion){const frame=Math.floor((travel*.48/(Math.PI*2)%1)*64)%64;ctx.drawImage(dragonArt.motion,(frame%8)*320,Math.floor(frame/8)*176,320,176,-62,-29,80,44)}else if(dragonArt.fox)ctx.drawImage(dragonArt.fox,-56,-24,68,34);else drawFoxFallback();ctx.restore();
  if(innerWidth<650&&performance.now()>panHold){const target=p[0]*canvas.clientWidth/canvas.width-wrap.clientWidth*.5;wrap.scrollLeft=Math.max(0,Math.min(wrap.scrollWidth-wrap.clientWidth,target))}
 }
 function draw(time){ctx.clearRect(0,0,1200,360);ctx.fillStyle='#14151a';ctx.fillRect(0,0,1200,360);if(!sim)return;ctx.fillStyle='#fff1d6aa';ctx.font='14px Space,Arial';ctx.fillText('KURAMA / NINE TAILS. REAL ACTIVE DAYS.',66,39);ctx.fillText(guide?'POINTER GUIDANCE':'KURAMA AUTOPILOT',875,39);for(let x=0;x<snapshot.dragon.columns;x++)for(let y=0;y<7;y++){ctx.fillStyle='#fff1d60d';ctx.fillRect(OX+x*PITCH,OY+y*PITCH,14,14)}for(const f of sim.foods.values()){const x=OX+f.x*PITCH+7,y=OY+f.y*PITCH+7;ctx.shadowColor='#ff9f1c88';ctx.shadowBlur=8;ctx.fillStyle=KI;ctx.beginPath();ctx.arc(x,y,6.4,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle=INK;star(x,y,3.1)}if(mouse&&guide){const p=pixel(mouse);ctx.strokeStyle='#ff9f1c77';ctx.lineWidth=1;ctx.beginPath();ctx.arc(p[0],p[1],12+Math.sin(time/240)*2,0,Math.PI*2);ctx.stroke()}drawDragon(time);ctx.fillStyle='#fff1d688';ctx.font='14px Space,Arial';ctx.fillText('START',30,300);ctx.fillText(snapshot.dragon.from,66,329);ctx.textAlign='right';ctx.fillText(snapshot.dragon.to,1130,329);ctx.textAlign='left'}
-function tick(time){if(last){const dt=Math.min(100,time-last);if(sim&&!paused&&stageVisible){if(pending){progress+=dt/(170/speed);while(progress>=1&&pending){progress-=1;commitStep()}}else if(doneAt&&time-doneAt>3200){reset()}}}last=time;if(stageVisible)draw(time);requestAnimationFrame(tick)}
+function tick(time){if(last){const dt=Math.min(100,time-last);if(sim&&!paused&&stageVisible){if(!reduced)foxMotion+=dt;if(pending){progress+=dt/(170/speed);while(progress>=1&&pending){progress-=1;commitStep()}}else if(doneAt&&time-doneAt>3200){reset()}}}last=time;if(stageVisible)draw(time);requestAnimationFrame(tick)}
 function pointer(event){const r=canvas.getBoundingClientRect(),x=(event.clientX-r.left)*1200/r.width,y=(event.clientY-r.top)*360/r.height;mouse=[(x-OX-7)/PITCH,(y-OY-7)/PITCH];if(!sim)return;const near=[...sim.foods.values()].find(f=>Math.hypot(OX+f.x*PITCH+7-x,OY+f.y*PITCH+7-y)<11);const tooltip=$('#orb-tooltip');if(near){tooltip.hidden=false;tooltip.textContent=near.date+' · '+near.count+(provider==='github'?' contributions':' submissions');tooltip.style.left=Math.max(0,Math.min(wrap.clientWidth-190,event.clientX-wrap.getBoundingClientRect().left+12+wrap.scrollLeft))+'px';tooltip.style.top=Math.max(0,event.clientY-wrap.getBoundingClientRect().top-38)+'px'}else tooltip.hidden=true}
 canvas.addEventListener('pointermove',pointer);canvas.addEventListener('pointerleave',()=>$('#orb-tooltip').hidden=true);canvas.addEventListener('pointerdown',event=>{pointer(event);guide=true;updateUi();panHold=performance.now()+3500});wrap.addEventListener('touchstart',()=>panHold=performance.now()+3500,{passive:true});
 $('#pause').addEventListener('click',()=>{paused=!paused;if(!paused&&!pending)doneAt=performance.now();updateUi()});$('#replay').addEventListener('click',reset);$('#guide').addEventListener('click',()=>{guide=!guide;updateUi()});$('#step').addEventListener('click',()=>{paused=true;progress=0;commitStep();updateUi()});$('#speed').addEventListener('change',e=>speed=Number(e.target.value));all('[data-provider]').forEach(b=>b.addEventListener('click',()=>loadProvider(b.dataset.provider).catch(showError)));

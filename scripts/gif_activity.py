@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 from dragon_path import plan_dragon
 from leetcode_snake import stats
 from kurama_art import tail_outline, growth, BODY_RECT
+from functools import lru_cache
 
 ROOT=Path(__file__).resolve().parents[1]
 INK='#14151a'; PAPER='#f4e2b4'; ORANGE='#ff8a1f'
@@ -40,16 +41,56 @@ def background(snapshot,plan,mobile):
     text(30,h-23,'FETCHED '+stamp,11)
     return im.resize((w,h),Image.Resampling.LANCZOS),(ox,oy,pitch,size)
 
+MOTION_FRAMES=64
+MOTION_RECT=(-62,-29,80,44)
+
+@lru_cache(maxsize=64)
+def body_pose(frame):
+    """A continuous mesh keeps the coat connected while joints and chest move."""
+    source=Image.open(ROOT/'assets/aot/live/kurama-body.png').convert('RGBA').resize((272,136),Image.Resampling.LANCZOS)
+    canvas=Image.new('RGBA',(320,176));canvas.alpha_composite(source,(24,20))
+    phase=frame/MOTION_FRAMES*math.tau
+    def motion(x,y):
+        u=(x-24)/272;v=(y-20)/136
+        # Head follows a different rhythm from the shoulders; the chest breathes.
+        neck=max(0,min(1,(u-.65)/.22))
+        dx=math.sin(phase)*1.8*(1-neck)
+        dy=math.sin(phase*2)*2 + math.sin(phase)*2.2*(v-.55) + neck*math.sin(phase+.5)*(u-.65)*12
+        leg=max(0,min(1,(v-.52)/.45))**1.4
+        # Four paw phases alternate diagonally, with lift during the swing phase.
+        for center,offset in [(.10,0),(.35,math.pi),(.57,math.pi),(.83,0)]:
+            influence=math.exp(-((u-center)/.095)**2)*leg
+            stride=phase+offset
+            dx+=math.sin(stride)*10*influence
+            dy-=max(0,math.cos(stride))*7*influence
+        return x-dx,y-dy
+    mesh=[]
+    for y in range(0,176,8):
+        for x in range(0,320,8):
+            box=(x,y,x+8,min(176,y+8));a,b,c,d=(motion(x,y),motion(x,box[3]),motion(x+8,box[3]),motion(x+8,y))
+            mesh.append((box,(*a,*b,*c,*d)))
+    return canvas.transform(canvas.size,Image.Transform.MESH,mesh,Image.Resampling.BICUBIC)
+
 def actor(body,travel,eaten,facing,scale):
     # Render locally at3x, then downsample: smooth thick fur outlines at GIF scale.
     aa=3;tile=Image.new('RGBA',(270*aa,210*aa));d=ImageDraw.Draw(tile);cx,cy=190,105
     for index in range(9):
         points=tail_outline(index,travel)
         pts=[(round((cx+x)*aa),round((cy+y)*aa)) for x,y in points]
-        colours=['#ffb64d','#fa9b29','#ed8120','#f79526','#ffc467','#ee8721','#ffac3b','#e77a1c','#f69b30']
-        d.polygon(pts,fill=colours[index],outline='#71330f',width=2*aa)
-    x,y,w,h=BODY_RECT
-    patch=body.resize((round(w*aa),round(h*aa)),Image.Resampling.LANCZOS)
+        colours=['#fa9d35','#f58b24','#ed8120','#f79526','#ffa83d','#ee8721','#ff9c2c','#e77a1c','#f69b30']
+        d.polygon(pts,fill=colours[index],outline='#974617',width=round(.7*aa))
+        # Short strokes follow the curved coat, never a full leaf-like centre vein.
+        for start in [4,8,12,16]:
+            for side,colour in [(-.34,'#b65b1e'),(.30,'#ffc16a')]:
+                stroke=[]
+                for k in range(start,start+3):
+                    a,b=points[k],points[41-k]
+                    weight=side*(.4+.6*(k-start)/2)
+                    stroke.append((round((cx+(a[0]+b[0])/2+(a[0]-b[0])*weight)*aa),round((cy+(a[1]+b[1])/2+(a[1]-b[1])*weight)*aa)))
+                d.line(stroke,fill=colour,width=max(1,round(.5*aa)),joint='curve')
+    x,y,w,h=MOTION_RECT
+    frame=round((travel*.48/math.tau%1)*MOTION_FRAMES)%MOTION_FRAMES
+    patch=body_pose(frame).resize((round(w*aa),round(h*aa)),Image.Resampling.LANCZOS)
     tile.alpha_composite(patch,(round((cx+x)*aa),round((cy+y)*aa)))
     # Small body bob follows forward distance and freezes with the fox.
     tile=tile.resize((max(1,round(270*scale)),max(1,round(210*scale))),Image.Resampling.LANCZOS)
@@ -73,6 +114,10 @@ def write_activity_gifs(snapshot,output_dir):
             poses.append((pos,i+t,f['eaten'],facing))
     if len(poses)<2:
         poses=[(source[0]['head'],i*.08,0,1) for i in range(36)]
+    # Keep the fox breathing and wagging after the last real active day is eaten.
+    # Its head position, recorded count and growth remain fixed during this rest.
+    last_pos,last_travel,last_eaten,last_direction=poses[-1]
+    poses.extend((last_pos,last_travel+i*.25,last_eaten,last_direction) for i in range(1,53))
     foods=plan['foods'];arrival={f['ate']:f['eaten'] for f in source if f['ate']}
     jobs=[]
     for mobile in [False,True]:
@@ -92,7 +137,7 @@ def write_activity_gifs(snapshot,output_dir):
             image.alpha_composite(fox,(round(ox+pos[0]*pitch+size/2-anchor[0]),round(oy+pos[1]*pitch+size/2-anchor[1])))
             frame=image.convert('RGB').resize((target_width,round(base.height*ratio)),Image.Resampling.LANCZOS).quantize(palette=palette,dither=Image.Dither.NONE)
             frames.append(frame)
-        durations=[50]*len(frames);durations[-1]=2600
+        durations=[50]*len(frames)
         suffix='-mobile' if mobile else ''
         normal=output_dir/(provider+'-snake'+suffix+'.gif');still=output_dir/(provider+'-calendar'+suffix+'.gif')
         temp=normal.with_suffix('.tmp');frames[0].save(temp,format='GIF',save_all=True,append_images=frames[1:],duration=durations,loop=0,optimize=True,disposal=1);temp.replace(normal)

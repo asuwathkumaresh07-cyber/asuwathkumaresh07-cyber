@@ -1,4 +1,4 @@
-"""Build the Naruto profile with distinct GIFs, a static ID and live activity cards."""
+"""Build the Naruto profile with aligned GIFs, an animated ID and activity cards."""
 from pathlib import Path
 from html import escape
 import re,json
@@ -35,7 +35,8 @@ s=s.replace('Talk-no-jutsu does not work on TypeScript. Apparently it wants actu
 def polished_picture(name,alt,width=1400):
     base='assets/naruto/polished/'+name
     return f'<picture>\n  <source media="(max-width:600px)" srcset="{base}-mobile.svg">\n  <img src="{base}.svg" width="{width}" alt="{alt}">\n</picture>'
-s=re.sub(r'<picture>.*?</picture>',lambda m:polished_picture('hero','Asuwath Kumaresh: software, security and applied AI. Animated Naruto, Sasuke and Kakashi cover artwork.'),s,count=1,flags=re.S)
+entrance='<p align="center"><picture><source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/naruto/gif/classic-entrance-mobile-still.gif"><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/gif/classic-entrance-still.gif"><source media="(max-width:600px)" srcset="assets/naruto/gif/classic-entrance-mobile.gif"><img src="assets/naruto/gif/classic-entrance.gif" width="1000" alt="Original Naruto motion cover: Whatever07 / Asuwath Kumaresh. Believe it. The build failed again."></picture></p>'
+s=re.sub(r'<picture>.*?</picture>',lambda m:entrance,s,count=1,flags=re.S)
 def polished_heading(m):
     block=m.group(0)
     found=re.search(r'assets/classic/headings/([a-z-]+)\.png',block)
@@ -49,13 +50,11 @@ for project in projects:
     marker=f'<a name="{project["id"]}"></a>'
     before,tail=s.split(marker,1)
     block,after=tail.split('<a name=',1)
-    gif=project['gif'];base=gif[:-4]
-    data=json.loads((ROOT/(base+'.json')).read_text(encoding='utf-8'))
-    width,height=data['delivered_dimensions'];display_height=round(280*height/width)
-    card='\n<table width="100%">\n<tr><td>\n'
+    gif='assets/naruto/gif/project-'+project['id']+'.gif';base=gif[:-4]
+    card='\n'
     icon='assets/naruto/icons/'+project['id']
-    card+=f'<p><sub>{escape(project["category"].upper())}</sub></p>\n<h3><picture><source media="(prefers-reduced-motion:reduce)" srcset="{icon}-still.svg"><img src="{icon}.svg" width="48" height="48" align="middle" alt=""></picture> &nbsp; {escape(project["title"])}</h3>\n'
-    card+=f'<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="{base}.png"><img src="{gif}" width="280" height="{display_height}" alt="{escape(project["gif_alt"])} / {escape(project["title"])} title animation" loading="lazy"></picture></p>\n'
+    card+='<h3>'+polished_picture('heading-'+project['id'],project['title']+' / '+project['category'])+'</h3>\n'
+    card+=f'<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="{base}-still.gif"><img src="{gif}" width="360" height="203" alt="{escape(project["gif_alt"])} / {escape(project["title"])} title animation" loading="lazy"></picture></p>\n'
     card+=f'<p><strong>{escape(project["lead"])}</strong></p>\n'
     card+=f'<p><strong>Built with:</strong> {escape(project["stack"])}</p>\n'
     card+=f'<p><a href="{project["repository"]}"><strong>View source</strong></a>'
@@ -65,10 +64,10 @@ for project in projects:
     for feature in project['features']:
         card+=f'<li><strong>{escape(feature["label"])}:</strong> {escape(feature["text"])}</li>\n'
     card+='</ul>\n'
-    card+=f'<p align="center"><a href="{project["preview"]}"><img src="{project["preview"]}" width="280" alt="{escape(project["preview_alt"])}" loading="lazy"></a></p>\n'
+    card+=f'<p align="center"><a href="{project["preview"]}"><img src="{project["preview"]}" width="640" alt="{escape(project["preview_alt"])}" loading="lazy"></a></p>\n'
     card+=f'<p><a href="{project["preview"]}">Open full-resolution project preview</a> &nbsp; / &nbsp; <a href="{project["preview_href"]}">Open project walkthrough</a></p>\n'
     for note in project['notes']:card+=f'<p><sub>{escape(note)}</sub></p>\n'
-    card+='</details>\n</td></tr>\n</table>\n\n'
+    card+='</details>\n\n'
     s=before+marker+card+'<a name='+after
 s=s.replace('Because trust me, I code apparently', 'Because "trust me, I code" apparently')
 def live_gif(name,alt,width,caption):
@@ -84,10 +83,14 @@ def after_heading(key,content):
     s=s[:end]+'\n\n'+content+s[end:]
 after_heading('about',live_gif('shikamaru-reaction','Shikamaru scratching his head with a confused sweat-drop reaction',130,'Me, reviewing code I wrote yesterday.'))
 after_heading('training',live_gif('naruto-rasengan','Naruto forming a spinning Rasengan',300,'Training arc: keep the chakra, read the error.'))
-after_heading('activity','<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/gif/kurama-showcase-still.gif"><img src="assets/naruto/gif/kurama-showcase.gif" width="560" height="400" alt="Kurama with nine full flowing tails and breathing chakra animation"></picture></p>\n\n')
+after_heading('activity','<p align="center"><picture><source media="(prefers-reduced-motion:reduce)" srcset="assets/naruto/gif/kurama-showcase-still.gif"><img src="assets/naruto/gif/kurama-showcase.gif" width="640" height="400" alt="Kurama with nine wagging tails, breathing chest, head movement and stepping paws"></picture></p>\n\n')
 # Multiple animated clips are intentional. Each file and its content must be unique.
 from gif_profile_assets import finalize
 s=finalize(s)
+# One common content width keeps banners, ID and activity cards on the same edges.
+s=re.sub(r'width="(?:1200|1400)"','width="1000"',s)
+s=s.replace('The activity boards animate as SVGs;', 'The activity boards animate as GIFs;')
+s=s.replace('including the animated cover, ID, icons and streak boards.', 'including the original moving Naruto cover, ID, icons and streak boards.')
 gifs=re.findall(r'<img\b[^>]*src="([^"]+\.gif)"',s)
 assert len(gifs)==len(set(gifs))
 import hashlib
