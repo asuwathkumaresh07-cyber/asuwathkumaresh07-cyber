@@ -1589,6 +1589,6 @@
     "strategy": "nearest reachable active day using breadth-first search; avoid current body"
   },
   "verification_status": "retained_snapshot",
-  "upstream_checked_at": "2026-12-31 03:07 UTC",
+  "upstream_checked_at": "2026-12-31 02:58 UTC",
   "upstream_note": "GitHub returned an empty calendar; showing the last recorded snapshot with its original timestamp."
 }
