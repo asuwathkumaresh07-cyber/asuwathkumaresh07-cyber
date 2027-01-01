@@ -1,161 +1,165 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/editorial/cover-mobile.svg">
-  <img src="assets/editorial/cover.svg" width="1280" alt="Asuwath Kumaresh / Whatever07. Useful software. A little attitude. Software development, cybersecurity, and applied AI.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/studio/cover-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/cover.png">
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/studio/cover-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/studio/cover-mobile.gif">
+  <source type="image/webp" srcset="assets/studio/cover.webp">
+  <img src="assets/studio/cover.gif" width="1440" alt="Asuwath Kumaresh. Software, security, and applied AI. An illustrated late-night workspace with a sleeping cat, rising coffee steam, and gently moving stars.">
 </picture>
 
+<br>
+
 <p align="center">
-  <a href="#selected-projects"><strong>PROJECTS</strong></a> &nbsp; / &nbsp;
-  <a href="#toolkit"><strong>TOOLKIT</strong></a> &nbsp; / &nbsp;
-  <a href="#activity"><strong>ACTIVITY</strong></a> &nbsp; / &nbsp;
-  <a href="https://leetcode.com/u/Whatever077/"><strong>LEETCODE ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>ALL REPOS ↗</strong></a>
+  <a href="#selected-work"><strong>WORK</strong></a> &nbsp; · &nbsp;
+  <a href="#the-toolbox"><strong>TOOLBOX</strong></a> &nbsp; · &nbsp;
+  <a href="#outside-the-debugger"><strong>OFF DUTY</strong></a> &nbsp; · &nbsp;
+  <a href="#activity--practice"><strong>ACTIVITY</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>REPOSITORIES ↗</strong></a>
 </p>
 
-# Hey, I'm Asuwath.
+### Thoughtful software. A healthy amount of curiosity.
 
-I build applications for **digital wellbeing, security investigations, explainable AI, and practical learning**. I enjoy turning complicated workflows into software people can understand and use.
+I'm Asuwath, also known as **Whatever07**. I build applications around digital wellbeing, security investigations, explainable AI, and practical learning. I enjoy making complicated workflows easier to understand and use.
 
-My projects span Flutter apps, React interfaces, Python services, and local AI experiments. I care about clear interfaces, useful explanations, and understanding what happens beyond the happy path.
+My work moves between Flutter apps, React interfaces, Python services, and local AI experiments. I care about the interface, the explanation behind a result, and what happens when someone does the thing the happy-path demo didn't account for.
 
-> Serious about the work. Slightly sarcastic about the process.
+> The username says “whatever.” The attention to detail suggests otherwise.
 
-## Selected projects
+## Selected work
 
-The ideas are ambitious. The descriptions below have been asked to stay reasonable.
+### 01 — Family Guard
 
-### 01 / Family Guard
-
-**Digital wellbeing, built around the family.**
-
-Connected parent and Android child applications for device controls, screen-time routines, tasks, and rewards. The child experience includes learning activities and animated companions; the parent dashboard brings activity and controls into one place.
-
-**Inside:** app and website controls · daily limits · location and geofence views · parent-approved rewards.
-
-`Flutter` `Dart` `Android` `SQLite` `Supabase`
-
-[**Explore the source ↗**](https://github.com/asuwathkumaresh07-cyber/childguard-ak-) · [Watch the UI walkthrough](assets/family-guard-ui-demo.gif)
-
-<details>
-<summary>See the interface and implementation details</summary>
-
-<p align="center">
+<a href="https://github.com/asuwathkumaresh07-cyber/childguard-ak-">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/family-guard-ui-mobile.png">
-    <img src="assets/family-guard-ui-demo.png" width="1000" alt="Family Guard interface showing its companion, learning quest, focus timer, and screen-time charts." loading="lazy">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/studio/family-guard-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/family-guard.png">
+    <source media="(max-width: 600px)" type="image/webp" srcset="assets/studio/family-guard-mobile.webp">
+    <source media="(max-width: 600px)" srcset="assets/studio/family-guard-mobile.gif">
+    <source type="image/webp" srcset="assets/studio/family-guard.webp">
+    <img src="assets/studio/family-guard.gif" width="1440" alt="Family Guard: calmer screens, better routines. A looping recording of the actual Flutter child interface, with its companion, tasks, and focus controls." loading="lazy">
   </picture>
-</p>
+</a>
 
-Android VPN and accessibility services support device controls. A local SQLite event queue connects to Supabase authentication, database, and realtime features.
+<br>
 
-<sub>The preview uses actual Flutter widgets with sample data. Android device services and cloud synchronization are outside the recording.</sub>
+Connected parent and Android child apps for **device controls, screen-time routines, tasks, and rewards**. A parent dashboard brings activity and settings together; the child experience adds learning activities and animated companions.
+
+**Flutter · Dart · Android · SQLite · Supabase**
+
+[**View the project ↗**](https://github.com/asuwathkumaresh07-cyber/childguard-ak-) &nbsp; · &nbsp; [Full UI walkthrough](assets/family-guard-ui-demo.gif)
+
+<details>
+<summary>Implementation and preview notes</summary>
+
+App and website controls, daily limits, location and geofence views, and parent-approved time rewards. Android VPN and accessibility services support device controls; a local SQLite event queue connects to Supabase authentication, database, and realtime features.
+
+The preview shows actual Flutter widgets with sample data. Android device services and cloud synchronization are outside this recording.
 
 </details>
 
-### 02 / EASATA
+### 02 — EASATA
 
-**A risk score should come with an explanation.**
-
-A transaction-risk demonstration connecting suspicious-payment analysis, supporting explanations, analyst review, and customer verification. Follow a payment scenario through investigation, simulated account actions, and case management.
-
-**Inside:** CatBoost risk scoring · SHAP explanations · analyst workflows · case history and audit trails.
-
-`React` `TypeScript` `FastAPI` `CatBoost` `SHAP` `SQLite`
-
-[**Try the live demo ↗**](https://easata.onrender.com/) · [Explore the source](https://github.com/asuwathkumaresh07-cyber/EASATA) · [Watch the UI walkthrough](assets/easata-ui-demo.gif)
-
-<details>
-<summary>See the interface and demo scope</summary>
-
-<p align="center">
+<a href="https://easata.onrender.com/">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/easata-ui-mobile.png">
-    <img src="assets/easata-ui-demo.png" width="1000" alt="EASATA interface showing payment scenarios, flagged results, and supporting risk explanations." loading="lazy">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/studio/easata-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/easata.png">
+    <source media="(max-width: 600px)" type="image/webp" srcset="assets/studio/easata-mobile.webp">
+    <source media="(max-width: 600px)" srcset="assets/studio/easata-mobile.gif">
+    <source type="image/webp" srcset="assets/studio/easata.webp">
+    <img src="assets/studio/easata.gif" width="1440" alt="EASATA: from a risk signal to an informed decision. A looping frontend simulation showing the transaction dashboard, payment scenarios, results, and explanations." loading="lazy">
   </picture>
-</p>
+</a>
 
-The project explores how explanations can support an analyst's next decision. Anomaly signals are presented separately, and a flagged score supports review rather than proving fraud.
+<br>
 
-<sub>The walkthrough demonstrates the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.</sub>
+A transaction-risk demonstration connecting **suspicious-payment analysis, supporting explanations, analyst review, and customer verification**. It explores the workflow around a risk score: investigating an alert, understanding the evidence, and deciding what comes next.
 
-</details>
+**React · TypeScript · FastAPI · CatBoost · SHAP · SQLite**
 
-### Also on the workbench
-
-| Project | What I'm building | Explore |
-| :--- | :--- | :--- |
-| **RecallMind** | Notes into study plans, quizzes, flashcards, and source-linked study guides. Flutter, Dart, and SQLite; optional AI generation. | [Live app](https://asuwathkumaresh07-cyber.github.io/recallmind/) · [Source](https://github.com/asuwathkumaresh07-cyber/recallmind) |
-| **CyberSentinel** | Brand impersonation and phishing investigations, from lookalike-domain discovery to evidence reports and analyst review. Python, Streamlit, and FastAPI. | [Source](https://github.com/asuwathkumaresh07-cyber/CyberSentinel) |
-| **Daywell** | Tasks, focus sessions, progress tracking, and an animated companion, with optional on-device AI. Flutter, SQLite, and llama.cpp / llamadart. | [Source](https://github.com/asuwathkumaresh07-cyber/FocusFlow) |
-
-<sub>One small side project became five. Scope creep has excellent networking skills.</sub>
-
-## Toolkit
-
-| Where I work | What I use |
-| :--- | :--- |
-| **Mobile & web** | Flutter · Dart · React · TypeScript · JavaScript |
-| **APIs & data** | Python · FastAPI · Supabase · SQLite |
-| **Applied AI** | CatBoost · SHAP · computer vision experiments · on-device language models |
-| **Currently exploring** | CTFs · reverse engineering · web and network security · AWS cloud security |
-
-I choose tools around the problem. The dependency conflicts choose me.
-
-## A few influences. One very full terminal.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/editorial/influences-mobile.svg">
-  <img src="assets/editorial/influences.svg" width="1200" alt="Four influences: Naruto for persistence, One Piece for curiosity, Iron Man for building, and Batman for contingency plans." loading="lazy">
-</picture>
-
-| Inspiration | How it translates to development |
-| :--- | :--- |
-| **Naruto** | Persistence. Every difficult bug gets called a training arc. Very convenient branding. |
-| **One Piece** | Curiosity. I went looking for one feature and discovered an entirely new backlog. |
-| **Iron Man** | Build, test, improve. The workshop currently has fewer flying suits and more charging cables. |
-| **Batman** | Contingency plans. The backup plan should probably have a backup. And a test. |
+[**Open the demo ↗**](https://easata.onrender.com/) &nbsp; · &nbsp; [Source code](https://github.com/asuwathkumaresh07-cyber/EASATA) &nbsp; · &nbsp; [Full UI walkthrough](assets/easata-ui-demo.gif)
 
 <details>
-<summary><strong>Read the unofficial developer documentation</strong></summary>
+<summary>Implementation and preview notes</summary>
 
-```text
-$ developer --status
-focus       building something useful
-debugging   asking yesterday's me some difficult questions
-sleep       feature requested; no release date
-sarcasm     enabled by default
-```
+The project includes CatBoost scoring, SHAP-based explanations, analyst review, simulated account actions, case management, and an audit trail. Anomaly signals are presented separately; a flagged score supports review and is not proof of fraud.
 
-**“It works on my machine.”** Excellent. Your laptop has been promoted to production.
-
-**“It's just a small change.”** The most expensive sentence in this repository.
-
-**“We'll document it later.”** Archaeologists appreciate the job security.
+The animation shows the frontend simulation with synthetic payments, rules-based scores, and simulated outcomes. It does not demonstrate backend model inference or real payment processing.
 
 </details>
 
-## Activity
+### Also in the workshop
 
-The contribution graph can speak for itself. It has seen things.
+**[RecallMind](https://github.com/asuwathkumaresh07-cyber/recallmind)** — Turn notes into study plans, quizzes, flashcards, and source-linked study guides. Flutter, Dart, and SQLite, with optional AI generation. [Try it ↗](https://asuwathkumaresh07-cyber.github.io/recallmind/)
+
+**[CyberSentinel](https://github.com/asuwathkumaresh07-cyber/CyberSentinel)** — Brand impersonation and phishing investigations, from lookalike-domain discovery to evidence reports and analyst review. Python, Streamlit, and FastAPI.
+
+**[Daywell](https://github.com/asuwathkumaresh07-cyber/FocusFlow)** — Tasks, focus sessions, progress tracking, and an animated companion, with optional on-device AI. Flutter, SQLite, and llama.cpp / llamadart.
+
+<sub>The original plan was one side project. The original plan has declined to comment.</sub>
+
+## The toolbox
+
+**Interfaces** &nbsp; Flutter · Dart · React · TypeScript · JavaScript<br>
+**Services & data** &nbsp; Python · FastAPI · Supabase · SQLite<br>
+**Applied AI** &nbsp; CatBoost · SHAP · computer vision experiments · on-device language models
+
+Currently exploring CTFs, reverse engineering, web and network security, and AWS cloud security. I like tools that make a problem easier to reason about. Their dependency trees sometimes have other ambitions.
+
+## Outside the debugger
+
+A little anime. A little cinema. An unreasonable number of ideas.
+
+- **Naruto:** keep going. Calling it a training arc is excellent PR for a difficult bug.
+- **One Piece:** stay curious. I set out for one feature and returned with a new backlog.
+- **Iron Man:** build, test, improve. My workshop has fewer flying suits and more charging cables.
+- **Batman:** have a plan. Then test the backup plan before dramatically disappearing.
+
+<details>
+<summary><strong>A few notes from the unofficial engineering handbook</strong></summary>
+
+**“It works on my machine.”** Congratulations to your laptop on its promotion to production.
+
+**“It's only a five-minute change.”** A fascinating estimate from someone who hasn't opened the file.
+
+**“We'll document it later.”** Future me appreciates the mystery. Allegedly.
+
+</details>
+
+## Activity & practice
+
+[**GitHub contributions ↗**](https://github.com/asuwathkumaresh07-cyber?tab=overview) &nbsp; · &nbsp; [**LeetCode / Whatever077 ↗**](https://leetcode.com/u/Whatever077/)
+
+<details>
+<summary>Open the GitHub and LeetCode activity boards</summary>
 
 ### GitHub
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/aot/live/github-calendar-mobile.svg">
-  <img src="assets/aot/live/github-calendar.svg" width="1000" alt="GitHub public contribution calendar, activity totals, streaks, and snapshot timestamp." loading="lazy">
+  <img src="assets/aot/live/github-calendar.svg" width="1000" alt="Recorded GitHub public contribution calendar, activity totals, streaks, and fetch timestamp." loading="lazy">
 </picture>
 
 ### LeetCode
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/aot/live/leetcode-calendar-mobile.svg">
-  <img src="assets/aot/live/leetcode-calendar.svg" width="1000" alt="LeetCode submission calendar, activity totals, streaks, and snapshot timestamp for Whatever077." loading="lazy">
+  <img src="assets/aot/live/leetcode-calendar.svg" width="1000" alt="Recorded LeetCode submission calendar, activity totals, streaks, and fetch timestamp for Whatever077." loading="lazy">
 </picture>
 
-[**LeetCode profile ↗**](https://leetcode.com/u/Whatever077/) · [GitHub contributions](https://github.com/asuwathkumaresh07-cyber?tab=overview) · [Play the existing activity-board demo](https://asuwath-dragon-dev-dojo.gildedbear16.chatgpt.site?provider=github#dragon)
+Boards show recorded public data with fetch times on each card. Refresh runs every six hours while the configured Windows PC and user session are available. Streaks use UTC days; LeetCode totals count submissions, including repeated attempts.
 
-<sub>Boards show recorded public data, with fetch times displayed on each card. Refresh runs every six hours while the configured Windows PC and user session are available. Streaks use UTC days; LeetCode totals count submissions, including repeated attempts.</sub>
+</details>
 
 ---
 
-<p align="center"><strong>Useful ideas. Thoughtful interfaces. Occasionally cooperative software.</strong><br>
-<a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">Explore my repositories ↗</a> &nbsp; · &nbsp; <a href="https://leetcode.com/u/Whatever077/">Find me on LeetCode ↗</a></p>
+<p align="center"><strong>Made with curiosity. Maintained with patience.</strong><br>
+<a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories">Take a look around ↗</a></p>
+
+<details>
+<summary>Visuals and motion</summary>
+
+The workspace is an original illustration, not a screenshot of my room. The cover and project cards use self-hosted looping images with separate mobile layouts, GIF fallbacks, and stills for reduced-motion preferences. The project animations use the existing UI recordings described above.
+
+[Artwork provenance and rebuild instructions](scripts/STUDIO_DESIGN.md)
+
+</details>

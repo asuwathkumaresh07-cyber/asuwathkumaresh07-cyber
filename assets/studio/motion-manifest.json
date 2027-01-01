@@ -1,0 +1,74 @@
+[
+  {
+    "name": "cover",
+    "width": 1440,
+    "height": 620,
+    "frames": 96,
+    "duration_ms": 6720,
+    "files": {
+      "png": 484979,
+      "webp": 946780,
+      "gif": 2298543
+    }
+  },
+  {
+    "name": "cover-mobile",
+    "width": 760,
+    "height": 1000,
+    "frames": 96,
+    "duration_ms": 6720,
+    "files": {
+      "png": 512829,
+      "webp": 863392,
+      "gif": 2902844
+    }
+  },
+  {
+    "name": "family-guard",
+    "width": 1440,
+    "height": 650,
+    "frames": 72,
+    "duration_ms": 7200,
+    "files": {
+      "png": 78141,
+      "webp": 217144,
+      "gif": 406505
+    }
+  },
+  {
+    "name": "family-guard-mobile",
+    "width": 760,
+    "height": 1020,
+    "frames": 72,
+    "duration_ms": 7200,
+    "files": {
+      "png": 73718,
+      "webp": 257030,
+      "gif": 704817
+    }
+  },
+  {
+    "name": "easata",
+    "width": 1440,
+    "height": 650,
+    "frames": 72,
+    "duration_ms": 7200,
+    "files": {
+      "png": 211657,
+      "webp": 425884,
+      "gif": 831996
+    }
+  },
+  {
+    "name": "easata-mobile",
+    "width": 760,
+    "height": 1020,
+    "frames": 72,
+    "duration_ms": 7200,
+    "files": {
+      "png": 210341,
+      "webp": 461372,
+      "gif": 1039477
+    }
+  }
+]
