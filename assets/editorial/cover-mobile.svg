@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="680" viewBox="0 0 680 680" role="img" aria-labelledby="title desc">
+  <title id="title">Asuwath Kumaresh — Useful software. A little attitude.</title>
+  <desc id="desc">Mobile cover with large mint lettering, software, security and AI labels, and a developer terminal.</desc>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a4b2d2" stroke-opacity=".07"/></pattern></defs>
+  <rect width="680" height="680" rx="22" fill="#0d1322"/><rect width="680" height="680" rx="22" fill="url(#grid)"/>
+  <rect x="1" y="1" width="678" height="678" rx="21" fill="none" stroke="#2c3549"/>
+  <path d="M32 1H250" stroke="#a7f3ce" stroke-width="3"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="32" y="52" fill="#c4cee0" font-size="19" font-weight="600" letter-spacing="2">ASUWATH KUMARESH</text>
+    <text x="32" y="81" fill="#8795af" font-size="16" letter-spacing="2">WHATEVER07 / DEVELOPER</text>
+    <text x="28" y="175" fill="#f2f5fc" font-size="69" font-weight="750" letter-spacing="-3">Useful software.</text>
+    <text x="28" y="255" fill="#a7f3ce" font-size="69" font-weight="750" letter-spacing="-3">A little attitude.</text>
+    <text x="32" y="299" fill="#b1bdd2" font-size="22">Complicated workflows. Usable tools.</text>
+    <g font-size="16" letter-spacing="1.2" font-weight="600">
+      <rect x="32" y="327" width="160" height="36" rx="18" fill="#182a29" stroke="#32504a"/><text x="51" y="351" fill="#a7f3ce">SOFTWARE</text>
+      <rect x="204" y="327" width="153" height="36" rx="18" fill="#211f39" stroke="#423960"/><text x="224" y="351" fill="#c4b7ff">SECURITY</text>
+      <rect x="369" y="327" width="157" height="36" rx="18" fill="#30281f" stroke="#514231"/><text x="389" y="351" fill="#efbd77">APPLIED AI</text>
+    </g>
+    <text x="32" y="650" fill="#8795af" font-size="16" letter-spacing="1">BUILD WITH INTENT. PERSONALITY INCLUDED.</text>
+  </g>
+  <g transform="translate(32 397)">
+    <rect width="616" height="209" rx="12" fill="#101827" stroke="#3c435d"/>
+    <path d="M0 40H616" stroke="#303b51"/>
+    <circle cx="22" cy="20" r="5" fill="#fa9e99"/><circle cx="41" cy="20" r="5" fill="#efbd77"/><circle cx="60" cy="20" r="5" fill="#a7f3ce"/>
+    <g font-family="Consolas,monospace" font-size="21">
+      <text x="592" y="26" text-anchor="end" fill="#8190ac" font-size="15">developer.config</text>
+      <text x="24" y="80" fill="#a99aff">$ <tspan fill="#d5deee">cat personality.json</tspan></text>
+      <text x="24" y="118" fill="#8a9bb6">quality <tspan x="220" fill="#a7f3ce">considered</tspan></text>
+      <text x="24" y="153" fill="#8a9bb6">curiosity <tspan x="220" fill="#a7f3ce">always on</tspan></text>
+      <text x="24" y="188" fill="#8a9bb6">sarcasm <tspan x="220" fill="#efbd77">enabled</tspan></text>
+    </g>
+  </g>
+</svg>

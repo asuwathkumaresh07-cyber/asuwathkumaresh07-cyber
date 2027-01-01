@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-labelledby="title desc">
+  <title id="title">Persistence. Curiosity. Building. Contingencies.</title>
+  <desc id="desc">Four colorful geometric emblems represent Naruto, One Piece, Iron Man, and Batman as developer influences.</desc>
+  <rect x="1" y="1" width="1198" height="194" rx="16" fill="#0d1322" stroke="#2c3549"/>
+  <path d="M300 28V168M600 28V168M900 28V168" stroke="#2c3549"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(150 61)" stroke="#efbd77"><circle r="23" stroke-opacity=".25"/><path d="M-16 13-23 17-17 2Q-17-17 0-17 17-17 17-2 17 13 2 13-9 13-9 3-9-5-1-5 7-5 7 1 7 7 1 7M14-11 23-18"/></g>
+    <g transform="translate(450 61)" stroke="#a7f3ce"><circle r="25" stroke-opacity=".35"/><path d="M0-32V-26M0 26V32M-32 0H-26M26 0H32M-11 12-4-5 11-13 4 5Z"/><circle r="3" fill="#a7f3ce"/></g>
+    <g transform="translate(750 61)" stroke="#a99aff"><circle r="27" stroke-opacity=".35"/><circle r="20"/><path d="M0-12 11 7H-11ZM0-27V-20M24 14 18 10M-24 14-18 10"/></g>
+    <g transform="translate(1050 61)" stroke="#b4c5e4"><path d="M-29-11-13 0-7-6-4-19 0-12 4-19 7-6 13 0 29-11 23 9 10 7 0 22-10 7-23 9Z"/></g>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="1.5">
+    <text x="150" y="120" fill="#efbd77">PERSISTENCE</text><text x="450" y="120" fill="#a7f3ce">CURIOSITY</text><text x="750" y="120" fill="#c4b7ff">BUILDING</text><text x="1050" y="120" fill="#d5deee">CONTINGENCIES</text>
+  </g>
+  <g font-family="Consolas,monospace" font-size="13" text-anchor="middle" fill="#98a7bf">
+    <text x="150" y="151">NARUTO</text><text x="450" y="151">ONE PIECE</text><text x="750" y="151">IRON MAN</text><text x="1050" y="151">BATMAN</text>
+  </g>
+</svg>

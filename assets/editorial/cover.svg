@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="450" viewBox="0 0 1280 450" role="img" aria-labelledby="title desc">
+  <title id="title">Asuwath Kumaresh — Useful software. A little attitude.</title>
+  <desc id="desc">A midnight blue developer workspace with mint typography, a violet orbital emblem, and a terminal showing quality considered, curiosity always on, and sarcasm enabled.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a4b2d2" stroke-opacity=".07"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#8875ff" stop-opacity=".2"/><stop offset="1" stop-color="#8875ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#a7f3ce"/><stop offset=".55" stop-color="#af9fff"/><stop offset="1" stop-color="#efbd77"/></linearGradient>
+  </defs>
+  <rect width="1280" height="450" rx="22" fill="#0d1322"/>
+  <rect width="1280" height="450" rx="22" fill="url(#grid)"/>
+  <ellipse cx="1070" cy="230" rx="360" ry="310" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1278" height="448" rx="21" fill="none" stroke="#2c3549"/>
+  <path d="M48 1H350" stroke="url(#edge)" stroke-width="3"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="48" y="57" fill="#c4cee0" font-size="17" font-weight="600" letter-spacing="2.2">ASUWATH KUMARESH <tspan fill="#5f6d86">/</tspan> WHATEVER07</text>
+    <text x="44" y="165" fill="#f2f5fc" font-size="76" font-weight="750" letter-spacing="-3">Useful software.</text>
+    <text x="44" y="252" fill="#a7f3ce" font-size="76" font-weight="750" letter-spacing="-3">A little attitude.</text>
+    <text x="48" y="298" fill="#b1bdd2" font-size="20">Turning complicated workflows into usable tools.</text>
+    <g font-size="12" letter-spacing="1.4" font-weight="600">
+      <rect x="48" y="338" width="198" height="32" rx="16" fill="#182a29" stroke="#32504a"/><text x="64" y="359" fill="#a7f3ce">SOFTWARE DEVELOPMENT</text>
+      <rect x="258" y="338" width="150" height="32" rx="16" fill="#211f39" stroke="#423960"/><text x="274" y="359" fill="#c4b7ff">CYBERSECURITY</text>
+      <rect x="420" y="338" width="125" height="32" rx="16" fill="#30281f" stroke="#514231"/><text x="436" y="359" fill="#efbd77">APPLIED AI</text>
+    </g>
+    <path d="M48 399H1232" stroke="#2c3549"/>
+    <text x="48" y="427" fill="#8695af" font-size="12" letter-spacing="1.2">BUILD WITH INTENT. DEBUG WITH PATIENCE.</text>
+    <text x="1232" y="427" text-anchor="end" fill="#a7f3ce" font-size="12" letter-spacing="1.2">PERSONALITY INCLUDED.</text>
+  </g>
+  <g transform="translate(825 94)">
+    <circle cx="330" cy="13" r="61" fill="none" stroke="#7060a2" stroke-opacity=".5"/>
+    <ellipse cx="330" cy="13" rx="82" ry="24" transform="rotate(-35 330 13)" fill="none" stroke="#a99aff" stroke-opacity=".65"/>
+    <circle cx="330" cy="13" r="31" fill="#1e243c" stroke="#a99aff"/>
+    <text x="330" y="20" text-anchor="middle" fill="#ddd6ff" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="20">AK</text>
+    <circle cx="387" cy="-28" r="5" fill="#a7f3ce"/>
+    <rect y="77" width="405" height="209" rx="12" fill="#101827" stroke="#3c435d"/>
+    <path d="M0 117H405" stroke="#303b51"/>
+    <circle cx="20" cy="97" r="4" fill="#fa9e99"/><circle cx="36" cy="97" r="4" fill="#efbd77"/><circle cx="52" cy="97" r="4" fill="#a7f3ce"/>
+    <g font-family="Consolas,monospace" font-size="14">
+      <text x="387" y="102" text-anchor="end" fill="#8190ac" font-size="11">developer.config</text>
+      <text x="24" y="154" fill="#a99aff">$ <tspan fill="#d5deee">cat personality.json</tspan></text>
+      <text x="24" y="189" fill="#8a9bb6">quality <tspan x="173" fill="#a7f3ce">considered</tspan></text>
+      <text x="24" y="219" fill="#8a9bb6">curiosity <tspan x="173" fill="#a7f3ce">always on</tspan></text>
+      <text x="24" y="249" fill="#8a9bb6">sarcasm <tspan x="173" fill="#efbd77">enabled</tspan></text>
+    </g>
+  </g>
+</svg>
