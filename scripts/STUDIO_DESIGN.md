@@ -19,6 +19,14 @@ animation services, tracking images, or third-party rendering dependencies at
 view time. The GitHub and LeetCode activity snapshots retain their existing
 updater and explicitly displayed fetch times.
 
+The always-visible streak dashboard sits directly below the cover and navigation.
+`scripts/studio_streaks.py` builds four native SVGs in `assets/aot/live`: desktop
+and mobile versions, with animated and reduced-motion alternatives. The existing
+`refresh_live_stats.py` refresh writes them during its normal run, so the Windows
+updater stages and publishes them with the other activity assets. Counts remain
+stationary; only the latest recorded active day has a slow highlight pulse.
+An older or retained snapshot is labeled recorded, never current.
+
 ## Rebuild
 
 With Python, Pillow, and the Windows Georgia, Segoe UI, and Consolas fonts:

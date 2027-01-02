@@ -110,6 +110,8 @@ def main():
     for snapshot in snapshots:
         snapshot['dragon']=public_plan(plan_dragon(snapshot['submissions'],date.fromisoformat(snapshot['date'])))
     OUT.mkdir(parents=True,exist_ok=True)
+    from studio_streaks import write_streak_cards
+    write_streak_cards(snapshots,OUT,today)
     for snapshot in snapshots:
         day=date.fromisoformat(snapshot['date']); counts=snapshot['submissions']
         provider=snapshot['provider']; user=snapshot['username']
