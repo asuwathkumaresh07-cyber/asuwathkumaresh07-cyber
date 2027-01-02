@@ -19,7 +19,12 @@ animation services, tracking images, or third-party rendering dependencies at
 view time. The GitHub and LeetCode activity snapshots retain their existing
 updater and explicitly displayed fetch times.
 
-The always-visible streak dashboard sits directly below the cover and navigation.
+The always-visible streak cards appear at the very start of the README, before
+the cover. Ordinary Markdown embeds use absolute raw asset URLs and two stacked
+GIF cards so the numbers are visible in repository readers and on phones without
+depending on SVG or responsive-picture support. PNG stills are also published.
+Both raster formats are rebuilt by the existing activity refresh.
+
 `scripts/studio_streaks.py` builds four native SVGs in `assets/aot/live`: desktop
 and mobile versions, with animated and reduced-motion alternatives. The existing
 `refresh_live_stats.py` refresh writes them during its normal run, so the Windows

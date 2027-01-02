@@ -1,3 +1,17 @@
+## Coding streaks
+
+### GitHub
+
+[![GitHub streak, longest streak, activity heatmap and verification date](https://raw.githubusercontent.com/asuwathkumaresh07-cyber/asuwathkumaresh07-cyber/main/assets/aot/live/github-streak-visible.gif?v=1)](https://github.com/asuwathkumaresh07-cyber?tab=overview)
+
+### LeetCode
+
+[![LeetCode current streak, longest streak, activity heatmap and update date](https://raw.githubusercontent.com/asuwathkumaresh07-cyber/asuwathkumaresh07-cyber/main/assets/aot/live/leetcode-streak-visible.gif?v=1)](https://leetcode.com/u/Whatever077/)
+
+<sub>Streaks use UTC days. Each card displays its verification date; older data is labeled recorded. Longest streaks cover the displayed year. LeetCode totals count submissions, including repeated attempts.</sub>
+
+---
+
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/studio/cover-mobile.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio/cover.png">
@@ -10,28 +24,13 @@
 <br>
 
 <p align="center">
-  <a href="#the-streaks"><strong>STREAKS</strong></a> &nbsp; · &nbsp;
+  <a href="#coding-streaks"><strong>STREAKS</strong></a> &nbsp; · &nbsp;
   <a href="#selected-work"><strong>WORK</strong></a> &nbsp; · &nbsp;
   <a href="#the-toolbox"><strong>TOOLBOX</strong></a> &nbsp; · &nbsp;
   <a href="#outside-the-debugger"><strong>OFF DUTY</strong></a> &nbsp; · &nbsp;
   <a href="#activity--practice"><strong>ACTIVITY</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/asuwathkumaresh07-cyber?tab=repositories"><strong>REPOSITORIES ↗</strong></a>
 </p>
-
-## The streaks
-
-Consistency, with receipts.
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/aot/live/studio-streaks-mobile-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aot/live/studio-streaks-still.svg">
-  <source media="(max-width: 600px)" srcset="assets/aot/live/studio-streaks-mobile.svg">
-  <img src="assets/aot/live/studio-streaks.svg" width="1440" alt="GitHub and LeetCode streak dashboard: large current or explicitly dated recorded streaks, longest streaks, active days, activity heatmaps, and verification timestamps.">
-</picture>
-
-[**GitHub contributions ↗**](https://github.com/asuwathkumaresh07-cyber?tab=overview) &nbsp; · &nbsp; [**LeetCode / Whatever077 ↗**](https://leetcode.com/u/Whatever077/)
-
-<sub>Dates and fetch times are shown on each board. An older snapshot is labeled “recorded streak,” not current. Streaks use UTC; today's unfinished activity does not end a streak. LeetCode counts submissions, including repeat attempts. Longest streaks cover the displayed 365 days.</sub>
 
 ### Thoughtful software. A healthy amount of curiosity.
 
